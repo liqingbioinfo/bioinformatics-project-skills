@@ -36,41 +36,6 @@ The four parts run in order. Each part's output is the next part's input.
 - From raw sequencing data: Part 01.
 - From imputed array genotypes or published summary statistics: Part 02.
 
-## Find an analysis
-
-| I want to… | Go to | Start with | Status |
-| --- | --- | --- | --- |
-| Call germline SNVs, indels and SVs | [`01_variant_calling/`](01_variant_calling/) | §2 "Run nf-core/sarek" | Guide · sarek params templates not yet in the folder |
-| Call somatic variants (tumor–normal) | [`01_variant_calling/`](01_variant_calling/) | §2 "Run nf-core/sarek" | Guide · sarek params templates not yet in the folder |
-| Call rare-disease, long-read, PacBio HiFi or HLA variants; benchmark callers | [`01_variant_calling/`](01_variant_calling/) | §1 "Choose a pipeline" (raredisease, longraredisease, pacvar, hlatyping, variantbenchmarking) | Guide only |
-| QC imputed genotypes and compute PCs | [`02_…/genotype_qc_imputation/`](02_gwas_statistical_genetics/genotype_qc_imputation/) | `run_genotype_qc.sh` | Config-driven · stub-tested |
-| Run a case-control GWAS in a large WGS cohort | [`02_…/association/regenie/`](02_gwas_statistical_genetics/association/regenie/) | `run_regenie_gwas.sh` | Config-driven · dry run |
-| Run a rare-variant gene-set test (SKAT) | [`02_…/association/`](02_gwas_statistical_genetics/association/) | `skat.R` | Study-specific |
-| Meta-analyse GWAS across studies and ancestries | [`02_…/meta_analysis/`](02_gwas_statistical_genetics/meta_analysis/) | `src_clean/` steps 1–8 | Study-specific · run logs |
-| Select independent lead variants | [`02_…/ld_clumping/`](02_gwas_statistical_genetics/ld_clumping/) | `run_ld_clumping.sh` | Config-driven · tested on simulated data |
-| Fine-map GWAS loci (lead ± 500 kb): PIPs and credible sets | [`02_…/fine_mapping/`](02_gwas_statistical_genetics/fine_mapping/) | `run_finemap_susie.R` | Config-driven · not yet run |
-| Estimate heritability (GCTA, LDAK, LDSC) | [`02_…/heritability/`](02_gwas_statistical_genetics/heritability/) | `gcta_ldak_ldsc_heri.md` | Command notes |
-| Test cross-study heterogeneity (Q, I²) | [`02_…/heterogeneity/`](02_gwas_statistical_genetics/heterogeneity/) | `Heterogenity_I2_Q_pQTLs.R` | Study-specific · tested on synthetic data |
-| Draw Manhattan plots | [`02_…/plots/`](02_gwas_statistical_genetics/plots/) | `manhatan_ggplot*.R` | Study-specific |
-| Annotate consequences and gnomAD frequencies | [`03_…/variant_annotation/`](03_annotation_prioritization/variant_annotation/) | `config/sarek_annotate.params.yaml` | Template |
-| List genes near lead variants | [`03_…/proximity_gene_links/`](03_annotation_prioritization/proximity_gene_links/) | `proximity_genes.R` | Config-driven · tested on synthetic data |
-| Test GWAS lead variants against cis/trans QTLs with coloc + SMR/HEIDI | [`03_…/qtl_integration/GWAS_leadvar_coloc_SMR/`](03_annotation_prioritization/qtl_integration/GWAS_leadvar_coloc_SMR/) | `01`…`01d` scripts, one YAML | Config-driven · Expr path tested on synthetic data |
-| Run SMR + HEIDI | [`03_…/qtl_integration/GWAS_leadvar_coloc_SMR/`](03_annotation_prioritization/qtl_integration/GWAS_leadvar_coloc_SMR/) (earlier pQTL scripts: [M6](../M6_TherapeuticTargetsDrugs_EHR/IPTW_EHR_local/lead_variants_proteins/)) | `GWAS_leadvar_run_SMR_HEIDI.sh` | Config-driven · tested with an SMR stand-in |
-| Add gene-level context (DepMap, reported genes) | [`03_…/gene_evidence_databases/`](03_annotation_prioritization/gene_evidence_databases/) | `FunctionalBasic.R` | Utilities |
-| Estimate a causal effect (two-sample MR) | [`04_mendelian_randomization/`](04_mendelian_randomization/) | `run_mr.R` | Config-driven · earlier version tested on simulated data (test script not in the folder); Steiger and FDR additions not yet run |
-| Run a workflow start to finish on public data | [`examples/`](examples/) | — | In development · planned for January 2027 |
-
-**What the status labels mean**
-- **Config-driven:** reads one YAML config. Copy the `*.example.yaml`, replace the `/path/to/...` placeholders, then run.
-- **Tested on synthetic/simulated data**, **stub-tested** or **dry run:** the code path was exercised. No real result was reproduced.
-- **Template:** parameters for an established pipeline (nf-core/sarek 3.12.0), checked against its parameter schema but not run here. In M1 this is `03_…/variant_annotation/config/sarek_annotate.params.yaml`.
-- **Guide:** documented steps and commands for an established pipeline; the parameter files are not in this folder yet.
-- **Guide only:** a documented pipeline choice (version and tools checked on nf-co.re), with no config in this repository.
-- **Not yet run:** written and reviewed, but never executed.
-- **Study-specific:** the original analysis script. Its HPC paths are replaced by `/path/to/...` placeholders (project-relative part kept), so it doesn't run as is. Read it as a record of the method.
-
-No workflow in M1 is claimed to be production-ready.
-
 ## Folder map
 
 ```
