@@ -1,0 +1,1875 @@
+[1] "reading gwas for BRCA"
+[1] 1
+[1] "BRCA_PEX14"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6699
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.12e-21  8.69e-15  1.29e-07  1.00e+00  1.44e-05 
+[1] "PP abf for shared variant: 0.00144%"
+[1] 2
+[1] "BRCA_UROD"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 5633
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+6.09e-294  5.89e-03 1.03e-291  9.93e-01  7.32e-04 
+[1] "PP abf for shared variant: 0.0732%"
+[1] 3
+[1] "BRCA_PRDX1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 5539
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.32e-70  3.18e-03  4.14e-68  9.97e-01  3.97e-05 
+[1] "PP abf for shared variant: 0.00397%"
+[1] 4
+[1] "BRCA_UROD"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 5633
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+6.09e-294  5.89e-03 1.03e-291  9.93e-01  7.32e-04 
+[1] "PP abf for shared variant: 0.0732%"
+[1] 5
+[1] "BRCA_TGFBR3"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 2879
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.98e-15  4.15e-01  2.78e-15  5.83e-01  1.51e-03 
+[1] "PP abf for shared variant: 0.151%"
+[1] 6
+[1] "BRCA_PTGFRN"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6285
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+2.43e-301  1.33e-04 1.83e-297  1.00e+00  7.55e-07 
+[1] "PP abf for shared variant: 7.55e-05%"
+[1] 7
+[1] "BRCA_MAN1A2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 5998
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+8.83e-197  1.33e-04 6.63e-193  1.00e+00  3.02e-06 
+[1] "PP abf for shared variant: 0.000302%"
+[1] 8
+[1] "BRCA_CD160"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 841
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.22e-68  8.02e-14  2.77e-55  1.00e+00  3.26e-12 
+[1] "PP abf for shared variant: 3.26e-10%"
+[1] 9
+[1] "BRCA_BOLA1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 3072
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+4.06e-304  2.38e-08 1.70e-296  1.00e+00  6.56e-10 
+[1] "PP abf for shared variant: 6.56e-08%"
+[1] 10
+[1] "BRCA_ECM1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 4379
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.44e-307  2.38e-08 6.05e-300  1.00e+00  3.08e-10 
+[1] "PP abf for shared variant: 3.08e-08%"
+[1] 11
+[1] "BRCA_CTSS"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 4902
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+4.27e-304  2.38e-08 1.79e-296  1.00e+00  2.04e-10 
+[1] "PP abf for shared variant: 2.04e-08%"
+[1] 12
+[1] "BRCA_PKLR"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 4506
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.64e-55  5.88e-05  2.79e-51  1.00e+00  6.04e-06 
+[1] "PP abf for shared variant: 0.000604%"
+[1] 13
+[1] "BRCA_THBS3"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 4430
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 5.47e-39  5.88e-05  9.30e-35  1.00e+00  1.70e-05 
+[1] "PP abf for shared variant: 0.0017%"
+[1] 14
+[1] "BRCA_LAMC2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6863
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+3.47e-294  7.65e-01 1.06e-294  2.32e-01  2.47e-03 
+[1] "PP abf for shared variant: 0.247%"
+[1] 15
+[1] "BRCA_CD46"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6677
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+5.29e-300  1.21e-02 4.31e-298  9.88e-01  4.42e-05 
+[1] "PP abf for shared variant: 0.00442%"
+[1] 16
+[1] "BRCA_CR2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6460
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+2.03e-107  1.21e-02 1.65e-105  9.88e-01  7.40e-05 
+[1] "PP abf for shared variant: 0.0074%"
+[1] 17
+[1] "BRCA_CD55"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6223
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+2.54e-280  1.21e-02 2.07e-278  9.88e-01  6.25e-05 
+[1] "PP abf for shared variant: 0.00625%"
+[1] 18
+[1] "BRCA_TP53I3"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 7064
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+3.20e-296  2.86e-06 1.12e-290  1.00e+00  1.45e-08 
+[1] "PP abf for shared variant: 1.45e-06%"
+[1] 19
+[1] "BRCA_ANXA4"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6743
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+2.17e-301  1.01e-02 1.95e-299  9.07e-01  8.29e-02 
+[1] "PP abf for shared variant: 8.29%"
+[1] 20
+[1] "BRCA_ANTXR1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6699
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.22e-08  2.43e-03  1.09e-06  2.17e-01  7.81e-01 
+[1] "PP abf for shared variant: 78.1%"
+[1] 21
+[1] "BRCA_CNRIP1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8185
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.33e-292  1.04e-02 1.27e-290  9.89e-01  1.69e-04 
+[1] "PP abf for shared variant: 0.0169%"
+[1] 22
+[1] "BRCA_GKN2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6914
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.33e-220  1.10e-02 1.19e-218  9.89e-01  2.50e-04 
+[1] "PP abf for shared variant: 0.025%"
+[1] 23
+[1] "BRCA_RALB"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6863
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.53e-177  4.79e-15 3.20e-163  1.00e+00  1.01e-12 
+[1] "PP abf for shared variant: 1.01e-10%"
+[1] 24
+[1] "BRCA_MST1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 3684
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+4.39e-294  4.96e-01 4.40e-294  4.98e-01  6.28e-03 
+[1] "PP abf for shared variant: 0.628%"
+[1] 25
+[1] "BRCA_GPX1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 3520
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.90e-17  2.46e-01  5.81e-17  7.49e-01  5.02e-03 
+[1] "PP abf for shared variant: 0.502%"
+[1] 26
+[1] "BRCA_ST3GAL6"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8744
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.07e-291  2.30e-03 4.62e-289  9.98e-01  8.62e-06 
+[1] "PP abf for shared variant: 0.000862%"
+[1] 27
+[1] "BRCA_TLR1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8250
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.25e-07  6.05e-08  7.84e-01  2.11e-01  5.28e-03 
+[1] "PP abf for shared variant: 0.528%"
+[1] 28
+[1] "BRCA_KLB"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8002
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+3.01e-305  2.87e-07 1.05e-298  1.00e+00  1.70e-09 
+[1] "PP abf for shared variant: 1.7e-07%"
+[1] 29
+[1] "BRCA_PPA2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6563
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.54e-29  1.13e-05  2.25e-24  1.00e+00  3.68e-06 
+[1] "PP abf for shared variant: 0.000368%"
+[1] 30
+[1] "BRCA_SUB1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8045
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.10e-07  4.60e-04  1.01e-04  1.49e-01  8.50e-01 
+[1] "PP abf for shared variant: 85%"
+[1] 31
+[1] "BRCA_PPIC"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6908
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.90e-301  2.27e-02 8.17e-300  9.77e-01  1.22e-04 
+[1] "PP abf for shared variant: 0.0122%"
+[1] 32
+[1] "BRCA_LEAP2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6414
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+9.74e-293  5.43e-04 1.79e-289  9.99e-01  4.46e-04 
+[1] "PP abf for shared variant: 0.0446%"
+[1] 33
+[1] "BRCA_IL12B"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6826
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+2.89e-295  1.06e-24 2.72e-271  1.00e+00  9.84e-27 
+[1] "PP abf for shared variant: 9.84e-25%"
+[1] 34
+[1] "BRCA_ECI2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8907
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+9.18e-287  8.09e-02 1.04e-285  9.19e-01  4.17e-04 
+[1] "PP abf for shared variant: 0.0417%"
+[1] 35
+[1] "BRCA_TAPBP"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 24604
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.60e-289  4.41e-01 2.02e-289  5.57e-01  1.32e-03 
+[1] "PP abf for shared variant: 0.132%"
+[1] 36
+[1] "BRCA_MLN"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 11515
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.05e-294  6.61e-01 5.32e-295  3.36e-01  2.67e-03 
+[1] "PP abf for shared variant: 0.267%"
+[1] 37
+[1] "BRCA_RCL"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 2057
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.39e-22  6.81e-04  7.22e-21  1.96e-02  9.80e-01 
+[1] "PP abf for shared variant: 98%"
+[1] 38
+[1] "BRCA_PTK7"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6647
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.18e-37  2.90e-02  7.30e-36  9.71e-01  4.61e-04 
+[1] "PP abf for shared variant: 0.0461%"
+[1] 39
+[1] "BRCA_GNMT"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6506
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+2.74e-211  2.90e-02 9.16e-210  9.71e-01  2.52e-04 
+[1] "PP abf for shared variant: 0.0252%"
+[1] 40
+[1] "BRCA_LRP11"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8328
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.97e-301  4.91e-02 3.81e-300  9.50e-01  4.67e-04 
+[1] "PP abf for shared variant: 0.0467%"
+[1] 41
+[1] "BRCA_PSMB1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 4314
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+6.31e-299  3.08e-01 1.41e-298  6.91e-01  1.44e-03 
+[1] "PP abf for shared variant: 0.144%"
+[1] 42
+[1] "BRCA_EGFR"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 10094
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.40800   0.11600   0.36800   0.10400   0.00429 
+[1] "PP abf for shared variant: 0.429%"
+[1] 43
+[1] "BRCA_CPA4"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6823
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.11e-306  5.79e-07 1.92e-300  1.00e+00  2.14e-09 
+[1] "PP abf for shared variant: 2.14e-07%"
+[1] 44
+[1] "BRCA_ENPP2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 7409
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.63e-99  7.28e-02  2.07e-98  9.26e-01  1.28e-03 
+[1] "PP abf for shared variant: 0.128%"
+[1] 45
+[1] "BRCA_GSTO1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6267
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.08e-259  5.28e-01 9.43e-260  4.61e-01  1.14e-02 
+[1] "PP abf for shared variant: 1.14%"
+[1] 46
+[1] "BRCA_CST6"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 4331
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+9.12e-106  5.50e-07  1.66e-99  1.00e+00  1.45e-07 
+[1] "PP abf for shared variant: 1.45e-05%"
+[1] 47
+[1] "BRCA_CTSF"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 4097
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.96e-145  5.49e-07 3.56e-139  1.00e+00  2.83e-05 
+[1] "PP abf for shared variant: 0.00283%"
+[1] 48
+[1] "BRCA_ACAT1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 7093
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.43e-23  9.05e-01  2.38e-24  8.85e-02  6.85e-03 
+[1] "PP abf for shared variant: 0.685%"
+[1] 49
+[1] "BRCA_LAYN"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 2259
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.37e-45  1.45e-02  4.92e-44  5.20e-01  4.65e-01 
+[1] "PP abf for shared variant: 46.5%"
+[1] 50
+[1] "BRCA_PCSK7"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8487
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.25e-302  5.79e-01 9.03e-303  4.18e-01  2.72e-03 
+[1] "PP abf for shared variant: 0.272%"
+[1] 51
+[1] "BRCA_TAGLN"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8530
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.10e-15  2.36e-02  1.22e-13  9.31e-01  4.50e-02 
+[1] "PP abf for shared variant: 4.5%"
+[1] 52
+[1] "BRCA_APOA4"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8119
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.38e-80  2.46e-02  5.47e-79  9.75e-01  5.29e-04 
+[1] "PP abf for shared variant: 0.0529%"
+[1] 53
+[1] "BRCA_ART4"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6538
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.32e-306  1.06e-08 1.24e-298  1.00e+00  9.16e-11 
+[1] "PP abf for shared variant: 9.16e-09%"
+[1] 54
+[1] "BRCA_MANSC4"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 7523
+    PP.H0.abf     PP.H1.abf     PP.H2.abf     PP.H3.abf     PP.H4.abf 
+1.269749e-321  2.060000e-53 6.190000e-269  1.000000e+00  1.010000e-55 
+[1] "PP abf for shared variant: 1.01e-53%"
+[1] 55
+[1] "BRCA_NTN4"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8992
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+3.39e-187  5.35e-33 6.33e-155  1.00e+00  2.40e-35 
+[1] "PP abf for shared variant: 2.4e-33%"
+[1] 56
+[1] "BRCA_MMAB"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6881
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+8.75e-279  7.41e-01 1.36e-279  1.15e-01  1.43e-01 
+[1] "PP abf for shared variant: 14.3%"
+[1] 57
+[1] "BRCA_ALDH2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 3611
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.64e-18  3.38e-02  4.69e-17  9.63e-01  3.64e-03 
+[1] "PP abf for shared variant: 0.364%"
+[1] 58
+[1] "BRCA_ULK3"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 5155
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.70e-17  2.95e-03  1.57e-15  2.73e-01  7.24e-01 
+[1] "PP abf for shared variant: 72.4%"
+[1] 59
+[1] "BRCA_ISLR2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 5665
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+2.85e-152  4.35e-02 6.27e-151  9.56e-01  4.98e-04 
+[1] "PP abf for shared variant: 0.0498%"
+[1] 60
+[1] "BRCA_SNUPN"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 4925
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.34e-95  3.75e-03  4.00e-93  3.44e-01  6.52e-01 
+[1] "PP abf for shared variant: 65.2%"
+[1] 61
+[1] "BRCA_ATP1B2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 7174
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.47e-286  2.36e-01 4.73e-286  7.63e-01  9.63e-04 
+[1] "PP abf for shared variant: 0.0963%"
+[1] 62
+[1] "BRCA_SAT2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 7210
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.55e-140  1.93e-01 5.02e-140  6.23e-01  1.84e-01 
+[1] "PP abf for shared variant: 18.4%"
+[1] 63
+[1] "BRCA_NAGLU"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 4733
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+4.50e-286  9.23e-04 4.87e-283  9.99e-01  4.93e-06 
+[1] "PP abf for shared variant: 0.000493%"
+[1] 64
+[1] "BRCA_NSF"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 7193
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.21e-52  1.25e-07  2.57e-45  1.00e+00  2.64e-08 
+[1] "PP abf for shared variant: 2.64e-06%"
+[1] 65
+[1] "BRCA_CHST9"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6648
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.21e-269  1.48e-11 8.15e-259  1.00e+00  5.08e-14 
+[1] "PP abf for shared variant: 5.08e-12%"
+[1] 66
+[1] "BRCA_CRLF1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6958
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.06e-236  1.31e-22 8.07e-215  1.00e+00  4.10e-24 
+[1] "PP abf for shared variant: 4.1e-22%"
+[1] 67
+[1] "BRCA_COMP"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6753
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.57e-184  1.31e-22 1.20e-162  1.00e+00  1.35e-24 
+[1] "PP abf for shared variant: 1.35e-22%"
+[1] 68
+[1] "BRCA_HAPLN4"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 2128
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.48e-35  6.58e-07  5.29e-29  1.00e+00  3.18e-05 
+[1] "PP abf for shared variant: 0.00318%"
+[1] 69
+[1] "BRCA_NCAN"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6982
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.74e-154  1.31e-22 1.32e-132  1.00e+00  7.40e-25 
+[1] "PP abf for shared variant: 7.4e-23%"
+[1] 70
+[1] "BRCA_PLAUR"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 9426
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+5.97e-188  3.32e-14 1.80e-174  1.00e+00  1.38e-16 
+[1] "PP abf for shared variant: 1.38e-14%"
+[1] 71
+[1] "BRCA_CD177"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8400
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.63e-312  3.32e-14 4.91e-299  1.00e+00  4.61e-16 
+[1] "PP abf for shared variant: 4.61e-14%"
+[1] 72
+[1] "BRCA_QPCTL"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8071
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.72e-249  1.68e-03 1.02e-246  9.98e-01  8.88e-06 
+[1] "PP abf for shared variant: 0.000888%"
+[1] 73
+[1] "BRCA_ASIP"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 4306
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.37e-298  1.16e-01 5.90e-299  4.93e-02  8.34e-01 
+[1] "PP abf for shared variant: 83.4%"
+[1] 74
+[1] "BRCA_CCDC134"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6153
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.72e-92  7.69e-04  2.23e-89  9.99e-01  2.50e-05 
+[1] "PP abf for shared variant: 0.0025%"
+[1] 75
+[1] "BRCA_FBLN1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 9584
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.19e-112  1.87e-02 6.26e-111  9.81e-01  1.09e-04 
+[1] "PP abf for shared variant: 0.0109%"
+[1] 76
+[1] "COREAD_C1QC"
+[1] 77
+[1] "COREAD_C1QC"
+[1] 78
+[1] "COREAD_LAMC2"
+[1] 79
+[1] "COREAD_RNPEP"
+[1] 80
+[1] "COREAD_CNTN2"
+[1] 81
+[1] "COREAD_LMAN2L"
+[1] 82
+[1] "COREAD_LY75"
+[1] 83
+[1] "COREAD_PLA2R1"
+[1] 84
+[1] "COREAD_ITIH3"
+[1] 85
+[1] "COREAD_ITIH4"
+[1] 86
+[1] "COREAD_SEMA3G"
+[1] 87
+[1] "COREAD_ITIH1"
+[1] 88
+[1] "COREAD_ITIH3"
+[1] 89
+[1] "COREAD_SEMA3G"
+[1] 90
+[1] "COREAD_LRIG1"
+[1] 91
+[1] "COREAD_GRAMD1C"
+[1] 92
+[1] "COREAD_RAB6B"
+[1] 93
+[1] "COREAD_HPGDS"
+[1] 94
+[1] "COREAD_HHIP"
+[1] 95
+[1] "COREAD_PDGFRB"
+[1] 96
+[1] "COREAD_CSF1R"
+[1] 97
+[1] "COREAD_MICA"
+[1] 98
+[1] "COREAD_MICB"
+[1] 99
+[1] "COREAD_CFB"
+[1] 100
+[1] "COREAD_NCR3"
+[1] 101
+[1] "COREAD_MICA"
+[1] 102
+[1] "COREAD_MICB"
+[1] 103
+[1] "COREAD_CFB"
+[1] 104
+[1] "COREAD_MICA"
+[1] 105
+[1] "COREAD_MICB"
+[1] 106
+[1] "COREAD_AGER"
+[1] 107
+[1] "COREAD_MICA"
+[1] 108
+[1] "COREAD_MICB"
+[1] 109
+[1] "COREAD_C2"
+[1] 110
+[1] "COREAD_CFB"
+[1] 111
+[1] "COREAD_NCR3"
+[1] 112
+[1] "COREAD_MICA"
+[1] 113
+[1] "COREAD_MICB"
+[1] 114
+[1] "COREAD_CFB"
+[1] 115
+[1] "COREAD_NCR3"
+[1] 116
+[1] "COREAD_C2"
+[1] 117
+[1] "COREAD_APOM"
+[1] 118
+[1] "COREAD_C2"
+[1] 119
+[1] "COREAD_CFB"
+[1] 120
+[1] "COREAD_HLA-DQA2"
+[1] 121
+[1] "COREAD_HSPA1L"
+[1] 122
+[1] "COREAD_AGER"
+[1] 123
+[1] "COREAD_HSPA1A"
+[1] 124
+[1] "COREAD_CSNK2B"
+[1] 125
+[1] "COREAD_CLPS"
+[1] 126
+[1] "COREAD_SCUBE3"
+[1] 127
+[1] "COREAD_PPIL1"
+[1] 128
+[1] "COREAD_CLPS"
+[1] 129
+[1] "COREAD_TREM2"
+[1] 130
+[1] "COREAD_TREM1"
+[1] 131
+[1] "COREAD_CCM2"
+[1] 132
+[1] "COREAD_IGFBP3"
+[1] 133
+[1] "COREAD_IGFBP3"
+[1] 134
+[1] "COREAD_PILRA"
+[1] 135
+[1] "COREAD_AZGP1"
+[1] 136
+[1] "COREAD_CPA4"
+[1] 137
+[1] "COREAD_PRSS3"
+[1] 138
+[1] "COREAD_NUDT2"
+[1] 139
+[1] "COREAD_PTGR1"
+[1] 140
+[1] "COREAD_CEL"
+[1] 141
+[1] "COREAD_CEL"
+[1] 142
+[1] "COREAD_ASAH2"
+[1] 143
+[1] "COREAD_SFTPD"
+[1] 144
+[1] "COREAD_NT5C2"
+[1] 145
+[1] "COREAD_AS3MT"
+[1] 146
+[1] "COREAD_SWAP70"
+[1] 147
+[1] "COREAD_ASRGL1"
+[1] 148
+[1] "COREAD_CHRDL2"
+[1] 149
+[1] "COREAD_CHRDL2"
+[1] 150
+[1] "COREAD_CHRDL2"
+[1] 151
+[1] "COREAD_GXYLT1"
+[1] 152
+[1] "COREAD_LIMA1"
+[1] 153
+[1] "COREAD_INHBC"
+[1] 154
+[1] "COREAD_NTN4"
+[1] 155
+[1] "COREAD_ALDH2"
+[1] 156
+[1] "COREAD_NID2"
+[1] 157
+[1] "COREAD_GREM1"
+[1] 158
+[1] "COREAD_GREM1"
+[1] 159
+[1] "COREAD_GREM1"
+[1] 160
+[1] "COREAD_GREM1"
+[1] 161
+[1] "COREAD_NEO1"
+[1] 162
+[1] "COREAD_FUT3"
+[1] 163
+[1] "COREAD_FUT5"
+[1] 164
+[1] "COREAD_B3GNT8"
+[1] 165
+[1] "COREAD_CA11"
+[1] 166
+[1] "COREAD_A1BG"
+[1] 167
+[1] "COREAD_GSS"
+[1] 168
+[1] "COREAD_ASIP"
+[1] 169
+[1] "COREAD_MAP1LC3A"
+[1] 170
+[1] "COREAD_COL6A2"
+[1] 171
+[1] "COREAD_KREMEN1"
+[1] 172
+[1] "COREAD_NPTXR"
+[1] 173
+[1] "COREAD_FBLN1"
+[1] 174
+[1] "COREAD_FBLN1"
+[1] 175
+[1] "Lung_DNAJB4"
+[1] "reading gwas"
+[1] "reading pqtls"
+[1] 4473
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.05e-129  2.85e-04 3.68e-126  1.00e+00  2.72e-06 
+[1] "PP abf for shared variant: 0.000272%"
+[1] 176
+[1] "Lung_MICA"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 13511
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+5.15e-316  6.05e-14 8.47e-303  9.95e-01  5.41e-03 
+[1] "PP abf for shared variant: 0.541%"
+[1] 177
+[1] "Lung_MICB"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 14044
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.08e-312  8.36e-11 1.30e-302  1.00e+00  1.38e-10 
+[1] "PP abf for shared variant: 1.38e-08%"
+[1] 178
+[1] "Lung_C2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 19520
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+4.27e-313  5.70e-14 7.49e-300  1.00e+00  7.31e-16 
+[1] "PP abf for shared variant: 7.31e-14%"
+[1] 179
+[1] "Lung_APOM"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 16923
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.58e-181  3.39e-14 4.67e-168  1.00e+00  4.78e-16 
+[1] "PP abf for shared variant: 4.78e-14%"
+[1] 180
+[1] "Lung_AIF1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 15756
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.11e-74  3.37e-14  6.27e-61  1.00e+00  1.49e-15 
+[1] "PP abf for shared variant: 1.49e-13%"
+[1] 181
+[1] "Lung_NCR3"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 15149
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+9.57e-140  3.35e-14 2.86e-126  1.00e+00  4.47e-16 
+[1] "PP abf for shared variant: 4.47e-14%"
+[1] 182
+[1] "Lung_CLIC1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 5416
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 5.19e-21  6.29e-15  6.38e-08  7.64e-02  9.24e-01 
+[1] "PP abf for shared variant: 92.4%"
+[1] 183
+[1] "Lung_CFB"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 19507
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+2.29e-286  7.22e-14 3.17e-273  1.00e+00  2.96e-13 
+[1] "PP abf for shared variant: 2.96e-11%"
+[1] 184
+[1] "Lung_HSPA1A"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 19308
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.83e-37  3.56e-14  1.08e-23  1.00e+00  1.06e-10 
+[1] "PP abf for shared variant: 1.06e-08%"
+[1] 185
+[1] "Lung_HSPA1L"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 19313
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.11e-62  3.56e-14  3.11e-49  1.00e+00  9.63e-14 
+[1] "PP abf for shared variant: 9.63e-12%"
+[1] 186
+[1] "Lung_C2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 19520
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+4.27e-313  5.70e-14 7.49e-300  1.00e+00  7.31e-16 
+[1] "PP abf for shared variant: 7.31e-14%"
+[1] 187
+[1] "Lung_HLA-DQA2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 7891
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+7.16e-262  1.03e-12 6.95e-250  1.00e+00  3.01e-08 
+[1] "PP abf for shared variant: 3.01e-06%"
+[1] 188
+[1] "Lung_HSPA1B"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 19306
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 6.76e-21  3.57e-14  1.89e-07  1.00e+00  1.74e-09 
+[1] "PP abf for shared variant: 1.74e-07%"
+[1] 189
+[1] "Lung_GSTO1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 3963
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+4.33e-252  4.18e-01 5.90e-252  5.69e-01  1.26e-02 
+[1] "PP abf for shared variant: 1.26%"
+[1] 190
+[1] "Lung_NT5C2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 3679
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 6.82e-48  4.21e-01  9.34e-48  5.77e-01  2.16e-03 
+[1] "PP abf for shared variant: 0.216%"
+[1] 191
+[1] "Lung_FGF7"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 4173
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 6.22e-10  2.84e-03  2.18e-07  9.97e-01  2.54e-04 
+[1] "PP abf for shared variant: 0.0254%"
+[1] 192
+[1] "Lung_CTSH"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 5394
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.00e+00  1.22e-95 4.68e-269  1.00e+00  2.43e-96 
+[1] "PP abf for shared variant: 2.43e-94%"
+[1] 193
+[1] "Lung_MIA"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 4112
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.99e-296  1.32e-12 1.51e-284  1.00e+00  2.31e-14 
+[1] "PP abf for shared variant: 2.31e-12%"
+[1] 194
+[1] "OV_RSPO1"
+[1] "reading gwas"
+[1] "reading pqtls"
+[1] 8362
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+5.54e-175  9.94e-02 4.66e-174  8.35e-01  6.55e-02 
+[1] "PP abf for shared variant: 6.55%"
+[1] 195
+[1] "OV_INPP5B"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8648
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+3.38e-285  1.06e-01 2.85e-284  8.92e-01  1.54e-03 
+[1] "PP abf for shared variant: 0.154%"
+[1] 196
+[1] "OV_PDCD6"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 7513
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.94e-111  1.07e-04 1.82e-107  1.00e+00  7.24e-06 
+[1] "PP abf for shared variant: 0.000724%"
+[1] 197
+[1] "OV_ABO"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 11099
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+4.56e-292  4.05e-01 6.66e-292  5.92e-01  2.74e-03 
+[1] "PP abf for shared variant: 0.274%"
+[1] 198
+[1] "OV_NSF"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8398
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.34e-54  5.23e-10  2.57e-45  1.00e+00  6.71e-06 
+[1] "PP abf for shared variant: 0.000671%"
+[1] 199
+[1] "PAAD_AGRN"
+[1] "reading gwas"
+[1] "reading pqtls"
+[1] 1589
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.02e-19  8.62e-01  8.28e-21  6.97e-02  6.78e-02 
+[1] "PP abf for shared variant: 6.78%"
+[1] 200
+[1] "PAAD_IL1RAP"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 0
+[1] "No common rs found among two datasets"
+[1] 201
+[1] "PAAD_CPA4"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8974
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+5.19e-288  2.45e-03 2.11e-285  9.97e-01  6.46e-05 
+[1] "PP abf for shared variant: 0.00646%"
+[1] 202
+[1] "PAAD_ABO"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 11767
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+5.88e-292  5.22e-01 5.26e-292  4.67e-01  1.03e-02 
+[1] "PP abf for shared variant: 1.03%"
+[1] 203
+[1] "PAAD_TESC"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 10086
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.27e-275  2.92e-01 3.06e-275  7.00e-01  8.52e-03 
+[1] "PP abf for shared variant: 0.852%"
+[1] 204
+[1] "PAAD_NEO1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 7961
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.45e-165  3.38e-01 2.81e-165  6.57e-01  4.43e-03 
+[1] "PP abf for shared variant: 0.443%"
+[1] 205
+[1] "PAAD_CTRB2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 0
+[1] "No common rs found among two datasets"
+[1] 206
+[1] "PAAD_CTRB1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 0
+[1] "No common rs found among two datasets"
+[1] 207
+[1] "PRAD_CLSTN1"
+[1] "reading gwas"
+[1] "reading pqtls"
+[1] 9207
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+3.60e-255  1.90e-03 1.89e-252  9.98e-01  3.72e-04 
+[1] "PP abf for shared variant: 0.0372%"
+[1] 208
+[1] "PRAD_RBP7"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 9390
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+8.70e-127  1.90e-03 4.57e-124  9.98e-01  3.97e-05 
+[1] "PP abf for shared variant: 0.00397%"
+[1] 209
+[1] "PRAD_GSTM3"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8292
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+2.66e-303  4.55e-02 5.57e-302  9.54e-01  3.19e-04 
+[1] "PP abf for shared variant: 0.0319%"
+[1] 210
+[1] "PRAD_GSTM1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8244
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.17e-292  5.43e-02 2.04e-291  9.45e-01  7.42e-04 
+[1] "PP abf for shared variant: 0.0742%"
+[1] 211
+[1] "PRAD_ECM1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 5640
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+7.84e-308  1.30e-08 6.05e-300  1.00e+00  3.12e-08 
+[1] "PP abf for shared variant: 3.12e-06%"
+[1] 212
+[1] "PRAD_CTSS"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6336
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+2.34e-304  1.31e-08 1.79e-296  1.00e+00  1.78e-08 
+[1] "PP abf for shared variant: 1.78e-06%"
+[1] 213
+[1] "PRAD_BOLA1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 3954
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+2.71e-304  1.59e-08 1.70e-296  1.00e+00  2.52e-10 
+[1] "PP abf for shared variant: 2.52e-08%"
+[1] 214
+[1] "PRAD_ECM1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 5640
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+7.84e-308  1.30e-08 6.05e-300  1.00e+00  3.12e-08 
+[1] "PP abf for shared variant: 3.12e-06%"
+[1] 215
+[1] "PRAD_CTSS"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6336
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+2.34e-304  1.31e-08 1.79e-296  1.00e+00  1.78e-08 
+[1] "PP abf for shared variant: 1.78e-06%"
+[1] 216
+[1] "PRAD_ECM1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 5640
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+7.84e-308  1.30e-08 6.05e-300  1.00e+00  3.12e-08 
+[1] "PP abf for shared variant: 3.12e-06%"
+[1] 217
+[1] "PRAD_PSMB4"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6827
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+8.29e-284  1.30e-08 6.39e-276  1.00e+00  1.16e-10 
+[1] "PP abf for shared variant: 1.16e-08%"
+[1] 218
+[1] "PRAD_IL6R"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6485
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.96e-302  3.46e-09 5.66e-294  1.00e+00  4.22e-11 
+[1] "PP abf for shared variant: 4.22e-09%"
+[1] 219
+[1] "PRAD_S100A16"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 7726
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+5.62e-186  1.17e-08 4.79e-178  1.00e+00  5.30e-11 
+[1] "PP abf for shared variant: 5.3e-09%"
+[1] 220
+[1] "PRAD_CREB3L4"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 7441
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.09e-199  1.17e-08 9.27e-192  1.00e+00  3.00e-08 
+[1] "PP abf for shared variant: 3e-06%"
+[1] 221
+[1] "PRAD_S100A7"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 7716
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+3.68e-305  1.17e-08 3.14e-297  1.00e+00  8.14e-11 
+[1] "PP abf for shared variant: 8.14e-09%"
+[1] 222
+[1] "PRAD_IL6R"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6485
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.96e-302  3.46e-09 5.66e-294  1.00e+00  4.22e-11 
+[1] "PP abf for shared variant: 4.22e-09%"
+[1] 223
+[1] "PRAD_PMVK"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 5985
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.18e-105  4.39e-09  2.68e-97  1.00e+00  1.09e-10 
+[1] "PP abf for shared variant: 1.09e-08%"
+[1] 224
+[1] "PRAD_PKLR"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6224
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.37e-59  4.90e-09  2.79e-51  1.00e+00  3.85e-11 
+[1] "PP abf for shared variant: 3.85e-09%"
+[1] 225
+[1] "PRAD_IL6R"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6485
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.96e-302  3.46e-09 5.66e-294  1.00e+00  4.22e-11 
+[1] "PP abf for shared variant: 4.22e-09%"
+[1] 226
+[1] "PRAD_THBS3"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6160
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.56e-43  4.90e-09  9.30e-35  1.00e+00  1.79e-10 
+[1] "PP abf for shared variant: 1.79e-08%"
+[1] 227
+[1] "PRAD_CREG1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 9484
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.36e-81  2.91e-01  5.73e-81  7.07e-01  1.94e-03 
+[1] "PP abf for shared variant: 0.194%"
+[1] 228
+[1] "PRAD_LAMC2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8684
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+6.29e-296  1.39e-02 3.39e-294  7.46e-01  2.40e-01 
+[1] "PP abf for shared variant: 24%"
+[1] 229
+[1] "PRAD_CHI3L1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8594
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.80e-288  2.29e-03 7.84e-286  9.98e-01  3.08e-05 
+[1] "PP abf for shared variant: 0.00308%"
+[1] 230
+[1] "PRAD_GDF7"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8870
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 6.88e-19  3.67e-15  1.84e-04  9.84e-01  1.59e-02 
+[1] "PP abf for shared variant: 1.59%"
+[1] 231
+[1] "PRAD_EHBP1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 7158
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.78e-45  6.33e-43  4.37e-03  9.96e-01  3.17e-05 
+[1] "PP abf for shared variant: 0.00317%"
+[1] 232
+[1] "PRAD_MDH1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 2310
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.66e-83  7.63e-14  6.12e-70  1.00e+00  2.35e-07 
+[1] "PP abf for shared variant: 2.35e-05%"
+[1] 233
+[1] "PRAD_SFTPB"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8675
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.46e-90  8.05e-19  4.30e-72  1.00e+00  9.48e-19 
+[1] "PP abf for shared variant: 9.48e-17%"
+[1] 234
+[1] "PRAD_CAPG"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8580
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+7.16e-236  8.05e-19 8.89e-218  1.00e+00  1.03e-20 
+[1] "PP abf for shared variant: 1.03e-18%"
+[1] 235
+[1] "PRAD_PDK1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 9820
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+3.04e-128  4.46e-38  6.81e-91  1.00e+00  1.25e-31 
+[1] "PP abf for shared variant: 1.25e-29%"
+[1] 236
+[1] "PRAD_GPC1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 11960
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.42e-302  3.56e-16 3.98e-287  1.00e+00  3.21e-17 
+[1] "PP abf for shared variant: 3.21e-15%"
+[1] 237
+[1] "PRAD_MST1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 5109
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.18e-304  2.70e-02 4.22e-303  9.70e-01  3.38e-03 
+[1] "PP abf for shared variant: 0.338%"
+[1] 238
+[1] "PRAD_HYAL1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 5729
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.50e-54  2.96e-02  8.17e-53  9.70e-01  2.47e-04 
+[1] "PP abf for shared variant: 0.0247%"
+[1] 239
+[1] "PRAD_CHMP2B"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 9449
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.00e+00  5.23e-40 2.70e-299  1.00e+00  2.21e-34 
+[1] "PP abf for shared variant: 2.21e-32%"
+[1] 240
+[1] "PRAD_CHMP2B"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 9449
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.00e+00  5.23e-40 2.70e-299  1.00e+00  2.21e-34 
+[1] "PP abf for shared variant: 2.21e-32%"
+[1] 241
+[1] "PRAD_PCOLCE2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8460
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.50e-299  3.52e-01 2.76e-299  6.46e-01  2.00e-03 
+[1] "PP abf for shared variant: 0.2%"
+[1] 242
+[1] "PRAD_CXCL6"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 7688
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.12e-287  1.12e-09 1.00e-278  1.00e+00  7.80e-12 
+[1] "PP abf for shared variant: 7.8e-10%"
+[1] 243
+[1] "PRAD_AFM"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 7724
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+7.46e-175  1.12e-09 6.65e-166  1.00e+00  1.66e-11 
+[1] "PP abf for shared variant: 1.66e-09%"
+[1] 244
+[1] "PRAD_HPGDS"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 9053
+    PP.H0.abf     PP.H1.abf     PP.H2.abf     PP.H3.abf     PP.H4.abf 
+9.209384e-321  2.750000e-19 3.350000e-302  1.000000e+00  1.970000e-20 
+[1] "PP abf for shared variant: 1.97e-18%"
+[1] 245
+[1] "PRAD_PPA2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8544
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 6.18e-67  2.74e-43  2.25e-24  1.00e+00  1.72e-18 
+[1] "PP abf for shared variant: 1.72e-16%"
+[1] 246
+[1] "PRAD_CCL28"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 9242
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 9.68e-13  4.25e-04  2.28e-09  1.00e+00  3.52e-06 
+[1] "PP abf for shared variant: 0.000352%"
+[1] 247
+[1] "PRAD_SCUBE3"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 9003
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.14e-144  1.88e-04 6.09e-141  1.00e+00  2.98e-04 
+[1] "PP abf for shared variant: 0.0298%"
+[1] 248
+[1] "PRAD_DEF6"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8842
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+2.44e-106  1.88e-04 1.30e-102  1.00e+00  2.14e-06 
+[1] "PP abf for shared variant: 0.000214%"
+[1] 249
+[1] "PRAD_VEGFA"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8683
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+9.74e-161  1.07e-02 8.99e-159  9.89e-01  1.24e-04 
+[1] "PP abf for shared variant: 0.0124%"
+[1] 250
+[1] "PRAD_MYO6"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8912
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.21e-21  7.30e-03  4.37e-19  9.92e-01  2.78e-04 
+[1] "PP abf for shared variant: 0.0278%"
+[1] 251
+[1] "PRAD_ACAT2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 10017
+    PP.H0.abf     PP.H1.abf     PP.H2.abf     PP.H3.abf     PP.H4.abf 
+4.940656e-323 3.080000e-105 1.600000e-218  1.000000e+00 6.680000e-103 
+[1] "PP abf for shared variant: 6.68e-101%"
+[1] 252
+[1] "PRAD_IGF2R"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 10083
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.00e+00 3.08e-105 1.49e-288  1.00e+00 9.12e-107 
+[1] "PP abf for shared variant: 9.12e-105%"
+[1] 253
+[1] "PRAD_ACAT2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 10017
+    PP.H0.abf     PP.H1.abf     PP.H2.abf     PP.H3.abf     PP.H4.abf 
+4.940656e-323 3.080000e-105 1.600000e-218  1.000000e+00 6.680000e-103 
+[1] "PP abf for shared variant: 6.68e-101%"
+[1] 254
+[1] "PRAD_PLG"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 9955
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.12e-292 3.08e-105 3.65e-188  1.00e+00 5.31e-107 
+[1] "PP abf for shared variant: 5.31e-105%"
+[1] 255
+[1] "PRAD_IGF2R"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 10083
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.00e+00 3.08e-105 1.49e-288  1.00e+00 9.12e-107 
+[1] "PP abf for shared variant: 9.12e-105%"
+[1] 256
+[1] "PRAD_PLG"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 9955
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.12e-292 3.08e-105 3.65e-188  1.00e+00 5.31e-107 
+[1] "PP abf for shared variant: 5.31e-105%"
+[1] 257
+[1] "PRAD_ACAT2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 10017
+    PP.H0.abf     PP.H1.abf     PP.H2.abf     PP.H3.abf     PP.H4.abf 
+4.940656e-323 3.080000e-105 1.600000e-218  1.000000e+00 6.680000e-103 
+[1] "PP abf for shared variant: 6.68e-101%"
+[1] 258
+[1] "PRAD_IGF2R"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 10083
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.00e+00 3.08e-105 1.49e-288  1.00e+00 9.12e-107 
+[1] "PP abf for shared variant: 9.12e-105%"
+[1] 259
+[1] "PRAD_PLG"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 9955
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.12e-292 3.08e-105 3.65e-188  1.00e+00 5.31e-107 
+[1] "PP abf for shared variant: 5.31e-105%"
+[1] 260
+[1] "PRAD_PLG"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 9955
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.12e-292 3.08e-105 3.65e-188  1.00e+00 5.31e-107 
+[1] "PP abf for shared variant: 5.31e-105%"
+[1] 261
+[1] "PRAD_IGF2R"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 10083
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.00e+00 3.08e-105 1.49e-288  1.00e+00 9.12e-107 
+[1] "PP abf for shared variant: 9.12e-105%"
+[1] 262
+[1] "PRAD_PLG"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 9955
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.12e-292 3.08e-105 3.65e-188  1.00e+00 5.31e-107 
+[1] "PP abf for shared variant: 5.31e-105%"
+[1] 263
+[1] "PRAD_PRSS3"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 9039
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+2.00e-301  2.86e-02 4.73e-300  6.76e-01  2.95e-01 
+[1] "PP abf for shared variant: 29.5%"
+[1] 264
+[1] "PRAD_IL11RA"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 7720
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.07e-303  1.30e-03 8.24e-301  9.99e-01  7.28e-05 
+[1] "PP abf for shared variant: 0.00728%"
+[1] 265
+[1] "PRAD_CTSV"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 7805
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+2.19e-111  8.63e-02 2.32e-110  9.13e-01  9.24e-04 
+[1] "PP abf for shared variant: 0.0924%"
+[1] 266
+[1] "PRAD_IDI2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 11405
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.34e-104  8.09e-08  1.66e-97  1.00e+00  1.08e-09 
+[1] "PP abf for shared variant: 1.08e-07%"
+[1] 267
+[1] "PRAD_NUDT5"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 11262
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 5.41e-21  2.10e-01  1.84e-20  7.13e-01  7.63e-02 
+[1] "PP abf for shared variant: 7.63%"
+[1] 268
+[1] "PRAD_MSMB"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6088
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.00e+00 7.52e-100 1.52e-298  1.00e+00  8.04e-93 
+[1] "PP abf for shared variant: 8.04e-91%"
+[1] 269
+[1] "PRAD_MSMB"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6088
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.00e+00 7.52e-100 1.52e-298  1.00e+00  8.04e-93 
+[1] "PP abf for shared variant: 8.04e-91%"
+[1] 270
+[1] "PRAD_ASAH2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 7914
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+6.11e-299  2.65e-01 1.69e-298  7.34e-01  1.53e-03 
+[1] "PP abf for shared variant: 0.153%"
+[1] 271
+[1] "PRAD_MSMB"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6088
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.00e+00 7.52e-100 1.52e-298  1.00e+00  8.04e-93 
+[1] "PP abf for shared variant: 8.04e-91%"
+[1] 272
+[1] "PRAD_MSMB"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6088
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.00e+00 7.52e-100 1.52e-298  1.00e+00  8.04e-93 
+[1] "PP abf for shared variant: 8.04e-91%"
+[1] 273
+[1] "PRAD_LIPN"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8675
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+6.40e-283  4.38e-03 1.45e-280  9.96e-01  2.48e-05 
+[1] "PP abf for shared variant: 0.00248%"
+[1] 274
+[1] "PRAD_ARL3"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6160
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 8.12e-76  1.21e-10  6.72e-66  1.00e+00  2.77e-11 
+[1] "PP abf for shared variant: 2.77e-09%"
+[1] 275
+[1] "PRAD_NT5C2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 7020
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.96e-57  1.21e-10  1.62e-47  1.00e+00  7.10e-08 
+[1] "PP abf for shared variant: 7.1e-06%"
+[1] 276
+[1] "PRAD_AS3MT"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6547
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.82e-20  1.21e-10  2.33e-10  1.00e+00  5.83e-06 
+[1] "PP abf for shared variant: 0.000583%"
+[1] 277
+[1] "PRAD_SERPING1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8371
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+7.04e-299  1.32e-01 4.61e-298  8.65e-01  3.16e-03 
+[1] "PP abf for shared variant: 0.316%"
+[1] 278
+[1] "PRAD_ASRGL1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8083
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+6.12e-133  5.65e-04 1.08e-129  9.99e-01  1.83e-05 
+[1] "PP abf for shared variant: 0.00183%"
+[1] 279
+[1] "PRAD_KDELC2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 1836
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+3.96e-183  6.45e-06 2.06e-180  2.36e-03  9.98e-01 
+[1] "PP abf for shared variant: 99.8%"
+[1] 280
+[1] "PRAD_ART4"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8482
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.60e-304  1.29e-06 1.24e-298  1.00e+00  1.18e-08 
+[1] "PP abf for shared variant: 1.18e-06%"
+[1] 281
+[1] "PRAD_COL2A1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 9480
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.10e-05  5.35e-06  6.69e-01  3.25e-01  6.47e-03 
+[1] "PP abf for shared variant: 0.647%"
+[1] 282
+[1] "PRAD_PFKM"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 9149
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.74e-59  1.65e-05  1.06e-54  1.00e+00  2.18e-07 
+[1] "PP abf for shared variant: 2.18e-05%"
+[1] 283
+[1] "PRAD_MMAB"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8231
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+2.16e-279  1.83e-01 9.63e-279  8.16e-01  1.45e-03 
+[1] "PP abf for shared variant: 0.145%"
+[1] 284
+[1] "PRAD_MAP2K1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 9183
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.08e-15  3.23e-05  6.45e-11  1.00e+00  6.74e-07 
+[1] "PP abf for shared variant: 6.74e-05%"
+[1] 285
+[1] "PRAD_NMRAL1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 11098
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.51e-294  1.38e-01 9.46e-294  8.60e-01  2.05e-03 
+[1] "PP abf for shared variant: 0.205%"
+[1] 286
+[1] "PRAD_ATP1B2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 9066
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+9.11e-297  1.47e-11 6.20e-286  1.00e+00  5.95e-14 
+[1] "PP abf for shared variant: 5.95e-12%"
+[1] 287
+[1] "PRAD_SAT2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 9101
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.18e-150  1.47e-11 8.04e-140  1.00e+00  2.15e-13 
+[1] "PP abf for shared variant: 2.15e-11%"
+[1] 288
+[1] "PRAD_NTN1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 9719
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+2.94e-279  8.09e-02 3.34e-278  9.18e-01  1.11e-03 
+[1] "PP abf for shared variant: 0.111%"
+[1] 289
+[1] "PRAD_GNGT2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 7820
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.21e-72  1.13e-67  1.07e-05  1.00e+00  5.57e-07 
+[1] "PP abf for shared variant: 5.57e-05%"
+[1] 290
+[1] "PRAD_LPO"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 7444
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+6.57e-240  8.22e-03 7.68e-238  9.61e-01  3.04e-02 
+[1] "PP abf for shared variant: 3.04%"
+[1] 291
+[1] "PRAD_SERPINB13"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 9064
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+2.87e-126  3.64e-02 7.58e-125  9.63e-01  4.71e-04 
+[1] "PP abf for shared variant: 0.0471%"
+[1] 292
+[1] "PRAD_SPINT2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8689
+    PP.H0.abf     PP.H1.abf     PP.H2.abf     PP.H3.abf     PP.H4.abf 
+1.630417e-322  4.710000e-28 3.500000e-295  9.990000e-01  8.140000e-04 
+[1] "PP abf for shared variant: 0.0814%"
+[1] 293
+[1] "PRAD_PPP1R14A"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8711
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.68e-124  4.72e-28  3.57e-97  1.00e+00  6.96e-08 
+[1] "PP abf for shared variant: 6.96e-06%"
+[1] 294
+[1] "PRAD_SPINT2"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8689
+    PP.H0.abf     PP.H1.abf     PP.H2.abf     PP.H3.abf     PP.H4.abf 
+1.630417e-322  4.710000e-28 3.500000e-295  9.990000e-01  8.140000e-04 
+[1] "PP abf for shared variant: 0.0814%"
+[1] 295
+[1] "PRAD_PPP1R14A"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 8711
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.68e-124  4.72e-28  3.57e-97  1.00e+00  6.96e-08 
+[1] "PP abf for shared variant: 6.96e-06%"
+[1] 296
+[1] "PRAD_B3GNT8"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 2602
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+2.35e-314  2.69e-18 8.74e-297  1.00e+00  2.27e-18 
+[1] "PP abf for shared variant: 2.27e-16%"
+[1] 297
+[1] "PRAD_PSG5"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 10746
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+4.91e-303  6.84e-03 7.14e-301  9.93e-01  3.77e-04 
+[1] "PP abf for shared variant: 0.0377%"
+[1] 298
+[1] "PRAD_CEACAM8"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 9753
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 4.20e-16  5.59e-03  7.45e-14  9.93e-01  1.71e-03 
+[1] "PP abf for shared variant: 0.171%"
+[1] 299
+[1] "PRAD_PSG4"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 10770
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.04e-305  2.32e-02 4.37e-304  9.76e-01  8.56e-04 
+[1] "PP abf for shared variant: 0.0856%"
+[1] 300
+[1] "PRAD_IRF3"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 9531
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.09e-85  6.87e-02  1.48e-84  9.29e-01  2.65e-03 
+[1] "PP abf for shared variant: 0.265%"
+[1] 301
+[1] "PRAD_CD33"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 10925
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.00e+00  1.19e-74 3.02e-298  1.00e+00  6.97e-77 
+[1] "PP abf for shared variant: 6.97e-75%"
+[1] 302
+[1] "PRAD_KLK13"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 10674
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.00e+00  1.19e-74 2.53e-278  1.00e+00  1.50e-76 
+[1] "PP abf for shared variant: 1.5e-74%"
+[1] 303
+[1] "PRAD_SIGLEC5"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 11791
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.00e+00  1.19e-74 6.05e-302  1.00e+00  9.75e-77 
+[1] "PP abf for shared variant: 9.75e-75%"
+[1] 304
+[1] "PRAD_MAPRE1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6935
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.66e-90  8.46e-03  3.12e-88  9.91e-01  6.08e-04 
+[1] "PP abf for shared variant: 0.0608%"
+[1] 305
+[1] "PRAD_BPIFB1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 6946
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+3.59e-297  8.46e-03 4.21e-295  9.91e-01  6.06e-05 
+[1] "PP abf for shared variant: 0.00606%"
+[1] 306
+[1] "PRAD_TNFRSF6B"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 3409
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.08e-27  5.25e-18  3.95e-10  9.97e-01  3.42e-03 
+[1] "PP abf for shared variant: 0.342%"
+[1] 307
+[1] "PRAD_FAM3B"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 11958
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.35e-248  4.40e-07 3.07e-242  1.00e+00  3.90e-09 
+[1] "PP abf for shared variant: 3.9e-07%"
+[1] 308
+[1] "PRAD_MX1"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 12209
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+4.98e-306  4.40e-07 1.13e-299  1.00e+00  8.45e-09 
+[1] "PP abf for shared variant: 8.45e-07%"
+[1] 309
+[1] "PRAD_A4GALT"
+[1] "gwas has been loaded successfully"
+[1] "reading pqtls"
+[1] 9533
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+6.36e-267  4.11e-64 1.55e-203  1.00e+00  1.58e-66 
+[1] "PP abf for shared variant: 1.58e-64%"
+   user  system elapsed 
+644.219  64.684 660.054 

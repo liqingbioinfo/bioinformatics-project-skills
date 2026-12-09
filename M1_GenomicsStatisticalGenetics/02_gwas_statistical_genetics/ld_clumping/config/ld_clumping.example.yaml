@@ -1,0 +1,32 @@
+# Configuration for run_ld_clumping.sh. Follows the M1 config convention (../../../config/README.md).
+# Values marked "from original scripts" were copied from
+# ../../meta_analysis/ibd_metal_pipeline/src_clean/LD_clump_meta/clumping_EURref_EURmeta.sh.
+# Paths are placeholders. Never put credentials here.
+
+BUILD: hg38               # GWAS variant IDs and reference panel must share build and ID scheme (rsID here)
+CHROMS: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+
+SOFTWARE:
+  plink: plink            # PLINK 1.9; the original run logs report PLINK v1.90b7.2
+
+REFERENCE_PANEL:
+  # Choose the panel that matches the ancestry of the GWAS. For a multi-ancestry meta-analysis the
+  # original analysis clumped against both EUR and EAS panels and compared results; LD from a
+  # single panel is an approximation for mixed-ancestry summary statistics.
+  name: 1KG_hg38_EUR
+  bfile_template: /path/to/reference/1KG_hg38/EUR/processed/chr{chrom}.EUR   # PLINK .bed/.bim/.fam prefix
+
+INPUT:
+  gwas_dir: /path/to/clumping/input
+  gwas_files: [EUR_CD_500k.txt, EUR_UC_500k.txt, EUR_IBD_500k.txt]   # from original scripts
+  snp_field: SNP          # PLINK default; must match the reference .bim IDs
+  p_field: P              # PLINK default
+
+CLUMP:
+  p1: 5.0e-8              # from original scripts; index-variant threshold (genome-wide significance)
+  p2: 0.01                # PLINK default (the original scripts did not set it)
+  r2: 0.6                 # from original scripts
+  kb: 500                 # from original scripts
+
+OUTPUT:
+  dir: /path/to/results/ld_clumping/EUR_meta_EURref

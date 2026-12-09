@@ -1,0 +1,27 @@
+# Configuration for proximity_genes.R. Follows the M1 config convention (../../../config/README.md).
+# Paths are placeholders. Never put credentials here.
+
+BUILD: hg38                  # variants and GTF must use the same build; positions are 1-based
+
+INPUT:
+  # One row per variant, e.g. lead variants from ../../02_gwas_statistical_genetics/ld_clumping.
+  variants_file: /path/to/lead_variants.tsv
+  columns:                   # column names in variants_file ("chr" prefixes are accepted)
+    id: SNP
+    chrom: CHR
+    pos: POS
+
+REFERENCE:
+  # The original analyses used GENCODE v26 (hg38) for the protein/expression work, and v19 for hg19.
+  gtf: /path/to/gencode.v26.annotation.gtf.gz
+
+WINDOW:
+  # 500 kb matches the flank used around GWAS lead variants in the original coloc work.
+  # The window is a convention, not evidence: report it with the results.
+  flank_bp: 500000
+
+FILTERS:
+  gene_types: [protein_coding]   # GENCODE gene_type values to keep; [] keeps all genes
+
+OUTPUT:
+  file: /path/to/results/proximity_genes.tsv

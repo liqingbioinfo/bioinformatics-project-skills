@@ -1,0 +1,46 @@
+# Configuration for run_genotype_qc.sh. Follows the M1 config convention (../../../config/README.md).
+# Thresholds marked "from original" were copied from GenotypeProcessCode_202605.sh.
+# Cohort names below mirror that script's structure; paths and sample lists are placeholders.
+# Never put credentials (e.g. imputation-server passwords) in this file.
+
+BUILD: hg38                  # TOPMed-imputed VCFs are GRCh38 with "chr" prefixes
+CHROMS: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+
+SOFTWARE:
+  bcftools: bcftools
+  plink2: plink2
+  parallel_jobs: 4           # chromosomes processed at the same time
+
+# One entry per imputed cohort.
+#   vcf_template            per-chromosome VCF ({chrom}) or one genome-wide VCF
+#   split_by_region         true for a genome-wide VCF: restricts each job with --regions chr{chrom}
+#   set_id_chr_pos_ref_alt  true when the cohort's VCF lacks variant IDs (original: two cohorts)
+#   samples_file            optional: keep only these samples at the filtering step
+COHORTS:
+  - name: COHORT_A
+    vcf_template: /path/to/COHORT_A/chr{chrom}.dose.vcf.gz
+    samples_file: /path/to/COHORT_A/samples_to_keep.txt
+  - name: COHORT_B
+    vcf_template: /path/to/COHORT_B/COHORT_B_TOPMed.vcf.gz
+    split_by_region: true
+    set_id_chr_pos_ref_alt: true
+
+IMPUTED_VCF_FILTER:
+  min_r2: 0.3                # from original; imputation quality (INFO/R2 from minimac/TOPMed)
+  min_maf: 0.001             # from original; INFO/MAF. Lenient here; the stricter MAF filter is in GENOTYPE_QC
+
+MERGE:
+  target_samples_file: /path/to/target_samples.txt   # from original structure (samples with phenotype data); "none" keeps all
+
+GENOTYPE_QC:
+  maf: 0.01                  # from original
+  geno: 0.01                 # from original; maximum per-variant missingness
+  hwe: 1.0e-6                # from original
+
+PCA:
+  indep_pairwise: [200, 100, 0.1]   # from original: window (variants), step, r2
+  n_pcs: 10                         # PLINK2 default; the original did not set it
+
+OUTPUT:
+  dir: /path/to/results/genotype_qc
+  prefix: STUDY_v1

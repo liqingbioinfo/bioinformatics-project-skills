@@ -1,0 +1,48 @@
+
+######## Data processing for Meta-analysis, LD clumping, and novel loci selection ###########
+
+1_liftover.R - converting grch 37 build to 38 build (Ng 17 paper)
+
+2_pre_meta_process.R - format original GWAS data for Metal 
+
+3_select_IBD_known_snp.R - select previously reported GWAS significant SNPs from previous GWASs
+
+4_map_IBD_known_snp.R - map rsid, ref, alt, MAF to the previously reported GWAS significant SNPs for LD clumping, and format data.
+
+5_select_meta_loci.s1.R - selecting the current GWAS meta significant SNPs (p<5e-08)
+
+6_meta_res_process.R - map rsid, ref, alt, MAF to the current GWAS meta significant SNPs and format data.
+
+7_select_meta_loci.s2.R - applying filters (eg., distance, MAF) and selecting novel loci; format data for clumping; selecting lead variants from clumped results
+
+8_GWASmeta_SS_process.R - map rsid, ref, alt allele, MAF for GWAS meta summary statistics.
+
+
+
+######### Meta analysis #############
+
+metal.sh - shell script for running metal (EUR meta)
+metal_cd.txt, metal_uc.txt, and metal_ibd.txt are input files for metal.sh 
+
+metal_EAS.sh - shell script for running metal (EASEUR meta)
+metal_EAS_cd.txt, metal_EAS_uc.txt, metal_EAS_ibd.txt are input files for metal_EAS.sh 
+
+
+######### LD clumping for current GWAS meta significant SNPs /nobackup/sbcs/lyul1/IBD/scr_clean/LD_clump_meta/* ###########
+
+clumping_EURref_EURmeta.sh - LD clumping for EUR GWAS meta using 1KG EUR Ref 
+
+clumping_EURref_EAEUmeta.sh  - LD clumping for EUREAS GWAS meta using 1KG EUR Ref 
+
+clumping_EASref.sh - LD clumping for EUREAS GWAS meta using 1KG EAS Ref 
+
+
+
+######### LD clumping for previously reference SNPs /nobackup/sbcs/lyul1/IBD/scr_clean/LD_clump_known_snp/* ###########
+
+clumping_EURgwas.sh - LD clumping for EUR gwas reference list using 1KG EUR Ref 
+
+clumpingEASEURgwas.sh - LD clumping for EUREAS reference list using 1KG EUR Ref 
+
+clumping_EAref.sh - LD clumping for EUREAS reference list using 1KG EAS Ref 
+

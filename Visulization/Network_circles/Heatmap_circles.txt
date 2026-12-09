@@ -1,0 +1,33 @@
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+# Generate random correlation matrix as an example
+np.random.seed(0)
+corr_mat = np.random.rand(10, 10)
+
+# Create a circle plot to represent correlation coefficients
+fig, ax = plt.subplots(figsize=(8, 8))
+mask = np.triu(np.ones_like(corr_mat, dtype=bool))
+cmap = sns.diverging_palette(220, 20, as_cmap=True)
+sns.heatmap(corr_mat, mask=mask, cmap=cmap, vmax=1, vmin=-1,
+            center=0, square=True, linewidths=0.5, cbar_kws={"shrink": 0.5},
+            annot=True, fmt=".2f", ax=ax)
+
+# Add circles to represent correlation coefficients
+for i in range(corr_mat.shape[0]):
+    for j in range(corr_mat.shape[1]):
+        if i != j:
+            circle_size = abs(corr_mat[i, j]) * 0.2
+            circle_color = cmap((corr_mat[i, j] + 1) / 2)
+            circle = plt.Circle((i+0.5, j+0.5), radius=circle_size,
+                                color=circle_color, alpha=0.5)
+            ax.add_patch(circle)
+
+# Add axis labels and title
+ax.set_xticklabels(ax.get_xticklabels(), rotation=45, ha="right")
+ax.set_yticklabels(ax.get_yticklabels(), rotation=0)
+plt.title('Correlation among H2BNTac sites')
+
+plt.show()

@@ -1,0 +1,39 @@
+#Chromosome: The name of the chromosome where the peak is located.
+#Start position: The genomic start position of the peak.
+#End position: The genomic end position of the peak.
+#Name/ID: An optional identifier for the peak.
+#Score: The score or confidence value associated with the peak.
+#Strand: The strand of the peak (usually '+' or '-').
+#Fold change: The fold change value representing the enrichment of the peak.
+#-log10(p-value): The negative logarithm of the p-value associated with the peak.
+#-log10(q-value): The negative logarithm of the false discovery rate (q-value) associated with the peak.
+#Peak summit: The summit or highest point of the peak.
+#Peak tags: The number of tags or reads associated with the peak.
+
+
+import pybedtools
+import matplotlib.pyplot as plt
+
+# Read the NarrowPeak or BED file
+bed_file = pybedtools.BedTool('/work/long_lab/qli/Breat_TFs_SNPs/Cistrome/human_factor/6559_sort_peaks.narrowPeak.bed')
+
+# Extract the genomic coordinates from the file
+genomic_coordinates = [(feature.chrom, feature.start, feature.end) for feature in bed_file]
+peak_values = [float(feature.fields[8]) for feature in bed_file]
+
+# Prepare the data for plotting
+x = range(len(genomic_coordinates))
+y = [end - start for _, start, end in genomic_coordinates]
+
+# Create the plot
+plt.bar(x, y)
+plt.xlabel('Features')
+plt.ylabel('Length')
+plt.title('NarrowPeak/BED File Plot')
+
+# Customize the x-axis labels if needed
+# plt.xticks(x, [feature_name for feature_name, _, _ in genomic_coordinates], rotation=90)
+
+# Show the plot
+plt.show()
+

@@ -1,0 +1,152 @@
+SNP	Chr	position	phenotype	annotation
+rs0	1	37973948	Absorptive cells	SF3A3
+rs1	1	37973948	Stem	SF3A3*
+rs2	1	38001188	Stem	FHL3*
+rs3	1	38868534	Absorptive cells	MYCBP
+rs4	1	54824157	Absorptive cells	LEXM
+rs5	1	111195854	Absorptive cells	DENND2D*
+rs6	1	183084526	Absorptive cells	LAMC1*
+rs7	1	183084526	Stem	LAMC1
+rs8	1	183215569	Absorptive cells	LAMC2
+rs9	1	183535231	Absorptive cells	SMG7
+rs10	1	183628301	Absorptive cells	ARPC5
+rs11	1	183628301	Stem	ARPC5
+rs12	1	183649860	Absorptive cells	APOBEC4
+rs13	1	214012341	Absorptive cells	PROX1*
+rs14	1	214012341	Stem	PROX1*
+rs15	2	112087270	Stem	TMEM87B*
+rs16	2	198632799	Absorptive cells	AC019330+
+rs17	2	199370383	Absorptive cells	SATB2
+rs18	2	218235725	Stem	ARPC2
+rs19	2	218308592	Absorptive cells	PNKD*
+rs20	2	218283389	Absorptive cells	TMBIM1
+rs21	2	218283389	Goblet	TMBIM1*
+rs22	2	218283389	Stem	TMBIM1
+rs23	3	39148208	Stem	CSRNP1*
+rs24	3	40311054	Absorptive cells	EIF1B
+rs25	3	52509916	Absorptive cells	STAB1
+rs26	3	52866907	Absorptive cells	TMEM110*
+rs27	3	52866907	Stem	TMEM110*
+rs28	3	52975161	Absorptive cells	SFMBT1*
+rs29	3	52975161	Stem	SFMBT1*
+rs30	3	64268859	Absorptive cells	PRICKLE2*
+rs31	3	113249231	Absorptive cells	BOC*
+rs32	3	114047127	Absorptive cells	QTRT2
+rs33	3	133992440	Absorptive cells	SLCO2A1*
+rs34	4	105212845	Absorptive cells	TET2
+rs35	4	105212845	Stem	TET2*
+rs36	4	141685293	Stem	IL15
+rs37	6	12086880	Absorptive cells	HIVEP1
+rs38	6	30584277	Absorptive cells	ABCF1
+rs39	6	30584277	Stem	ABCF1
+rs40	6	31150338	Absorptive cells	CCHCR1
+rs41	6	31536333	Stem	DDX39B
+rs42	6	31655313	Stem	APOM
+rs43	6	32173154	Stem	AGPAT1
+rs44	6	32209455	Stem	NOTCH4
+rs45	6	36681899	Absorptive cells	CDKN1A
+rs46	6	41710118	Absorptive cells	TFEB*
+rs47	6	55814604	Absorptive cells	BMP5*
+rs48	6	55814604	Stem	BMP5*
+rs49	7	45917059	Absorptive cells	IGFBP3
+rs50	7	73737480	Absorptive cells	ABHD11*
+rs51	7	73737480	Goblet	ABHD11
+rs52	7	73816117	Absorptive cells	CLDN4*
+rs53	7	73838562	Absorptive cells	WBSCR27*
+rs54	7	99898279	Absorptive cells	TRIM4*
+rs55	7	99898279	Goblet	TRIM4*
+rs56	7	99898279	Stem	TRIM4*
+rs57	7	130891184	Absorptive cells	LINC00513*
+rs58	7	130895059	Absorptive cells	AC058791+*
+rs59	7	130895059	Stem	AC058791+*
+rs60	8	116807983	Stem	UTP23
+rs61	8	127417179	Stem	POU5F1B
+rs62	8	127738434	Absorptive cells	MYC
+rs63	8	127947641	Absorptive cells	TMEM75
+rs64	8	127947641	Stem	TMEM75
+rs65	9	110250225	Absorptive cells	TXN*
+rs66	9	110250225	Goblet	TXN*
+rs67	9	110250225	Stem	TXN*
+rs68	10	50777906	Goblet	ASAH2B
+rs69	10	50777906	Stem	ASAH2B
+rs70	10	50842542	Absorptive cells	A1CF
+rs71	10	58672288	Absorptive cells	BICC1*
+rs72	10	89612534	Absorptive cells	PANK1
+rs73	10	99682873	Stem	ENTPD7
+rs74	11	61830167	Stem	FADS2
+rs75	11	66286875	Stem	YIF1A*
+rs76	11	74461285	Absorptive cells	KCNE3
+rs77	11	101662063	Stem	TRPC6
+rs78	11	110447382	Absorptive cells	FDX1
+rs79	11	110645115	Absorptive cells	ARHGAP20
+rs80	11	110645115	Stem	ARHGAP20
+rs81	11	111297916	Absorptive cells	COLCA1*
+rs82	11	111297916	Stem	COLCA1*
+rs83	11	111303645	Absorptive cells	COLCA2*
+rs84	11	130462807	Stem	ADAMTS15*
+rs85	12	49447004	Stem	SPATS2
+rs86	12	49562348	Goblet	MCRS1
+rs87	12	50092842	Absorptive cells	SMARCD1
+rs88	12	50116218	Absorptive cells	COX14
+rs89	12	50116218	Stem	COX14
+rs90	12	50229667	Absorptive cells	LIMA1*
+rs91	12	50436193	Stem	LARP4
+rs92	12	50626826	Absorptive cells	DIP2B
+rs93	12	50626826	Stem	DIP2B
+rs94	12	50792416	Stem	ATF1*
+rs95	12	57170922	Absorptive cells	LRP1
+rs96	12	111928017	Absorptive cells	ADAM1B
+rs97	12	112067855	Stem	NAA25
+rs98	12	123266652	Absorptive cells	CDK2AP1*
+rs99	13	36824164	Stem	RFXAP
+rs100	13	36882798	Absorptive cells	SMAD9*
+rs101	13	36882798	Stem	SMAD9*
+rs102	14	50901313	Absorptive cells	PYGL*
+rs103	14	52037015	Absorptive cells	NID2*
+rs104	14	52037015	Stem	NID2*
+rs105	14	58641144	Absorptive cells	DACT1*
+rs106	14	99220405	Absorptive cells	BCL11B*
+rs107	15	33588533	Stem	RYR3
+rs108	15	66742538	Absorptive cells	SMAD6*
+rs109	15	66742538	Stem	SMAD6*
+rs110	15	90195141	Stem	SEMA4B
+rs111	15	90587635	Stem	CRTC3
+rs112	16	68553081	Absorptive cells	ZFP90
+rs113	16	68553081	Stem	ZFP90*
+rs114	16	68786386	Absorptive cells	CDH1*
+rs115	16	69329608	Absorptive cells	PDF
+rs116	17	889541	Stem	NXN
+rs117	17	10799506	Absorptive cells	LINC00675
+rs118	17	39327583	Absorptive cells	FBXL20*
+rs119	17	39327583	Stem	FBXL20*
+rs120	17	39427785	Absorptive cells	MED1
+rs121	17	39683959	Absorptive cells	PGAP3*
+rs122	17	39709170	Absorptive cells	ERBB2*
+rs123	17	39810951	Absorptive cells	IKZF3
+rs124	17	83087405	Absorptive cells	METRNL*
+rs125	17	83098682	Absorptive cells	AC144831+*
+rs126	17	83105582	Absorptive cells	AC144831+*
+rs127	18	3435793	Absorptive cells	TGIF1
+rs128	19	33021740	Absorptive cells	RHPN2
+rs129	19	40758013	Absorptive cells	SNRPA
+rs130	19	48700960	Stem	FUT2*
+rs131	19	58547406	Stem	TRIM28*
+rs132	19	58553345	Absorptive cells	CHMP2A*
+rs133	19	58567753	Absorptive cells	MZF1*
+rs134	20	6773972	Absorptive cells	BMP2
+rs135	20	6773972	Stem	BMP2
+rs136	20	34553599	Stem	MAP1LC3A
+rs137	20	34988920	Stem	MYH7B
+rs138	20	35047637	Absorptive cells	TRPC4AP
+rs139	20	50135994	Absorptive cells	TMEM189
+rs140	20	50744169	Stem	PARD6B
+rs141	20	62387818	Stem	RPS21
+rs142	20	62397958	Stem	CABLES2
+rs143	20	62418885	Absorptive cells	RBBP8NL
+rs144	20	63737693	Stem	LIME1
+rs145	21	46208482	Absorptive cells	LSS
+rs146	21	46384945	Stem	PCNT*
+rs147	22	23836815	Stem	DERL3*
+rs148	22	28970539	Absorptive cells	ZNRF3*
+rs149	22	28970539	Stem	ZNRF3*
+rs150	22	43270335	Absorptive cells	SCUBE1

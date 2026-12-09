@@ -1,0 +1,884 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="-1000,-1000,2000,2000"
+   width="2000"
+   height="2000"
+   style="max-width: 100%; height: auto; height: intrinsic;"
+   font-family="sans-serif"
+   font-size="64"
+   version="1.1"
+   id="svg58"
+   sodipodi:docname="Protein_Drugs_Pairs.svg"
+   inkscape:version="1.4 (86a8ad7, 2024-10-11)"
+   inkscape:export-filename="Protein_Drugs_Pairs.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs58" />
+  <sodipodi:namedview
+     id="namedview58"
+     pagecolor="#ffffff"
+     bordercolor="#cccccc"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="1"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.50840978"
+     inkscape:cx="770.04813"
+     inkscape:cy="752.34587"
+     inkscape:window-width="1920"
+     inkscape:window-height="974"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="a32" />
+  <g
+     fill="none"
+     stroke="#555"
+     stroke-opacity="0.4"
+     stroke-width="6"
+     id="g29">
+    <path
+       d="M0,0C-32.356,197.365,192.71,-53.506,385.42,-107.011"
+       stroke="#555"
+       stroke-width="6"
+       id="path1" />
+    <path
+       d="M0,0C-32.356,197.365,63.86,189.531,127.721,379.061"
+       stroke="#555"
+       stroke-width="6"
+       id="path2" />
+    <path
+       d="M0,0C-32.356,197.365,-42.994,195.324,-85.988,390.648"
+       stroke="#555"
+       stroke-width="6"
+       id="path3" />
+    <path
+       d="M0,0C-32.356,197.365,-152.432,129.477,-304.865,258.955"
+       stroke="#555"
+       stroke-width="6"
+       id="path4" />
+    <path
+       d="M0,0C-32.356,197.365,-165.538,-112.237,-331.076,-224.475"
+       stroke="#555"
+       stroke-width="6"
+       id="path5" />
+    <path
+       d="M385.42,-107.011C578.13,-160.517,128.982,-585.972,171.976,-781.296"
+       stroke="#d15c6b"
+       stroke-width="8"
+       id="path6" />
+    <path
+       d="M385.42,-107.011C578.13,-160.517,251.933,-544.545,335.911,-726.06"
+       stroke="#d15c6b"
+       stroke-width="8"
+       id="path7" />
+    <path
+       d="M385.42,-107.011C578.13,-160.517,363.105,-477.656,484.139,-636.874"
+       stroke="#8fb943"
+       stroke-width="8"
+       id="path8" />
+    <path
+       d="M385.42,-107.011C578.13,-160.517,457.297,-388.432,609.73,-517.909"
+       stroke="#8fb943"
+       stroke-width="8"
+       id="path9" />
+    <path
+       d="M385.42,-107.011C578.13,-160.517,530.107,-281.045,706.81,-374.727"
+       stroke="#8fb943"
+       stroke-width="8"
+       id="path10" />
+    <path
+       d="M385.42,-107.011C578.13,-160.517,578.13,-160.517,770.84,-214.023"
+       stroke="#8386ab"
+       stroke-width="14"
+       id="path11" />
+    <path
+       d="M385.42,-107.011C578.13,-160.517,599.12,-32.483,798.827,-43.311"
+       stroke="#8fb943"
+       stroke-width="8"
+       id="path12" />
+    <path
+       d="M385.42,-107.011C578.13,-160.517,592.096,97.069,789.461,129.426"
+       stroke="#d15c6b"
+       stroke-width="8"
+       id="path13" />
+    <path
+       d="M385.42,-107.011C578.13,-160.517,557.386,222.083,743.181,296.111"
+       stroke="#8fb943"
+       stroke-width="8"
+       id="path14" />
+    <path
+       d="M385.42,-107.011C578.13,-160.517,496.613,336.712,662.151,448.95"
+       stroke="#8fb943"
+       stroke-width="8"
+       id="path15" />
+    <path
+       d="M385.42,-107.011C578.13,-160.517,412.62,435.597,550.16,580.796"
+       stroke="#d15c6b"
+       stroke-width="8"
+       id="path16" />
+    <path
+       d="M127.721,379.061C191.581,568.592,191.581,568.592,255.441,758.123"
+       stroke="#78b9d2"
+       stroke-width="8"
+       id="path17" />
+    <path
+       d="M-85.988,390.648C-128.982,585.972,-64.871,596.483,-86.495,795.31"
+       stroke="#78b9d2"
+       stroke-width="8"
+       id="path18" />
+    <path
+       d="M-85.988,390.648C-128.982,585.972,-191.581,568.592,-255.441,758.123"
+       stroke="#78b9d2"
+       stroke-width="8"
+       id="path19" />
+    <path
+       d="M-304.865,258.955C-457.297,388.432,-412.62,435.597,-550.16,580.796"
+       stroke="#78b9d2"
+       stroke-width="8"
+       id="path20" />
+    <path
+       d="M-304.865,258.955C-457.297,388.432,-496.613,336.712,-662.151,448.95"
+       stroke="#78b9d2"
+       stroke-width="8"
+       id="path21" />
+    <path
+       d="M-331.076,-224.475C-496.613,-336.712,-592.096,97.069,-789.461,129.426"
+       stroke="#78b9d2"
+       stroke-width="8"
+       id="path22" />
+    <path
+       d="M-331.076,-224.475C-496.613,-336.712,-599.12,-32.483,-798.827,-43.311"
+       stroke="#8386ab"
+       stroke-width="14"
+       id="path23" />
+    <path
+       d="M-331.076,-224.475C-496.613,-336.712,-578.13,-160.517,-770.84,-214.023"
+       stroke="#78b9d2"
+       stroke-width="8"
+       id="path24" />
+    <path
+       d="M-331.076,-224.475C-496.613,-336.712,-530.107,-281.045,-706.81,-374.727"
+       stroke="#8fb943"
+       stroke-width="8"
+       id="path25" />
+    <path
+       d="M-331.076,-224.475C-496.613,-336.712,-457.297,-388.432,-609.73,-517.909"
+       stroke="#8fb943"
+       stroke-width="8"
+       id="path26" />
+    <path
+       d="M-331.076,-224.475C-496.613,-336.712,-363.105,-477.656,-484.139,-636.874"
+       stroke="#d15c6b"
+       stroke-width="8"
+       id="path27" />
+    <path
+       d="M-331.076,-224.475C-496.613,-336.712,-251.933,-544.545,-335.911,-726.06"
+       stroke="#d15c6b"
+       stroke-width="8"
+       id="path28" />
+    <path
+       d="M-331.076,-224.475C-496.613,-336.712,-128.982,-585.972,-171.976,-781.296"
+       stroke="#d15c6b"
+       stroke-width="8"
+       id="path29" />
+  </g>
+  <g
+     id="g58">
+    <a
+       xlink:href="https://github.com/prefuse/Flare/tree/master/flare/src/"
+       target="_blank"
+       transform="rotate(99.31034482758619) translate(0,0)"
+       id="a29">
+      <circle
+         fill="#555"
+         r="7"
+         id="circle29" />
+      <title
+         id="title29" />
+      <text
+         transform="rotate(180)"
+         dy="0.32em"
+         x="6"
+         text-anchor="start"
+         paint-order="stroke"
+         stroke="#fff"
+         stroke-width="3"
+         style="font-size: 64px;"
+         id="text29" />
+    </a>
+    <a
+       xlink:href="https://github.com/prefuse/Flare/tree/master/flare/src//Protein1"
+       target="_blank"
+       transform="matrix(0.69368743,-0.19175281,0.19260137,0.6906312,386.66333,-112.57327)"
+       id="a30"
+       style="stroke-width:1.3921">
+      <circle
+         fill="#555555"
+         r="5.5"
+         id="circle30"
+         cx="0"
+         cy="0"
+         style="stroke-width:1.93793" />
+      <title
+         id="title30">.Protein1</title>
+      <text
+         x="180.80052"
+         text-anchor="end"
+         paint-order="stroke"
+         stroke="#ffffff"
+         stroke-width="4.17629"
+         style="font-size:73.2222px"
+         id="text30"
+         y="-25.682154"
+         transform="matrix(0.95506645,0.28147516,-0.28138287,0.96411901,0,0)">Gene1</text>
+    </a>
+    <a
+       xlink:href="https://github.com/prefuse/Flare/tree/master/flare/src//Protein2"
+       target="_blank"
+       transform="matrix(0.26296876,0.78192932,-0.78046348,0.26346266,109.93694,379.83761)"
+       id="a31"
+       style="stroke-width:1.21308">
+      <circle
+         fill="#555555"
+         r="5.5"
+         id="circle31"
+         cx="0"
+         cy="0"
+         style="stroke-width:1.47156" />
+      <title
+         id="title31">.Protein2</title>
+      <text
+         x="-6"
+         text-anchor="end"
+         paint-order="stroke"
+         stroke="#ffffff"
+         stroke-width="3.63924"
+         style="font-size:64px"
+         id="text31">Gene2</text>
+    </a>
+    <a
+       xlink:href="https://github.com/prefuse/Flare/tree/master/flare/src//Protein3"
+       target="_blank"
+       transform="matrix(-0.16989763,0.77453665,-0.77185272,-0.17048841,-90.691244,391.56682)"
+       id="a32"
+       style="stroke-width:1.2631">
+      <circle
+         fill="#555555"
+         r="5.5"
+         id="circle32"
+         cx="0"
+         cy="0"
+         style="stroke-width:1.59542" />
+      <title
+         id="title32">.Protein3</title>
+      <text
+         transform="matrix(-0.999593,-1.8833761e-4,-1.8833761e-4,-1.0004072,0,0)"
+         x="6.2423134"
+         text-anchor="start"
+         paint-order="stroke"
+         stroke="#ffffff"
+         stroke-width="3.7893"
+         style="font-size:66.5148px"
+         id="text32"
+         y="1.7536798">Gene3</text>
+    </a>
+    <a
+       xlink:href="https://github.com/prefuse/Flare/tree/master/flare/src//Protein4"
+       target="_blank"
+       transform="matrix(-0.64284396,0.54587449,-0.54603658,-0.64265314,-305.96167,260.16171)"
+       id="a33"
+       style="stroke-width:1.18579">
+      <circle
+         fill="#555555"
+         r="5.5"
+         id="circle33"
+         cx="0"
+         cy="0"
+         style="stroke-width:1.73973" />
+      <title
+         id="title33">.Protein4</title>
+      <text
+         transform="scale(-1)"
+         x="6"
+         text-anchor="start"
+         paint-order="stroke"
+         stroke="#ffffff"
+         stroke-width="3.55736"
+         style="font-size:64px"
+         id="text33">Gene4</text>
+    </a>
+    <a
+       xlink:href="https://github.com/prefuse/Flare/tree/master/flare/src//Protein5"
+       target="_blank"
+       transform="matrix(-0.59166423,-0.40070414,0.4011583,-0.59099439,-253.66484,-382.02559)"
+       id="a34"
+       style="stroke-width:1.39971">
+      <circle
+         fill="#555555"
+         r="5.5"
+         id="circle34"
+         cx="-35.216892"
+         cy="-240.71019"
+         style="stroke-width:1.95919" />
+      <title
+         id="title34">.Protein5</title>
+      <text
+         transform="matrix(-0.83661233,0.53848047,-0.5435289,-0.84545765,0,0)"
+         x="-190.45682"
+         text-anchor="start"
+         paint-order="stroke"
+         stroke="#ffffff"
+         stroke-width="4.19913"
+         style="font-size:75.8614px"
+         id="text34"
+         y="258.47983">Gene5</text>
+    </a>
+    <a
+       xlink:href="https://github.com/prefuse/Flare/blob/master/flare/src//Protein1/Drug1.as"
+       target="_blank"
+       transform="rotate(-77.58620689655173) translate(800,0)"
+       id="a35">
+      <circle
+         fill="#999"
+         r="4"
+         id="circle35" />
+      <title
+         id="title35">.Protein1.Drug1</title>
+      <text
+         dy="0.32em"
+         x="6"
+         text-anchor="start"
+         paint-order="stroke"
+         stroke="#fff"
+         stroke-width="3"
+         style="font-size: 64px;"
+         id="text35"
+         transform="rotate(0)">Drug1</text>
+    </a>
+    <a
+       xlink:href="https://github.com/prefuse/Flare/blob/master/flare/src//Protein1/Drug2.as"
+       target="_blank"
+       transform="rotate(-65.17241379310344) translate(800,0)"
+       id="a36">
+      <circle
+         fill="#999"
+         r="4"
+         id="circle36" />
+      <title
+         id="title36">.Protein1.Drug2</title>
+      <text
+         dy="0.32em"
+         x="6"
+         text-anchor="start"
+         paint-order="stroke"
+         stroke="#fff"
+         stroke-width="3"
+         style="font-size: 64px;"
+         id="text36"
+         transform="rotate(0)">Drug2</text>
+    </a>
+    <a
+       xlink:href="https://github.com/prefuse/Flare/blob/master/flare/src//Protein1/Drug3.as"
+       target="_blank"
+       transform="rotate(-52.758620689655174) translate(800,0)"
+       id="a37">
+      <circle
+         fill="#999"
+         r="4"
+         id="circle37" />
+      <title
+         id="title37">.Protein1.Drug3</title>
+      <text
+         dy="0.32em"
+         x="6"
+         text-anchor="start"
+         paint-order="stroke"
+         stroke="#fff"
+         stroke-width="3"
+         style="font-size: 64px;"
+         id="text37"
+         transform="rotate(0)">Drug3</text>
+    </a>
+    <a
+       xlink:href="https://github.com/prefuse/Flare/blob/master/flare/src//Protein1/Drug4.as"
+       target="_blank"
+       transform="rotate(-40.3448275862069) translate(800,0)"
+       id="a38">
+      <circle
+         fill="#999"
+         r="4"
+         id="circle38" />
+      <title
+         id="title38">.Protein1.Drug4</title>
+      <text
+         dy="0.32em"
+         x="6"
+         text-anchor="start"
+         paint-order="stroke"
+         stroke="#fff"
+         stroke-width="3"
+         style="font-size: 64px;"
+         id="text38"
+         transform="rotate(0)">Drug4</text>
+    </a>
+    <a
+       xlink:href="https://github.com/prefuse/Flare/blob/master/flare/src//Protein1/Drug5.as"
+       target="_blank"
+       transform="rotate(-27.93103448275862) translate(800,0)"
+       id="a39">
+      <circle
+         fill="#999"
+         r="4"
+         id="circle39" />
+      <title
+         id="title39">.Protein1.Drug5</title>
+      <text
+         dy="0.32em"
+         x="6"
+         text-anchor="start"
+         paint-order="stroke"
+         stroke="#fff"
+         stroke-width="3"
+         style="font-size: 64px;"
+         id="text39"
+         transform="rotate(0)">Drug5</text>
+    </a>
+    <a
+       xlink:href="https://github.com/prefuse/Flare/blob/master/flare/src//Protein1/Drug6.as"
+       target="_blank"
+       transform="rotate(-15.517241379310349) translate(800,0)"
+       id="a40">
+      <circle
+         fill="#999"
+         r="4"
+         id="circle40" />
+      <title
+         id="title40">.Protein1.Drug6</title>
+      <text
+         dy="0.32em"
+         x="6"
+         text-anchor="start"
+         paint-order="stroke"
+         stroke="#fff"
+         stroke-width="3"
+         style="font-size: 64px;"
+         id="text40"
+         transform="rotate(0)">Drug6</text>
+    </a>
+    <a
+       xlink:href="https://github.com/prefuse/Flare/blob/master/flare/src//Protein1/Drug7.as"
+       target="_blank"
+       transform="rotate(-3.103448275862064) translate(800,0)"
+       id="a41">
+      <circle
+         fill="#999"
+         r="4"
+         id="circle41" />
+      <title
+         id="title41">.Protein1.Drug7</title>
+      <text
+         dy="0.32em"
+         x="6"
+         text-anchor="start"
+         paint-order="stroke"
+         stroke="#fff"
+         stroke-width="3"
+         style="font-size: 64px;"
+         id="text41"
+         transform="rotate(0)">Drug7</text>
+    </a>
+    <a
+       xlink:href="https://github.com/prefuse/Flare/blob/master/flare/src//Protein1/Drug8.as"
+       target="_blank"
+       transform="rotate(9.310344827586206) translate(800,0)"
+       id="a42">
+      <circle
+         fill="#999"
+         r="4"
+         id="circle42" />
+      <title
+         id="title42">.Protein1.Drug8</title>
+      <text
+         dy="0.32em"
+         x="6"
+         text-anchor="start"
+         paint-order="stroke"
+         stroke="#fff"
+         stroke-width="3"
+         style="font-size: 64px;"
+         id="text42"
+         transform="rotate(0)">Drug8</text>
+    </a>
+    <a
+       xlink:href="https://github.com/prefuse/Flare/blob/master/flare/src//Protein1/Drug9.as"
+       target="_blank"
+       transform="rotate(21.72413793103449) translate(800,0)"
+       id="a43">
+      <circle
+         fill="#999"
+         r="4"
+         id="circle43" />
+      <title
+         id="title43">.Protein1.Drug9</title>
+      <text
+         dy="0.32em"
+         x="6"
+         text-anchor="start"
+         paint-order="stroke"
+         stroke="#fff"
+         stroke-width="3"
+         style="font-size: 64px;"
+         id="text43"
+         transform="rotate(0)">Drug9</text>
+    </a>
+    <a
+       xlink:href="https://github.com/prefuse/Flare/blob/master/flare/src//Protein1/Drug10.as"
+       target="_blank"
+       transform="rotate(34.13793103448276) translate(800,0)"
+       id="a44">
+      <circle
+         fill="#999"
+         r="4"
+         id="circle44" />
+      <title
+         id="title44">.Protein1.Drug10</title>
+      <text
+         dy="0.32em"
+         x="6"
+         text-anchor="start"
+         paint-order="stroke"
+         stroke="#fff"
+         stroke-width="3"
+         style="font-size: 64px;"
+         id="text44"
+         transform="rotate(0)">Drug10</text>
+    </a>
+    <a
+       xlink:href="https://github.com/prefuse/Flare/blob/master/flare/src//Protein1/Drug11.as"
+       target="_blank"
+       transform="rotate(46.551724137931046) translate(800,0)"
+       id="a45">
+      <circle
+         fill="#999"
+         r="4"
+         id="circle45" />
+      <title
+         id="title45">.Protein1.Drug11</title>
+      <text
+         dy="0.32em"
+         x="6"
+         text-anchor="start"
+         paint-order="stroke"
+         stroke="#fff"
+         stroke-width="3"
+         style="font-size: 64px;"
+         id="text45"
+         transform="rotate(0)">Drug11</text>
+    </a>
+    <a
+       xlink:href="https://github.com/prefuse/Flare/blob/master/flare/src//Protein2/Drug12.as"
+       target="_blank"
+       transform="rotate(71.37931034482762) translate(800,0)"
+       id="a46">
+      <circle
+         fill="#999"
+         r="4"
+         id="circle46" />
+      <title
+         id="title46">.Protein2.Drug12</title>
+      <text
+         dy="0.32em"
+         x="6"
+         text-anchor="start"
+         paint-order="stroke"
+         stroke="#fff"
+         stroke-width="3"
+         style="font-size: 64px;"
+         id="text46"
+         transform="rotate(0)">Drug12</text>
+    </a>
+    <a
+       xlink:href="https://github.com/prefuse/Flare/blob/master/flare/src//Protein3/Drug13.as"
+       target="_blank"
+       transform="rotate(96.20689655172413) translate(800,0)"
+       id="a47">
+      <circle
+         fill="#999"
+         r="4"
+         id="circle47" />
+      <title
+         id="title47">.Protein3.Drug13</title>
+      <text
+         transform="rotate(180)"
+         dy="0.32em"
+         x="-6"
+         text-anchor="end"
+         paint-order="stroke"
+         stroke="#fff"
+         stroke-width="3"
+         style="font-size: 64px;"
+         id="text47">Drug13</text>
+    </a>
+    <a
+       xlink:href="https://github.com/prefuse/Flare/blob/master/flare/src//Protein3/Drug14.as"
+       target="_blank"
+       transform="rotate(108.62068965517241) translate(800,0)"
+       id="a48">
+      <circle
+         fill="#999"
+         r="4"
+         id="circle48" />
+      <title
+         id="title48">.Protein3.Drug14</title>
+      <text
+         transform="rotate(180)"
+         dy="0.32em"
+         x="-6"
+         text-anchor="end"
+         paint-order="stroke"
+         stroke="#fff"
+         stroke-width="3"
+         style="font-size: 64px;"
+         id="text48">Drug14</text>
+    </a>
+    <a
+       xlink:href="https://github.com/prefuse/Flare/blob/master/flare/src//Protein4/Drug15.as"
+       target="_blank"
+       transform="rotate(133.44827586206898) translate(800,0)"
+       id="a49">
+      <circle
+         fill="#999"
+         r="4"
+         id="circle49" />
+      <title
+         id="title49">.Protein4.Drug15</title>
+      <text
+         transform="rotate(180)"
+         dy="0.32em"
+         x="-6"
+         text-anchor="end"
+         paint-order="stroke"
+         stroke="#fff"
+         stroke-width="3"
+         style="font-size: 64px;"
+         id="text49">Drug15</text>
+    </a>
+    <a
+       xlink:href="https://github.com/prefuse/Flare/blob/master/flare/src//Protein4/Drug16.as"
+       target="_blank"
+       transform="rotate(145.86206896551724) translate(800,0)"
+       id="a50">
+      <circle
+         fill="#999"
+         r="4"
+         id="circle50" />
+      <title
+         id="title50">.Protein4.Drug16</title>
+      <text
+         transform="rotate(180)"
+         dy="0.32em"
+         x="-6"
+         text-anchor="end"
+         paint-order="stroke"
+         stroke="#fff"
+         stroke-width="3"
+         style="font-size: 64px;"
+         id="text50">Drug16</text>
+    </a>
+    <a
+       xlink:href="https://github.com/prefuse/Flare/blob/master/flare/src//Protein5/Drug16.as"
+       target="_blank"
+       transform="rotate(170.68965517241378) translate(800,0)"
+       id="a51">
+      <circle
+         fill="#999"
+         r="4"
+         id="circle51" />
+      <title
+         id="title51">.Protein5.Drug16</title>
+      <text
+         transform="rotate(180)"
+         dy="0.32em"
+         x="-6"
+         text-anchor="end"
+         paint-order="stroke"
+         stroke="#fff"
+         stroke-width="3"
+         style="font-size: 64px;"
+         id="text51">Drug16</text>
+    </a>
+    <a
+       xlink:href="https://github.com/prefuse/Flare/blob/master/flare/src//Protein5/Drug17.as"
+       target="_blank"
+       transform="rotate(183.1034482758621) translate(800,0)"
+       id="a52">
+      <circle
+         fill="#999"
+         r="4"
+         id="circle52" />
+      <title
+         id="title52">.Protein5.Drug17</title>
+      <text
+         transform="rotate(180)"
+         dy="0.32em"
+         x="-6"
+         text-anchor="end"
+         paint-order="stroke"
+         stroke="#fff"
+         stroke-width="3"
+         style="font-size: 64px;"
+         id="text52">Drug17</text>
+    </a>
+    <a
+       xlink:href="https://github.com/prefuse/Flare/blob/master/flare/src//Protein5/Drug18.as"
+       target="_blank"
+       transform="rotate(195.51724137931035) translate(800,0)"
+       id="a53">
+      <circle
+         fill="#999"
+         r="4"
+         id="circle53" />
+      <title
+         id="title53">.Protein5.Drug18</title>
+      <text
+         transform="rotate(180)"
+         dy="0.32em"
+         x="-6"
+         text-anchor="end"
+         paint-order="stroke"
+         stroke="#fff"
+         stroke-width="3"
+         style="font-size: 64px;"
+         id="text53">Drug18</text>
+    </a>
+    <a
+       xlink:href="https://github.com/prefuse/Flare/blob/master/flare/src//Protein5/Drug19.as"
+       target="_blank"
+       transform="rotate(207.9310344827586) translate(800,0)"
+       id="a54">
+      <circle
+         fill="#999"
+         r="4"
+         id="circle54" />
+      <title
+         id="title54">.Protein5.Drug19</title>
+      <text
+         transform="rotate(180)"
+         dy="0.32em"
+         x="-6"
+         text-anchor="end"
+         paint-order="stroke"
+         stroke="#fff"
+         stroke-width="3"
+         style="font-size: 64px;"
+         id="text54">Drug19</text>
+    </a>
+    <a
+       xlink:href="https://github.com/prefuse/Flare/blob/master/flare/src//Protein5/Drug20.as"
+       target="_blank"
+       transform="rotate(220.34482758620692) translate(800,0)"
+       id="a55">
+      <circle
+         fill="#999"
+         r="4"
+         id="circle55" />
+      <title
+         id="title55">.Protein5.Drug20</title>
+      <text
+         transform="rotate(180)"
+         dy="0.32em"
+         x="-6"
+         text-anchor="end"
+         paint-order="stroke"
+         stroke="#fff"
+         stroke-width="3"
+         style="font-size: 64px;"
+         id="text55">Drug20</text>
+    </a>
+    <a
+       xlink:href="https://github.com/prefuse/Flare/blob/master/flare/src//Protein5/Drug21.as"
+       target="_blank"
+       transform="rotate(232.75862068965523) translate(800,0)"
+       id="a56">
+      <circle
+         fill="#999"
+         r="4"
+         id="circle56" />
+      <title
+         id="title56">.Protein5.Drug21</title>
+      <text
+         transform="rotate(180)"
+         dy="0.32em"
+         x="-6"
+         text-anchor="end"
+         paint-order="stroke"
+         stroke="#fff"
+         stroke-width="3"
+         style="font-size: 64px;"
+         id="text56">Drug21</text>
+    </a>
+    <a
+       xlink:href="https://github.com/prefuse/Flare/blob/master/flare/src//Protein5/Drug22.as"
+       target="_blank"
+       transform="rotate(245.1724137931035) translate(800,0)"
+       id="a57">
+      <circle
+         fill="#999"
+         r="4"
+         id="circle57" />
+      <title
+         id="title57">.Protein5.Drug22</title>
+      <text
+         transform="rotate(180)"
+         dy="0.32em"
+         x="-6"
+         text-anchor="end"
+         paint-order="stroke"
+         stroke="#fff"
+         stroke-width="3"
+         style="font-size: 64px;"
+         id="text57">Drug22</text>
+    </a>
+    <a
+       xlink:href="https://github.com/prefuse/Flare/blob/master/flare/src//Protein5/Drug23.as"
+       target="_blank"
+       transform="rotate(257.58620689655174) translate(800,0)"
+       id="a58">
+      <circle
+         fill="#999"
+         r="4"
+         id="circle58" />
+      <title
+         id="title58">.Protein5.Drug23</title>
+      <text
+         transform="rotate(180)"
+         dy="0.32em"
+         x="-6"
+         text-anchor="end"
+         paint-order="stroke"
+         stroke="#fff"
+         stroke-width="3"
+         style="font-size: 64px;"
+         id="text58">Drug23</text>
+    </a>
+  </g>
+  <text
+     xml:space="preserve"
+     style="font-size:61.8897px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#1a1a1a;stroke-width:0.237999;stroke-linecap:square;stroke-linejoin:bevel;paint-order:markers stroke fill"
+     x="-229.85785"
+     y="-33.703777"
+     id="text59"><tspan
+       sodipodi:role="line"
+       id="tspan58"
+       x="-229.85785"
+       y="-33.703777"
+       style="stroke-width:0.237999">Cancers/Diseases</tspan></text>
+</svg>

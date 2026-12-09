@@ -1,0 +1,51 @@
+# Configuration for run_mr.R (two-sample MR, molecular exposures -> one outcome).
+# Follows the M1 config convention (../../config/README.md). Values marked "from original"
+# were copied from External_Original/MR-V1.decode.r / MR-support-V1.r. Paths are placeholders; no credentials.
+
+BUILD: hg38   # exposure, outcome and reference panel must share build and SNP IDs (rsID in the original)
+
+SOFTWARE:
+  plink: plink                     # PLINK 1.9, used for clumping
+
+REFERENCE_PANEL:
+  # Ancestry must match both GWAS samples (original: 1000 Genomes EUR, QC'd, duplicates removed).
+  bfile_template: /path/to/1000G/1000G.EUR.ALLSNP.QC.nodups.CHR{chrom}
+
+OUTCOME:
+  name: colorectal                 # used in output file names
+  file: /path/to/colorectal_dbSNPs_impute_summary_statistic_polyfun.txt
+  columns:                         # required name: column in file. BETA refers to A1.
+    SNP: SNP
+    A1: A1
+    A2: A2
+    BETA: BETA
+    SE: SE
+
+EXPOSURES:
+  name: deCODE-SMP                 # from original (alternative: UKB-PPP-European-processed)
+  dir: /path/to/pqtl_sumstats/deCODE-SMP
+  file_pattern: "\\.txt$"          # one file per exposure; the exposure name is the file name minus this pattern
+  columns:                         # BETA refers to A1. CIS: TRUE for cis variants. LOCI: locus label.
+    SNP: SNP
+    CHR: CHR
+    A1: A1
+    A2: A2
+    BETA: BETA
+    SE: SE
+    P: P
+    CIS: CIS
+    LOCI: LOCI
+
+INSTRUMENTS:
+  sets: [Cis, Trans, CisTrans]     # from original; analysed separately
+  p_threshold: 5.0e-8              # from original; instrument relevance
+  clump_r2: 0.001                  # from original; near-independent instruments
+  clump_kb: 10000                  # from original
+
+SENSITIVITY:
+  min_snps_for_sensitivity: 3      # MR-Egger and weighted median need >= 3 instruments
+  weighted_median: true            # robust if < 50% of the weight comes from invalid instruments
+  mr_egger: true                   # intercept tests directional pleiotropy; low power with few SNPs
+
+OUTPUT:
+  dir: /path/to/results/mr

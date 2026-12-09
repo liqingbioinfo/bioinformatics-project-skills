@@ -1,0 +1,9 @@
+*.csv
+*.tsv
+*.bed
+*.bim
+*.fam
+*.vcf
+*.bigwig
+*.bw
+*.gz

@@ -1,0 +1,2070 @@
+{
+    "name": "Cancer",
+    "children": [
+        {
+            "name": "Breast",
+            "children": [
+                {
+                    "name": "HLA-A",
+                    "children": [
+                        {
+                            "name": "VATALANIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "ASTEMIZOLE",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "TRAZODONE HYDROCHLORIDE",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "Nelipepimut-S",
+                            "value": "DrugBank"
+                        },
+                        {
+                            "name": "Ovarian EMOTIDE",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "3-Indo+D7:F9lebutyric Acid",
+                            "value": "DrugBank"
+                        },
+                        {
+                            "name": "Coccidioides immitis spherule",
+                            "value": "DrugBank"
+                        },
+                        {
+                            "name": "RALOXIFENE HYDROCHLORIDE",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "DISOMOTIDE",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "HALOPERIDOL",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "DOXAZOSIN MESYLATE",
+                            "value": "ChEMBL"
+                        }
+                    ]
+                },
+                {
+                    "name": "PLAUR",
+                    "children": [
+                        {
+                            "name": "Ruxolitinib",
+                            "value": "TherapeuticTargetDatabase"
+                        }
+                    ]
+                },
+                {
+                    "name": "ANXA4",
+                    "children": [
+                        {
+                            "name": "Copper",
+                            "value": "DrugBank"
+                        },
+                        {
+                            "name": "Fluocinolone acetonide",
+                            "value": "DrugBank"
+                        }
+                    ]
+                },
+                {
+                    "name": "LGALS1",
+                    "children": [
+                        {
+                            "name": "DAVANAT",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "US8703720, 15",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "MARDEPODECT",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "1,4-Dithiothreitol",
+                            "value": "DrugBank"
+                        },
+                        {
+                            "name": "Thiodigalactoside",
+                            "value": "DrugBank"
+                        },
+                        {
+                            "name": "LACTOSE, ANHYDROUS",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "OTX-008",
+                            "value": "ChEMBL DrugBank"
+                        },
+                        {
+                            "name": "Artenimol",
+                            "value": "DrugBank"
+                        },
+                        {
+                            "name": "US8703720, Reference Compound 2",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "US8703720, Reference Compound 1",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "GALACTOSE",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "Mercaptoethanol",
+                            "value": "DrugBank"
+                        }
+                    ]
+                },
+                {
+                    "name": "ANTXR1",
+                    "children": [
+                        {
+                            "name": "MDX-1303",
+                            "value": "DrugBank"
+                        }
+                    ]
+                },
+                {
+                    "name": "NAGLU",
+                    "children": [
+                        {
+                            "name": "ABO-101",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "N-Acetyl-D-glucosamine",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "N-Acetylglucosamine",
+                            "value": "DrugBank"
+                        }
+                    ]
+                },
+                {
+                    "name": "DBI",
+                    "children": [
+                        {
+                            "name": "Coenzyme A",
+                            "value": "DrugBank"
+                        },
+                        {
+                            "name": "Hexadecanal",
+                            "value": "DrugBank"
+                        }
+                    ]
+                },
+                {
+                    "name": "ALDH2",
+                    "children": [
+                        {
+                            "name": "FP-045",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Daidzin",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "CYSTEAMINE HYDROCHLORIDE",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "ANS-6637",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "GENISTEIN",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "DISULFIRAM",
+                            "value": "OpenTargets ChEMBL"
+                        },
+                        {
+                            "name": "crotylaldehyde",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "ISOFORMONENTIN",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Nicotinamide-Adenine-Dinucleotide",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "prunetin",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "DAIDZEIN",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "GS-6637",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "DOXORUBICIN HYDROCHLORIDE",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "THEOPHYLLINE",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "CAFFEINE",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "ALD-401",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "CVT-10216",
+                            "value": "TherapeuticTargetDatabase"
+                        }
+                    ]
+                },
+                {
+                    "name": "TPK1",
+                    "children": [
+                        {
+                            "name": "THIAMINE",
+                            "value": "ChEMBL"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Colorectal",
+            "children": [
+                {
+                    "name": "LY75",
+                    "children": [
+                        {
+                            "name": "RASDEGAFUSPALFA",
+                            "value": "OpenTargets"
+                        },
+                        {
+                            "name": "OBT076",
+                            "value": "TherapeuticTargetDatabase"
+                        }
+                    ]
+                },
+                {
+                    "name": "IGFBP3",
+                    "children": [
+                        {
+                            "name": "Salvianolic acid B",
+                            "value": "TherapeuticTargetDatabase"
+                        }
+                    ]
+                },
+                {
+                    "name": "GREM1",
+                    "children": [
+                        {
+                            "name": "Antibodie derivative 5",
+                            "value": "TherapeuticTargetDatabase"
+                        }
+                    ]
+                },
+                {
+                    "name": "HLA-A",
+                    "children": [
+                        {
+                            "name": "VATALANIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "ASTEMIZOLE",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "TRAZODONE HYDROCHLORIDE",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "Nelipepimut-S",
+                            "value": "DrugBank"
+                        },
+                        {
+                            "name": "Ovarian EMOTIDE",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "3-Indo+D7:F9lebutyric Acid",
+                            "value": "DrugBank"
+                        },
+                        {
+                            "name": "Coccidioides immitis spherule",
+                            "value": "DrugBank"
+                        },
+                        {
+                            "name": "RALOXIFENE HYDROCHLORIDE",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "DISOMOTIDE",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "HALOPERIDOL",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "DOXAZOSIN MESYLATE",
+                            "value": "ChEMBL"
+                        }
+                    ]
+                },
+                {
+                    "name": "ASRGL1",
+                    "children": [
+                        {
+                            "name": "GRASPA",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Calaspargase pegol",
+                            "value": "TherapeuticTargetDatabase"
+                        }
+                    ]
+                },
+                {
+                    "name": "SFTPD",
+                    "children": [
+                        {
+                            "name": "Beta-D-Glucose",
+                            "value": "DrugBank"
+                        },
+                        {
+                            "name": "D-MANNOSE",
+                            "value": "ChEMBL"
+                        }
+                    ]
+                },
+                {
+                    "name": "CEL",
+                    "children": [
+                        {
+                            "name": "CVT-1",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "ORLISTAT",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "Taurocholic Acid",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "PMID24556381C10f",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "PMID24556381C10l",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "TgBSSL",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Bucelipase alfa",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Taurocholic acid",
+                            "value": "DrugBank"
+                        }
+                    ]
+                },
+                {
+                    "name": "ATP6V1G2",
+                    "children": [
+                        {
+                            "name": "Tiludronic acid",
+                            "value": "DrugBank"
+                        }
+                    ]
+                },
+                {
+                    "name": "CSNK2B",
+                    "children": [
+                        {
+                            "name": "ATP",
+                            "value": "DrugBank"
+                        },
+                        {
+                            "name": "Quercetin",
+                            "value": "DrugBank"
+                        },
+                        {
+                            "name": "SILMITASERTIB",
+                            "value": "ChEMBL"
+                        }
+                    ]
+                },
+                {
+                    "name": "HLA-DRA",
+                    "children": [
+                        {
+                            "name": "1D09C3",
+                            "value": "DrugBank"
+                        },
+                        {
+                            "name": "Coccidioides immitis spherule",
+                            "value": "DrugBank"
+                        }
+                    ]
+                },
+                {
+                    "name": "TF",
+                    "children": [
+                        {
+                            "name": "CALAA-01",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "ZILEUTON",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "CAPTOPRIL",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "DEFERASIROX",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "ACETAZOLAMIDE",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "EP-2167",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "DEFEROXAMINE",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "DOXORUBICIN HYDROCHLORIDE",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "DEFERIPRONE",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "VORINOSTAT",
+                            "value": "ChEMBL"
+                        }
+                    ]
+                },
+                {
+                    "name": "CD6",
+                    "children": [
+                        {
+                            "name": "ITOLIZUMAB",
+                            "value": "OpenTargets"
+                        },
+                        {
+                            "name": "ONCOLYSINCD6",
+                            "value": "OpenTargets"
+                        },
+                        {
+                            "name": "Itolizumab",
+                            "value": "TherapeuticTargetDatabase"
+                        }
+                    ]
+                },
+                {
+                    "name": "TGFB1",
+                    "children": [
+                        {
+                            "name": "ART-144",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Pirfenidone",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "TG-C",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "LY-2382770",
+                            "value": "OpenTargets"
+                        },
+                        {
+                            "name": "BINTRAFUSPALFA",
+                            "value": "OpenTargets"
+                        },
+                        {
+                            "name": "Mannose phosphate",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "METELIMUMAB",
+                            "value": "OpenTargets"
+                        },
+                        {
+                            "name": "LUSPATERCEPT",
+                            "value": "OpenTargets"
+                        },
+                        {
+                            "name": "FRESOLIMUMAB",
+                            "value": "OpenTargets"
+                        },
+                        {
+                            "name": "LY2157299",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "SRK-181",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "ABBV-151",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Disitertide",
+                            "value": "TherapeuticTargetDatabase"
+                        }
+                    ]
+                },
+                {
+                    "name": "AGER",
+                    "children": [
+                        {
+                            "name": "TTP-4000",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "CINNARIZINE",
+                            "value": "OpenTargets"
+                        },
+                        {
+                            "name": "VILAZODONE",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "CEP-32496",
+                            "value": "OpenTargets"
+                        },
+                        {
+                            "name": "TTP-448",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "DBT-066",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "AZELIRAGON",
+                            "value": "OpenTargets ChEMBL"
+                        },
+                        {
+                            "name": "Pyridoxamine",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "PF-4494700",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Alagebrium chloride",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "LIDOCAINEHYDROCHLORIDE",
+                            "value": "OpenTargets"
+                        }
+                    ]
+                },
+                {
+                    "name": "ALDH2",
+                    "children": [
+                        {
+                            "name": "FP-045",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Daidzin",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "CYSTEAMINE HYDROCHLORIDE",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "ANS-6637",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "GENISTEIN",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "DISULFIRAM",
+                            "value": "OpenTargets ChEMBL"
+                        },
+                        {
+                            "name": "crotylaldehyde",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "ISOFORMONENTIN",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Nicotinamide-Adenine-Dinucleotide",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "prunetin",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "DAIDZEIN",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "GS-6637",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "DOXORUBICIN HYDROCHLORIDE",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "THEOPHYLLINE",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "CAFFEINE",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "ALD-401",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "CVT-10216",
+                            "value": "TherapeuticTargetDatabase"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Ovarian ",
+            "children": [
+                {
+                    "name": "NSF",
+                    "children": [
+                        {
+                            "name": "1-Ethyl-Pyrrolidine-2,5-Dione",
+                            "value": "DrugBank"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Prostate",
+            "children": [
+                {
+                    "name": "MSMB",
+                    "children": [
+                        {
+                            "name": "Tigapotide",
+                            "value": "TherapeuticTargetDatabase"
+                        }
+                    ]
+                },
+                {
+                    "name": "MCL1",
+                    "children": [
+                        {
+                            "name": "COUMARIN",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "PMID27744724-Compound-Fomula2",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Imatinib",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Biphenyl carboxylic acid derivative 1",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "ROSMARINIC ACID",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "NAVITOCLAX",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "TAPOTOCLAX",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "Obatoclax",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "PMID27744724-Compound-18",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "NSC-66209",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Biphenyl carboxylic acid derivative 2",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "AZD-5991",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "ABT 737",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "PMID27744724-Compound-6",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "HYMECROMONE",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "Sch-45752",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "PMID27744724-Compound-27",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "EU-517",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "PMID27744724-Compound-22",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "QEDIIRNIARHLAQVGDSMDR",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "CGM-097",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "TW-37",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "GOSSYPOL",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "PMID27744724-Compound-20",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "GNF-PF-1591",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "PMID27744724-Compound-5",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "AZD5991",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "BITHIONOL",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "PMID27744724-Compound-29",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "VORINOSTAT",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "GNF-PF-3955",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "AMG 397",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "PMID27744724-Compound-13",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "ABBV-467",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "OBATOCLAXMESYLATE",
+                            "value": "OpenTargets"
+                        },
+                        {
+                            "name": "PRT1419",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "GNF-PF-5134",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "MURIZATOCLAX",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "METHYSERGIDE MALEATE",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "PMID27744724-Compound-21",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "ALTENUSIN",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Indole-based analog 2",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Indole-based analog 3",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "NSC-180246",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "PMID27744724-Compound-28",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "PMID27744724-Compound-26",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "PMID27744724-Compound-4",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "SULFURETIN",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "AMENTOFLAVONE",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "MIK665",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "PMID27744724-Compound-23",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Indole-based analog 1",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "PMID27744724-Compound-3",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "VENETOCLAX",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "MCL-1-specific antisense oligonucleotide + nilotinib (AMN107)",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "AMG 176",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "MORIN",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "MCL-1-specific antisense oligonucleotide + midostaurin(PKC412)",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "OBATOCLAX",
+                            "value": "OpenTargets ChEMBL"
+                        },
+                        {
+                            "name": "PMID27744724-Compound-10",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "PMID27744724-Compound-19",
+                            "value": "TherapeuticTargetDatabase"
+                        }
+                    ]
+                },
+                {
+                    "name": "ASRGL1",
+                    "children": [
+                        {
+                            "name": "GRASPA",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Calaspargase pegol",
+                            "value": "TherapeuticTargetDatabase"
+                        }
+                    ]
+                },
+                {
+                    "name": "KLK3",
+                    "children": [
+                        {
+                            "name": "ProstaVac",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Metribolone",
+                            "value": "DrugBank"
+                        },
+                        {
+                            "name": "Gallium Ga-68 gozetotide",
+                            "value": "DrugBank"
+                        },
+                        {
+                            "name": "VTT-201",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "ADXS-PSA",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "PMID23692593C20",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "ProstaRex",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Anti-PSA mabs",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "PRX-302",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Mifepristone",
+                            "value": "DrugBank"
+                        },
+                        {
+                            "name": "Motexafin lutetium",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Lutetium Lu-177 vipivotide tetraxetan",
+                            "value": "DrugBank"
+                        },
+                        {
+                            "name": "Cyproterone acetate",
+                            "value": "DrugBank"
+                        },
+                        {
+                            "name": "ENZALUTAMIDE",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "CAPROMAB",
+                            "value": "OpenTargets"
+                        },
+                        {
+                            "name": "Rilimogene galvacirepvec",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "MVA-BN Breast",
+                            "value": "TherapeuticTargetDatabase"
+                        }
+                    ]
+                },
+                {
+                    "name": "TYRO3",
+                    "children": [
+                        {
+                            "name": "SIROLIMUS",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "JNJ-42396302",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "LINIFANIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "FASUDIL",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "SGX-523",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "SORAFENIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "SU-014813",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "CERITINIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "MLN-8054",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "CP-724714",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "BEMCENTINIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "BOSUTINIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "BI 639667",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "TG100-115",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "CI-1040",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "PF-04418948",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "US10053465, 12",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "KW-2449",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "NERATINIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "VATALANIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "RAF-265",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "NEFLAMAPIMOD",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "AXITINIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "PAXALISIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "ENZASTAURIN",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "GEFITINIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "BDBM50444059",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "DASATINIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "BRIVANIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "IMATINIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "SUNITINIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "PICTILISIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "GSK-461364",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "PELITINIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "KRDULPYOvarian RWKMA-UHFFFAOYSA-N",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "RXDX-106",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "BI-2536",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "ERLOTINIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "AFATINIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "TOZASERTIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "DEFACTINIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "PAZOPANIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "GSK-690693",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "SEMAXANIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "RUXOLITINIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "DORAMAPIMOD",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "ABEMACICLIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "BI 653048",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "FORETINIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "MIDOSTAURIN",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "MASITINIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "SELUMETINIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "LDC1267",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "BDBM50444062",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "BMS-387032",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "RG-547",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "LAPATINIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "PF-04457845",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "DOvarian ITINIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "BDBM50444058",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "VANDETANIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "CANERTINIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "AST-487",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "MOTESANIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "FEDRATINIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "ALVOCIDIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "CEDIRANIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "NINTEDANIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "SELICICLIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "AT-7519",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "RUBOXISTAURIN",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "TIVOZANIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "PF-05105679",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "Fostamatinib",
+                            "value": "DrugBank"
+                        },
+                        {
+                            "name": "LESTAURTINIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "DUBERMATINIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "R-406",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "SU-9516",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "MK-7246",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "TANDUTINIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "US10053465, 5",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "TOFACITINIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "CRIZOTINIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "US10053465, 8",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "QUIZARTINIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "BMS-777607",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "NILOTINIB",
+                            "value": "ChEMBL"
+                        }
+                    ]
+                },
+                {
+                    "name": "AS3MT",
+                    "children": [
+                        {
+                            "name": "Ademetionine",
+                            "value": "DrugBank"
+                        }
+                    ]
+                },
+                {
+                    "name": "NT5C2",
+                    "children": [
+                        {
+                            "name": "ADENINE",
+                            "value": "ChEMBL"
+                        }
+                    ]
+                },
+                {
+                    "name": "CTSS",
+                    "children": [
+                        {
+                            "name": "Cbz-Ile-Pro-Ala-LeuVSMe",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "PMID27998201-Compound-6",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "SAR-114137",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "SIMEPREVIR",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "N-(1-oxobutan-2-yl)-3-(trifluoromethyl)benzamide",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Cbz-Ile-Phe-Ala-LeuVSMe",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "VANIPREVIR",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "PETESICATIB",
+                            "value": "OpenTargets"
+                        },
+                        {
+                            "name": "6-(3-(trifluoromethyl)phenyl)picolinonitrile",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "PMID27998201-Compound-12",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "BF/PC-18",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "E-64",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "N-acetyl-phenylalanyl-glycine-nitrile",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "N-(tert-butoxycarbonyl)-leucyl-glycine-nitrile",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "P2,P3 Ketoamide derivative",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "BOCEPREVIR",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "N-(tert-butoxycarbonyl)-methionyl-glycine-nitrile",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "RG7625",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "N-(tert-butoxycarbonyl)-tyrosyl-glycine-nitrile",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "PMID27998201-Compound-9",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Phenylalanine derivative 1",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Cbz-Ile-MetO2-Ala-LeuVSMe",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Oxotetrahydro-2-H-furo[3.2-b]pyrrol-4(5-H)-yl derivative 1",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "4-propyl-6-m-tolylpyrimidine-2-carbonitrile",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Ac-hPhe-Leu-Ala-LeuVSMe",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "L-873724",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "RELACATIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "VBY- 891",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Cbz-Ile-t-ButylGln-Ala-LeuVSMe",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "VBY-129",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "4-cyclooctyl-6-propylpyrimidine-2-carbonitrile",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "BORTEZOMIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "ODANACATIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "DELANZOMIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "Cbz-Ile-hPhe-Ala-LeuVSMe",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Fsn-0503",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "JNJ-10329670",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "4-cycloheptyl-6-propylpyrimidine-2-carbonitrile",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "BRENSOCATIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "PMID25399719-Compound-17",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Ac-hPhe-Leu-Gly-LeuVSMe",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "N-(4-phenylbenzoyl)-phenylalanyl-glycine-nitrile",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "PMID27998201-Compound-7",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "PMID27998201-Compound-5",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "N-(tert-butoxycarbonyl)-norvalyl-glycine-nitrile",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "BALICATIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "Ac-hPhe-Leu-Phe-LeuVSMe",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Cbz-Glu(OtBu)-Ala-LeuVSMe",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "N-(tert-butoxycarbonyl)-valyl-glycine-nitrile",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "VBY- 285",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "TELAPREVIR",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "Cbz-Ile-Leu-Ala-LeuVSMe",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "PMID27998201-Compound-17",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "RO5461111",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "N-(benzyloxycarbonyl)-leucyl-glycine-nitrile",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "CRA-028129",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "N-(tert-butoxycarbonyl)-isoleucyl-glycine-nitrile",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "N-(tert-butoxycarbonyl)-norleucyl-glycine-nitrile",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Clik60",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Cbz-Ile-t-ButylhomoGlu-Ala-LeuVSMe",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "PMID22686657C(R)-26",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "N-(2-naphthylsulfonyl)-glycyl-glycine-nitrile",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "PMID27998201-Compound-15",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Fucose",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "GNF-PF-5434",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "VBY- 036",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "AM-3840",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "RG-7236",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "2-[(2',3',4'-TRIFLUOROBIPHENYL-2-YL)OXY]ETHANOL",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "N-benzoyl-phenylalanyl-glycine-nitrile",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "L-006235-1",
+                            "value": "TherapeuticTargetDatabase"
+                        }
+                    ]
+                },
+                {
+                    "name": "PMVK",
+                    "children": [
+                        {
+                            "name": "isoferulic acid",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "3-hydroxy-3-methyl-6-phosphohexanoic acid",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "(R)-5-diphosphomevalonate",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "cinnamic acid",
+                            "value": "TherapeuticTargetDatabase"
+                        }
+                    ]
+                },
+                {
+                    "name": "PLG",
+                    "children": [
+                        {
+                            "name": "ALTEPLASE",
+                            "value": "OpenTargets"
+                        },
+                        {
+                            "name": "VANIPREVIR",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "AMINOCAPROIC ACID",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "MELAGATRAN",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "LANOTEPLASE",
+                            "value": "OpenTargets"
+                        },
+                        {
+                            "name": "BEROTRALSTAT",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "Reteplase",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Plasminogen",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Troplasminogen alfa",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "STREPTOKINASE",
+                            "value": "OpenTargets"
+                        },
+                        {
+                            "name": "TENECTEPLASE",
+                            "value": "OpenTargets"
+                        },
+                        {
+                            "name": "LUTEOLIN",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "NEIHULIZUMAB",
+                            "value": "OpenTargets"
+                        },
+                        {
+                            "name": "Bicine",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "FALDAPREVIR",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "GW813893",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "Alteplase",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "BOCEPREVIR",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "AMEDIPLASE",
+                            "value": "OpenTargets"
+                        },
+                        {
+                            "name": "ISOQUERCETIN",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "UROKINASE",
+                            "value": "OpenTargets"
+                        },
+                        {
+                            "name": "ARGATROBAN",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "Tranexamic Acid",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "RetinoStat",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "N-(4-Chloro-7-p-tolyl-isoquinolin-1-yl)-guanidine",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "XP-21510",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "LETAXABAN",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "bis-triazole derivative 10",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "GABEXATE",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "2-(2-Hydroxy-phenyl)-1H-indole-5-carboxamidine",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "MILVEXIAN",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "Anistreplase",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "BORTEZOMIB",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "BMS-962212",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "PENTAMIDINE",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "1-guanidino-7-isoquinolinesulphonamide",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "DABIGATRAN",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "MONTEPLASE",
+                            "value": "OpenTargets"
+                        },
+                        {
+                            "name": "BETRIXABAN",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "Tenecteplase",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "M5",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "SMTP-0",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "APROTININ",
+                            "value": "OpenTargets"
+                        },
+                        {
+                            "name": "DUTEPLASE",
+                            "value": "OpenTargets"
+                        },
+                        {
+                            "name": "SEBETRALSTAT",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "1-guanidino-N-phenyl-7-isoquinolinesulphonamide",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "RETEPLASE",
+                            "value": "OpenTargets"
+                        },
+                        {
+                            "name": "AMINOCAPROICACID",
+                            "value": "OpenTargets"
+                        },
+                        {
+                            "name": "NAFAMOSTAT",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "1-(3,3-Dimethyl-2-oxo-butyl)-1H-indole-2,3-dione",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "AMILORIDE",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "DALFAMPRIDINE",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "DESMOTEPLASE",
+                            "value": "OpenTargets"
+                        },
+                        {
+                            "name": "VABORBACTAM",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "TRANEXAMICACID",
+                            "value": "OpenTargets"
+                        },
+                        {
+                            "name": "Grassystatin a",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "PAMITEPLASE",
+                            "value": "OpenTargets"
+                        },
+                        {
+                            "name": "TELAPREVIR",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "QUERCETIN",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "Desmoteplase",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Textilinin",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Aminocaproic Acid",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "Streptokinase",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "ANISTREPLASE",
+                            "value": "OpenTargets"
+                        },
+                        {
+                            "name": "1-(2-Oxo-2-p-tolyl-ethyl)-1H-indole-2,3-dione",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "DEFIBROTIDESODIUM",
+                            "value": "OpenTargets"
+                        },
+                        {
+                            "name": "TRANEXAMIC ACID",
+                            "value": "ChEMBL"
+                        },
+                        {
+                            "name": "Ranolazine",
+                            "value": "TherapeuticTargetDatabase"
+                        },
+                        {
+                            "name": "DELANZOMIB",
+                            "value": "ChEMBL"
+                        }
+                    ]
+                },
+                {
+                    "name": "RNF43",
+                    "children": [
+                        {
+                            "name": "RNF43-721",
+                            "value": "TherapeuticTargetDatabase"
+                        }
+                    ]
+                },
+                {
+                    "name": "PKLR",
+                    "children": [
+                        {
+                            "name": "MITAPIVATSULFATE",
+                            "value": "OpenTargets"
+                        },
+                        {
+                            "name": "MITAPIVAT",
+                            "value": "OpenTargets ChEMBL"
+                        },
+                        {
+                            "name": "ETAVOPIVAT",
+                            "value": "OpenTargets"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Lung",
+            "children": [
+                {
+                    "name": "NT5C2",
+                    "children": [
+                        {
+                            "name": "ADENINE",
+                            "value": "ChEMBL"
+                        }
+                    ]
+                },
+                {
+                    "name": "CLIC1",
+                    "children": [
+                        {
+                            "name": "Artenimol",
+                            "value": "DrugBank"
+                        },
+                        {
+                            "name": "Copper",
+                            "value": "DrugBank"
+                        }
+                    ]
+                },
+                {
+                    "name": "FGF7",
+                    "children": [
+                        {
+                            "name": "Keratinocyte growth factor",
+                            "value": "TherapeuticTargetDatabase"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

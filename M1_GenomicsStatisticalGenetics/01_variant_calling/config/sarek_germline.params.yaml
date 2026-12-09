@@ -1,0 +1,21 @@
+# nf-core/sarek parameters for germline SNV/indel and structural-variant calling.
+# Run:  nextflow run nf-core/sarek -r 3.12.0 -profile <singularity|docker|institute> -params-file sarek_germline.params.yaml
+# Pipeline version pinned with -r; keys below were checked against the 3.12.0 parameter schema.
+# nf-core reads this file directly, so keys are sarek's own flat parameter names (an exception to the
+# UPPER-CASE section style used by M1's own scripts). Paths are placeholders. Never put credentials here.
+# Status: template. Not run as part of this repository.
+
+input: /path/to/samplesheet_germline.csv   # columns: patient,sex,status,sample,lane,fastq_1,fastq_2 (status 0 = normal)
+outdir: /path/to/results/sarek_germline
+
+genome: GATK.GRCh38       # iGenomes GATK bundle: GRCh38 FASTA, dbSNP, known indels (used for BQSR)
+step: mapping             # FASTQ -> BWA-MEM alignment -> duplicate marking -> BQSR -> calling
+
+# Germline callers: HaplotypeCaller and DeepVariant for SNVs/indels; Manta and TIDDIT for SVs.
+# Running two SNV callers is a deliberate cross-check; agreement between them is not truth.
+tools: haplotypecaller,deepvariant,manta,tiddit
+joint_germline: true      # GATK joint genotyping across samples (cohort calling); affects HaplotypeCaller only
+
+# Exome or panel data: set wes: true and give the capture BED. Leave both unset for WGS.
+# wes: true
+# intervals: /path/to/capture_targets.bed

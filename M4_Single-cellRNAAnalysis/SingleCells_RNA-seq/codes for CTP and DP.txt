@@ -1,0 +1,39 @@
+library(SeuratObject)
+library(Seurat)
+library(ggplot2)
+library(dplyr)
+
+file_path <- "C:/Users/licha/PycharmProjects/pythonProject33/VUMC_HTAN_VAL_EPI_V2.h5ad"
+sce <- readH5AD(file_path)
+print(sce)
+seurat_obj <- as.Seurat(sce)
+
+seurat_seurat <- subset(x = seurat_seurat, subset= (nUMI >= 500) & (nGene >= 250) & (log10GenesPerUMI > 0.80) & (mitoPercent < 0.20))
+
+seurat_obj <- NormalizeData(seurat_obj)
+
+#####Cell Type Program
+pseudo_seurat_obj <- AggregateExpression(seurat_obj, assays = "originalexp", return.seurat = T, group.by = c("Cell_Type", "HTAN.Specimen.ID"))
+tail(Cells(pseudo_seurat_obj))
+
+pseudo_seurat_obj@meta.data$Group <- ifelse(pseudo_seurat_obj@meta.data$Cell_Type == "ABS", "ABS", "Others")
+Idents(pseudo_seurat_obj) <- pseudo_seurat_obj@meta.data$Group
+bulk.mono.de <- FindMarkers(object = pseudo_seurat_obj, 
+                            ident.1 = "ABS", 
+                            ident.2 = "Others",
+                            test.use = "DESeq2")
+head(bulk.mono.de, n = 15)
+
+##### Disease Program
+pseudo_seurat_obj <- AggregateExpression(seurat_obj, assays = "originalexp", return.seurat = T, group.by = c("Cell_Type", "HTAN.Specimen.ID", "Sample_Classification"))
+tail(Cells(pseudo_seurat_obj))
+
+nl_ser <- subset(pseudo_seurat_obj, subset = Sample_Classification == "NL" | Sample_Classification == "SER")
+abs_nl_ser <- subset(nl_ser, subset = Cell_Type == "ABS")
+
+Idents(abs_nl_ser) <- abs_nl_ser@meta.data$Sample_Classification
+bulk.mono.de <- FindMarkers(object = abs_nl_ser, 
+                            ident.1 = "NL", 
+                            ident.2 = "SER",
+                            test.use = "DESeq2")
+head(bulk.mono.de, n = 15)

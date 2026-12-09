@@ -1,0 +1,62 @@
+# Configuration for run_regenie_gwas.sh: case-control GWAS of large WGS cohorts with REGENIE.
+# Follows the M1 config convention (../../../../config/README.md). Values marked "from notes"
+# come from Qing Li's REGENIE protocol notes (step 1 QC, pruning and command settings).
+# Paths are placeholders. Never put credentials or data-access tokens here.
+# Run one config per ancestry group: LD pruning, PCs and QC thresholds are ancestry-specific.
+
+BUILD: hg38
+ANCESTRY: EUR                 # label used in output names
+CHROMS: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+
+SOFTWARE:
+  plink2: plink2
+  regenie: regenie            # checked against REGENIE v4.1 option names
+  threads: 16
+  parallel_chroms: 2          # step-2 chromosomes run at the same time
+
+GENOTYPES:
+  # PLINK2 pgen prefix per chromosome (WGS genotypes after sample QC). {chrom} is filled in.
+  pfile_template: /path/to/wgs/pgen/chr{chrom}
+  keep_samples: /path/to/unrelated_or_analysis_samples.txt   # FID IID, no header; "none" keeps all
+
+PHENOTYPE:
+  # Header: FID IID <trait> ...; binary coding 0 = control, 1 = case, NA = missing (REGENIE --bt default)
+  file: /path/to/pheno.txt
+  columns: [CRA]              # traits to test (REGENIE --phenoColList)
+  min_cases: 100              # stop if a trait has fewer cases (sparse traits need special handling)
+
+COVARIATES:
+  # Header: FID IID <covariates>. Notes: Age + PC1-5; add Sex if the cohort includes both sexes.
+  file: /path/to/covar.txt
+  columns: [Sex, Age, PC1, PC2, PC3, PC4, PC5]
+  categorical: [Sex]          # REGENIE --catCovarList
+
+STEP1_VARIANTS:               # model-fitting SNP set (common, LD-pruned, autosomal)
+  maf: 0.01                   # from notes
+  mac: 100                    # from notes
+  geno: 0.1                   # from notes
+  hwe: 1.0e-15                # from notes
+  # LD pruning: window (variants), step, r2. Notes: 1000 100 0.5 for a large cohort (AGD250K);
+  # r2 0.45 (EUR, ~982K variants) or 0.2 (AFR, ~948K variants) were suggested per ancestry.
+  indep_pairwise: [1000, 100, 0.5]
+  max_variants: 1000000       # from notes; REGENIE refuses step 1 above 1M variants without --force-step1
+
+STEP1:
+  bsize: 100                  # from notes
+  lowmem: true                # from notes: write level-0 predictions to disk
+
+STEP2_VARIANTS:               # variants tested for association
+  geno: 0.05                  # from notes
+  maf: 0.01                   # from notes; use a very small value (e.g. 1e-9) to keep rare variants
+  min_mac: 5                  # REGENIE --minMAC (default 5); raise for small case counts
+
+STEP2:
+  bsize: 200                  # from notes
+  firth: true                 # from notes: Firth correction for case-control imbalance
+  approx: true                # from notes: approximate Firth LRT (faster)
+  pThresh: 0.01               # from notes: apply Firth below this P (REGENIE default 0.05)
+  af_cc: true                 # report allele frequency in cases and controls separately
+
+OUTPUT:
+  dir: /path/to/results/regenie_CRA_EUR
+  prefix: CRA_EUR

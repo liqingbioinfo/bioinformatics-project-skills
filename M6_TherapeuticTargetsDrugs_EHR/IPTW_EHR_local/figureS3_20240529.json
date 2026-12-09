@@ -1,0 +1,2494 @@
+{
+    "name": "Cancer",
+    "children": [
+        {
+            "name": "Prostate",
+            "children": [
+                {
+                    "name": "MCL1",
+                    "children": [
+                        {
+                            "name": "SCH-45752",
+                            "value": "Terminated",
+                            "children": [
+                                {
+                                    "name": "ASTHMA",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ROSMARINIC ACID",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "RHEUMATOID ARTHRITIS",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "MCL-1-SPECIFIC ANTISENSE OLIGONUCLEOTIDE + NILOTINIB (AMN107)",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "SYSTEMIC MASTOCYTOSIS",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "NSC-66209",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "HYMECROMONE",
+                            "value": "2",
+                            "children": [
+                                {
+                                    "name": "CHOLANGITIS, SCLEROSING;HYPERTENSION",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "QEDIIRNIARHLAQVGDSMDR",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "TW-37",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "MCL-1-SPECIFIC ANTISENSE OLIGONUCLEOTIDE + MIDOSTAURIN(PKC412)",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "SYSTEMIC MASTOCYTOSIS",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "GNF-PF-1591",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "BITHIONOL",
+                            "value": "Withdrawn from market",
+                            "children": [
+                                {
+                                    "name": "TREMATODE INFECTION",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "AZD5991",
+                            "value": "Phase 1",
+                            "children": [
+                                {
+                                    "name": "HAEMATOLOGICAL MALIGNANCY",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "GNF-PF-3955",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "AMG 397",
+                            "value": "Phase 1",
+                            "children": [
+                                {
+                                    "name": "REFRACTORY HEMATOLOGIC MALIGNANCY",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "GNF-PF-5134",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ALTENUSIN",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "NSC-180246",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "SULFURETIN",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "AMENTOFLAVONE",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "MIK665",
+                            "value": "Phase 1",
+                            "children": [
+                                {
+                                    "name": "ACUTE MYELOID LEUKAEMIA",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "MORIN",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "KLK3",
+                    "children": [
+                        {
+                            "name": "PROSTAVAC",
+                            "value": "Phase 3",
+                            "children": [
+                                {
+                                    "name": "PROSTATE HYPERPLASIA",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "MOTEXAFIN LUTETIUM",
+                            "value": "Phase 3",
+                            "children": [
+                                {
+                                    "name": "ARTERY STENOSIS",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "PMID23692593C20",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "MIFEPRISTONE",
+                            "value": "Approved",
+                            "children": [
+                                {
+                                    "name": "TERMINATION OF INTRAUTERINE PREGNANCY",
+                                    "value": 1
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "TYRO3",
+                    "children": [
+                        {
+                            "name": "LDC1267",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "FOSTAMATINIB",
+                            "value": "Approved",
+                            "children": [
+                                {
+                                    "name": "CHRONIC IMMUNE THROMBOCYTOPENIA",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "TG100-115",
+                            "value": "2",
+                            "children": [
+                                {
+                                    "name": "MYOCARDIAL INFARCTION",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "DORAMAPIMOD",
+                            "value": "2",
+                            "children": [
+                                {
+                                    "name": "PSORIASIS;ARTHRITIS, RHEUMATOID",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "TOFACITINIB",
+                            "value": "4",
+                            "children": [
+                                {
+                                    "name": "ARTHRITIS, PSORIATIC;ARTHRITIS, RHEUMATOID",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "ALOPECIA AREATA;CROHN DISEASE;COLITIS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "FASUDIL",
+                            "value": "3",
+                            "children": [
+                                {
+                                    "name": "CARDIOVARIAN ASCULAR DISEASES",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "CARDIOVARIAN ASCULAR DISEASES;DEMENTIA",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "NEFLAMAPIMOD",
+                            "value": "2",
+                            "children": [
+                                {
+                                    "name": "DEMENTIA;COGNITIVE DYSFUNCTION;ALZHEIMER DISEASE",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "RUBOXISTAURIN",
+                            "value": "3",
+                            "children": [
+                                {
+                                    "name": "HEART FAILURE;DIABETIC RETINOPATHY",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "PF-04457845",
+                            "value": "2",
+                            "children": [
+                                {
+                                    "name": "MARIJUANA ABUSE;TOURETTE SYNDROME;STRESS DISORDERS",
+                                    "value": 0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "AS3MT",
+                    "children": [
+                        {
+                            "name": "ADEMETIONINE",
+                            "value": "Approved",
+                            "children": [
+                                {
+                                    "name": "DEPRESSION, LIVER DISORDERS, FIBROMYALGIA, AND OSTEOARTHRITIS",
+                                    "value": 1
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "NT5C2",
+                    "children": [
+                        {
+                            "name": "ADENINE",
+                            "value": "3",
+                            "children": [
+                                {
+                                    "name": "SHOCK, SEPTIC",
+                                    "value": 0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "CTSS",
+                    "children": [
+                        {
+                            "name": "SAR-114137",
+                            "value": "Phase 1",
+                            "children": [
+                                {
+                                    "name": "PAIN",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "SIMEPREVIR",
+                            "value": "4",
+                            "children": [
+                                {
+                                    "name": "HEPATITIS C, CHRONIC;VIRUS DISEASES",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "HEPATITIS C;HEPATITIS C, CHRONIC",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "VANIPREVIR",
+                            "value": "3",
+                            "children": [
+                                {
+                                    "name": "INFECTIONS;HEPATITIS C, CHRONIC;HEPATITIS C",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "AC-HPHE-LEU-GLY-LEUVSME",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "PETESICATIB",
+                            "value": "NotApproved",
+                            "children": [
+                                {
+                                    "name": "CELIAC DISEASE;SJOGREN'S SYNDROME",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "BF/PC-18",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "INFLAMMATION",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "4-CYCLOHEPTYL-6-PROPYLPYRIMIDINE-2-CARBONITRILE",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "CBZ-ILE-METO2-ALA-LEUVSME",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "CBZ-ILE-PHE-ALA-LEUVSME",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "E-64",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "N-(4-PHENYLBENZOYL)-PHENYLALANYL-GLYCINE-NITRILE",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "N-(BENZYLOXYCARBONYL)-LEUCYL-GLYCINE-NITRILE",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "N-(TERT-BUTOXYCARBONYL)-METHIONYL-GLYCINE-NITRILE",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "N-(TERT-BUTOXYCARBONYL)-NORLEUCYL-GLYCINE-NITRILE",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "BOCEPREVIR",
+                            "value": "4",
+                            "children": [
+                                {
+                                    "name": "VIRUS DISEASES",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "HEPATITIS C;THROMBOCYTOPENIA;VIRUS DISEASES",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "CBZ-ILE-T-BUTYLGLN-ALA-LEUVSME",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "PMID27998201-COMPOUND-5",
+                            "value": "Patented",
+                            "children": [
+                                {
+                                    "name": "MULTIPLE SCLEROSIS;CIRRHOSIS",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "RG7625",
+                            "value": "Phase 2",
+                            "children": [
+                                {
+                                    "name": "AUTOIMMUNE DISEASE;SJOGREN SYNDROME;COELIAC DISEASE",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "P2,P3 KETOAMIDE DERIVATIVE",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "P3 KETOAMIDE DERIVATIVE",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "PMID27998201-COMPOUND-15",
+                            "value": "Patented",
+                            "children": [
+                                {
+                                    "name": "PAIN",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "N-(TERT-BUTOXYCARBONYL)-ISOLEUCYL-GLYCINE-NITRILE",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "N-ACETYL-PHENYLALANYL-GLYCINE-NITRILE",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "L-873724",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "ASTHMA",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "CLIK60",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "VBY- 891",
+                            "value": "Phase 1",
+                            "children": [
+                                {
+                                    "name": "AUTOIMMUNE DIABETES",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "CBZ-ILE-HPHE-ALA-LEUVSME",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "N-(TERT-BUTOXYCARBONYL)-LEUCYL-GLYCINE-NITRILE",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "RG-7236",
+                            "value": "Discontinued in Phase 1",
+                            "children": [
+                                {
+                                    "name": "CARDIOVARIAN ASCULAR DISEASE",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "VBY-129",
+                            "value": "Phase 1",
+                            "children": [
+                                {
+                                    "name": "AUTOIMMUNE DIABETES;NEUROPATHIC PAIN;CROHN DISEASE",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "L-006235-1",
+                            "value": "Preclinical",
+                            "children": [
+                                {
+                                    "name": "OSTEOARTHRITIS",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "PMID27998201-COMPOUND-7",
+                            "value": "Patented",
+                            "children": [
+                                {
+                                    "name": "ABDOMINAL AORTIC ANEURYSM",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "6-(3-(TRIFLUOROMETHYL)PHENYL)PICOLINONITRILE",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "N-(TERT-BUTOXYCARBONYL)-TYROSYL-GLYCINE-NITRILE",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "JNJ-10329670",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "AUTOIMMUNE DIABETES",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "AC-HPHE-LEU-ALA-LEUVSME",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "CBZ-ILE-LEU-ALA-LEUVSME",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "4-CYCLOOCTYL-6-PROPYLPYRIMIDINE-2-CARBONITRILE",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "CBZ-ILE-PRO-ALA-LEUVSME",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "CBZ-ILE-T-BUTYLHOMOGLU-ALA-LEUVSME",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "N-BENZOYL-PHENYLALANYL-GLYCINE-NITRILE",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "CBZ-GLU(OTBU)-ALA-LEUVSME",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "N-(1-OXOBUTAN-2-YL)-3-(TRIFLUOROMETHYL)BENZAMIDE",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "N-(TERT-BUTOXYCARBONYL)-VALYL-GLYCINE-NITRILE",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "VBY- 285",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "NEUROPATHIC PAIN",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "OXOTETRAHYDRO-2-H-FURO[3.2-B]PYRROL-4(5-H)-YL DERIVATIVE 1",
+                            "value": "Patented",
+                            "children": [
+                                {
+                                    "name": "PAIN",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "TELAPREVIR",
+                            "value": "4",
+                            "children": [
+                                {
+                                    "name": "VIRUS DISEASES",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "THROMBOCYTOPENIA;VIRUS DISEASES;INFECTIONS;HIV INFECTIONS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "N-(TERT-BUTOXYCARBONYL)-NORVALYL-GLYCINE-NITRILE",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "PMID27998201-COMPOUND-17",
+                            "value": "Patented",
+                            "children": [
+                                {
+                                    "name": "HAIR LOSS",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "RO5461111",
+                            "value": "Preclinical",
+                            "children": [
+                                {
+                                    "name": "SYSTEMIC LUPUS ERYTHEMATOSUS",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "CRA-028129",
+                            "value": "Terminated",
+                            "children": [
+                                {
+                                    "name": "PSORIATIC DISORDER",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "N-(2-NAPHTHYLSULFONYL)-GLYCYL-GLYCINE-NITRILE",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "PMID22686657C(R)-26",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "PMID27998201-COMPOUND-9",
+                            "value": "Patented",
+                            "children": [
+                                {
+                                    "name": "RHEUMATOID ARTHRITIS",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "4-PROPYL-6-M-TOLYLPYRIMIDINE-2-CARBONITRILE",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "AC-HPHE-LEU-PHE-LEUVSME",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "GNF-PF-5434",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "AM-3840",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "AUTOIMMUNE DIABETES",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "VBY- 036",
+                            "value": "Phase 1",
+                            "children": [
+                                {
+                                    "name": "NEUROPATHIC PAIN",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "BRENSOCATIB",
+                            "value": "3",
+                            "children": [
+                                {
+                                    "name": "CYSTIC FIBROSIS;BRONCHIECTASIS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "2-[(2',3',4'-TRIFLUOROBIPHENYL-2-YL)OXY]ETHANOL",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "UNCLEAR",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "BALICATIB",
+                            "value": "2",
+                            "children": [
+                                {
+                                    "name": "OSTEOARTHRITIS;OSTEOPOROSIS",
+                                    "value": 0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "PMVK",
+                    "children": [
+                        {
+                            "name": "(R)-5-DIPHOSPHOMEVALONATE",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "LITERATURE-REPORTED TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ISOFERULIC ACID",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "LITERATURE-REPORTED TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "3-HYDROXY-3-METHYL-6-PHOSPHOHEXANOIC ACID",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "LITERATURE-REPORTED TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "CINNAMIC ACID",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "LITERATURE-REPORTED TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "PLG",
+                    "children": [
+                        {
+                            "name": "2-(2-HYDROXY-PHENYL)-1H-INDOLE-5-CARBOXAMIDINE",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "SUCCESSFUL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "VANIPREVIR",
+                            "value": "3",
+                            "children": [
+                                {
+                                    "name": "INFECTIONS;HEPATITIS C, CHRONIC;HEPATITIS C",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "AMINOCAPROIC ACID",
+                            "value": "4",
+                            "children": [
+                                {
+                                    "name": "HEMORRHAGE",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "ROSACEA;INFLAMMATION;CRANIOSYNOSTOSES",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "BEROTRALSTAT",
+                            "value": "4",
+                            "children": [
+                                {
+                                    "name": "ANGIOEDEMAS, HEREDITARY",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "ANGIOEDEMAS, HEREDITARY",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "TEXTILININ",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "BLEEDING DISORDER",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "STREPTOKINASE",
+                            "value": "Approved",
+                            "children": [
+                                {
+                                    "name": "THROMBOSIS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "MYOCARDIAL INFARCTION;VENOUS THROMBOSIS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "TENECTEPLASE",
+                            "value": "Approved",
+                            "children": [
+                                {
+                                    "name": "THROMBOSIS;MYOCARDIAL INFARCTION",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "THROMBOSIS;RETINAL ARTERY OCCLUSION",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "GW813893",
+                            "value": "2",
+                            "children": [
+                                {
+                                    "name": "VENOUS THROMBOEMBOLISM",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "FALDAPREVIR",
+                            "value": "3",
+                            "children": [
+                                {
+                                    "name": "VIRUS DISEASES",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "RENAL INSUFFICIENCY;HEPATITIS C;VIRUS DISEASES;HIV INFECTIONS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "NEIHULIZUMAB",
+                            "value": "NotApproved",
+                            "children": [
+                                {
+                                    "name": "ARTHRITIS, PSORIATIC;COLITIS, ULCERATIVE",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "RETINOSTAT",
+                            "value": "Phase 2",
+                            "children": [
+                                {
+                                    "name": "MACULAR DEGENERATION",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "1-GUANIDINO-7-ISOQUINOLINESULPHONAMIDE",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "SUCCESSFUL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "BOCEPREVIR",
+                            "value": "4",
+                            "children": [
+                                {
+                                    "name": "VIRUS DISEASES",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "HEPATITIS C;THROMBOCYTOPENIA;VIRUS DISEASES",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ARGATROBAN",
+                            "value": "4",
+                            "children": [
+                                {
+                                    "name": "THROMBOSIS;THROMBOCYTOPENIA",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "THROMBOSIS;ISCHEMIC STROKE;HEMORRHAGIC DISORDERS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "UROKINASE",
+                            "value": "Approved",
+                            "children": [
+                                {
+                                    "name": "THROMBOSIS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "EMPYEMA;STROKE",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "XP-21510",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "MENORRHAGIA",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "TROPLASMINOGEN ALFA",
+                            "value": "Phase 2",
+                            "children": [
+                                {
+                                    "name": "MYOCARDIAL INFARCTION",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "LETAXABAN",
+                            "value": "2",
+                            "children": [
+                                {
+                                    "name": "VENOUS THROMBOEMBOLISM;ACUTE CORONARY SYNDROME",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "MILVEXIAN",
+                            "value": "2",
+                            "children": [
+                                {
+                                    "name": "THROMBOSIS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "GABEXATE",
+                            "value": "3",
+                            "children": [
+                                {
+                                    "name": "LIVER DISEASES",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "BMS-962212",
+                            "value": "1",
+                            "children": [
+                                {
+                                    "name": "THROMBOSIS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "BIS-TRIAZOLE DERIVATIVE 10",
+                            "value": "Clinical trial",
+                            "children": [
+                                {
+                                    "name": "OTITIS MEDIA",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "DABIGATRAN",
+                            "value": "3",
+                            "children": [
+                                {
+                                    "name": "RENAL INSUFFICIENCY;STROKE;HEMATOMA",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "BETRIXABAN",
+                            "value": "4",
+                            "children": [
+                                {
+                                    "name": "THROMBOSIS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "HEMORRHAGE;LIVER DISEASES;ATRIAL FLUTTER;ATRIAL FIBRILLATION",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "M5",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CEREBROVARIAN ASCULAR ISCHAEMIA",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "1-GUANIDINO-N-PHENYL-7-ISOQUINOLINESULPHONAMIDE",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "SUCCESSFUL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "RANOLAZINE",
+                            "value": "Approved",
+                            "children": [
+                                {
+                                    "name": "CHRONIC/STABLE ANGINA;PAROXYSMAL ATRIAL FIBRILLATION",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "SEBETRALSTAT",
+                            "value": "2",
+                            "children": [
+                                {
+                                    "name": "ANGIOEDEMAS, HEREDITARY",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "NAFAMOSTAT",
+                            "value": "3",
+                            "children": [
+                                {
+                                    "name": "SEVERE ACUTE RESPIRATORY SYNDROME",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "RETEPLASE",
+                            "value": "Approved",
+                            "children": [
+                                {
+                                    "name": "THROMBOSIS;HEART FAILURE",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "MYOCARDIAL INFARCTION;STROKE",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "N-(4-CHLORO-7-P-TOLYL-ISOQUINOLIN-1-YL)-GUANIDINE",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "SUCCESSFUL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "AMILORIDE",
+                            "value": "4",
+                            "children": [
+                                {
+                                    "name": "HYPERTENSION;ARRHYTHMIAS, CARDIAC;HEART FAILURE",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "MULTIPLE SCLEROSIS, CHRONIC PROGRESSIVE",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "DALFAMPRIDINE",
+                            "value": "4",
+                            "children": [
+                                {
+                                    "name": "MULTIPLE SCLEROSIS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "PROSTATIC DISEASES;MUSCULAR ATROPHY, SPINAL;STROKE",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "DESMOTEPLASE",
+                            "value": "NotApproved",
+                            "children": [
+                                {
+                                    "name": "STROKE;ISCHEMIC STROKE",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "VABORBACTAM",
+                            "value": "4",
+                            "children": [
+                                {
+                                    "name": "RENAL INSUFFICIENCY;URINARY TRACT INFECTIONS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "GRASSYSTATIN A",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "SUCCESSFUL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "1-(3,3-DIMETHYL-2-OXO-BUTYL)-1H-INDOLE-2,3-DIONE",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "3-DIMETHYL-2-OXO-BUTYL)-1H-INDOLE-2",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "TELAPREVIR",
+                            "value": "4",
+                            "children": [
+                                {
+                                    "name": "VIRUS DISEASES",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "THROMBOCYTOPENIA;HIV INFECTIONS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "PLASMINOGEN",
+                            "value": "Phase 2/3",
+                            "children": [
+                                {
+                                    "name": "ALZHEIMER DISEASE",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "1-(2-OXO-2-P-TOLYL-ETHYL)-1H-INDOLE-2,3-DIONE",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "3-DIONE",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "BICINE",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "SUCCESSFUL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ANISTREPLASE",
+                            "value": "Approved",
+                            "children": [
+                                {
+                                    "name": "ACUTE CORONARY SYNDROME",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "DEFIBROTIDESODIUM",
+                            "value": "Approved",
+                            "children": [
+                                {
+                                    "name": "HEPATIC VENO-OCCLUSIVE DISEASE",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "HEPATIC VENO-OCCLUSIVE DISEASE",
+                                    "value": 0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "PKLR",
+                    "children": [
+                        {
+                            "name": "MITAPIVAT",
+                            "value": "4",
+                            "children": [
+                                {
+                                    "name": "ANEMIA;ANEMIA, HEMOLYTIC, CONGENITAL",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ETAVOPIVAT",
+                            "value": "NotApproved",
+                            "children": [
+                                {
+                                    "name": "ANEMIA, SICKLE CELL",
+                                    "value": 0
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Lung",
+            "children": [
+                {
+                    "name": "NT5C2",
+                    "children": [
+                        {
+                            "name": "ADENINE",
+                            "value": "3",
+                            "children": [
+                                {
+                                    "name": "SHOCK, SEPTIC",
+                                    "value": 0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "CLIC1",
+                    "children": [
+                        {
+                            "name": "COPPER",
+                            "value": "Approved",
+                            "children": [
+                                {
+                                    "name": "PARENTERAL NUTRITION",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ARTENIMOL",
+                            "value": "Approved",
+                            "children": [
+                                {
+                                    "name": "UNCOMPLICATED PLASMODIUM FALCIPARUM INFECTION",
+                                    "value": 1
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Colorectal",
+            "children": [
+                {
+                    "name": "CD6",
+                    "children": [
+                        {
+                            "name": "ITOLIZUMAB",
+                            "value": "NotApproved",
+                            "children": [
+                                {
+                                    "name": "GRAFT VS HOST DISEASE;ASTHMA",
+                                    "value": 0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "IGFBP3",
+                    "children": [
+                        {
+                            "name": "SALVIANOLIC ACID B",
+                            "value": "Phase 2",
+                            "children": [
+                                {
+                                    "name": "VASCULAR DEMENTIA",
+                                    "value": 1
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "GREM1",
+                    "children": [
+                        {
+                            "name": "ANTIBODIE DERIVATIVE 5",
+                            "value": "Patented",
+                            "children": [
+                                {
+                                    "name": "PATENTED-RECORDED TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "HLA-A",
+                    "children": [
+                        {
+                            "name": "HALOPERIDOL",
+                            "value": "4",
+                            "children": [
+                                {
+                                    "name": "PSYCHOTIC DISORDERS;TICS;CONDUCT DISORDER;SCHIZOPHRENIA",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "BIPOLAR DISORDER;SCHIZOPHRENIA;DEPRESSIVE DISORDER",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "COCCIDIOIDES IMMITIS SPHERULE",
+                            "value": "Approved",
+                            "children": [
+                                {
+                                    "name": "INDICATED TO DETECT DELAYED-TYPE HYPERSENSITIVITY ",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ASTEMIZOLE",
+                            "value": "4",
+                            "children": [
+                                {
+                                    "name": "HYPERSENSITIVITY",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "HYPERSENSITIVITY",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "TRAZODONE HYDROCHLORIDE",
+                            "value": "4",
+                            "children": [
+                                {
+                                    "name": "DEPRESSION",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "AMYOTROPHIC LATERAL SCLEROSIS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "DOXAZOSIN MESYLATE",
+                            "value": "4",
+                            "children": [
+                                {
+                                    "name": "HYPERTENSION;PROSTATIC HYPERPLASIA",
+                                    "value": 1
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "SFTPD",
+                    "children": [
+                        {
+                            "name": "D-MANNOSE",
+                            "value": "2",
+                            "children": [
+                                {
+                                    "name": "CONGENITAL DISORDERS OF GLYCOSYLATION",
+                                    "value": 0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "CEL",
+                    "children": [
+                        {
+                            "name": "PMID24556381C10F",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ORLISTAT",
+                            "value": "4",
+                            "children": [
+                                {
+                                    "name": "OBESITY",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "OBESITY;HYPERLIPOPROTEINEMIA TYPE I",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "CVT-1",
+                            "value": "Terminated",
+                            "children": [
+                                {
+                                    "name": "HYPERCHOLESTEROLAEMIA",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "TAUROCHOLIC ACID",
+                            "value": "Phase 1/2",
+                            "children": [
+                                {
+                                    "name": "TYPE-2 DIABETES",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "BUCELIPASE ALFA",
+                            "value": "Phase 3",
+                            "children": [
+                                {
+                                    "name": "EXOCRINE PANCREATIC INSUFFICIENCY",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "TGBSSL",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "PANCREATIC MALFUNCTION",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "PMID24556381C10L",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "ATP6V1G2",
+                    "children": [
+                        {
+                            "name": "TILUDRONIC ACID",
+                            "value": "Approved",
+                            "children": [
+                                {
+                                    "name": "PAGET'S DISEASE OF BONE",
+                                    "value": 1
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "HLA-DRA",
+                    "children": [
+                        {
+                            "name": "COCCIDIOIDES IMMITIS SPHERULE",
+                            "value": "Approved",
+                            "children": [
+                                {
+                                    "name": "INDICATED TO DETECT DELAYED-TYPE HYPERSENSITIVITY ",
+                                    "value": 1
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "TF",
+                    "children": [
+                        {
+                            "name": "DEFERIPRONE",
+                            "value": "4",
+                            "children": [
+                                {
+                                    "name": "ANEMIA, SICKLE CELL;THALASSEMIA",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "ACUTE KIDNEY INJURY;ANEMIA, SICKLE CELL;STROKE",
+                                    "value": 0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "CSNK2B",
+                    "children": [
+                        {
+                            "name": "ATP",
+                            "value": "Investigational",
+                            "children": [
+                                {
+                                    "name": "FOR NUTRITIONAL SUPPLEMENTATION",
+                                    "value": 1
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "TGFB1",
+                    "children": [
+                        {
+                            "name": "ART-144",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "OSTEOARTHRITIS",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "LY-2382770",
+                            "value": "NotApproved",
+                            "children": [
+                                {
+                                    "name": "DIABETIC NEPHROPATHIES",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "TG-C",
+                            "value": "Phase 3",
+                            "children": [
+                                {
+                                    "name": "ARTHRITIS",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "LUSPATERCEPT",
+                            "value": "Approved",
+                            "children": [
+                                {
+                                    "name": "BETA-THALASSEMIA;ANEMIA;MYELODYSPLASTIC SYNDROMES",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "THALASSEMIA;MYELOPROLIFERATIVE DISORDERS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "DISITERTIDE",
+                            "value": "Phase 2",
+                            "children": [
+                                {
+                                    "name": "MACULAR DEGENERATION",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "MANNOSE PHOSPHATE",
+                            "value": "Discontinued in Phase 2",
+                            "children": [
+                                {
+                                    "name": "LESION",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "PIRFENIDONE",
+                            "value": "Approved",
+                            "children": [
+                                {
+                                    "name": "IDIOPATHIC PULMONARY FIBROSIS",
+                                    "value": 1
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "AGER",
+                    "children": [
+                        {
+                            "name": "TTP-4000",
+                            "value": "Phase 1",
+                            "children": [
+                                {
+                                    "name": "ALZHEIMER DISEASE",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "CINNARIZINE",
+                            "value": "Approved",
+                            "children": [
+                                {
+                                    "name": "VERTIGO",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "VERTIGO",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "VILAZODONE",
+                            "value": "4",
+                            "children": [
+                                {
+                                    "name": "DEPRESSIVE DISORDER;DEPRESSIVE DISORDER, MAJOR",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "DEPRESSIVE DISORDER;MEMORY DISORDERS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "TTP-448",
+                            "value": "Phase 2",
+                            "children": [
+                                {
+                                    "name": "ALZHEIMER DISEASE",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "DBT-066",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "DEMENTIA",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "PYRIDOXAMINE",
+                            "value": "Phase 3",
+                            "children": [
+                                {
+                                    "name": "DIABETIC NEPHROPATHY;DIABETIC KIDNEY DISEASE",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "PF-4494700",
+                            "value": "Phase 3",
+                            "children": [
+                                {
+                                    "name": "DEMENTIA;ALZHEIMER DISEASE",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ALAGEBRIUM CHLORIDE",
+                            "value": "Phase 2/3",
+                            "children": [
+                                {
+                                    "name": "HYPOTENSION",
+                                    "value": 1
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "ALDH2",
+                    "children": [
+                        {
+                            "name": "PRUNETIN",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "FP-045",
+                            "value": "Phase 1",
+                            "children": [
+                                {
+                                    "name": "CARDIOVARIAN ASCULAR DISEASE",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "CYSTEAMINE HYDROCHLORIDE",
+                            "value": "4",
+                            "children": [
+                                {
+                                    "name": "CYSTINOSIS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ANS-6637",
+                            "value": "Phase 1",
+                            "children": [
+                                {
+                                    "name": "SUBSTANCE USE DISORDER",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "CROTYLALDEHYDE",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "DAIDZEIN",
+                            "value": "2",
+                            "children": [
+                                {
+                                    "name": "OSTEOPOROSIS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ISOFORMONENTIN",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "GS-6637",
+                            "value": "Phase 1",
+                            "children": [
+                                {
+                                    "name": "SUBSTANCE USE DISORDER",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ALD-401",
+                            "value": "Phase 2",
+                            "children": [
+                                {
+                                    "name": "CEREBROVARIAN ASCULAR ISCHAEMIA",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "CVT-10216",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "ALCOHOL DEPENDENCE",
+                                    "value": 1
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Breast",
+            "children": [
+                {
+                    "name": "HLA-A",
+                    "children": [
+                        {
+                            "name": "HALOPERIDOL",
+                            "value": "4",
+                            "children": [
+                                {
+                                    "name": "PSYCHOTIC DISORDERS;TICS;CONDUCT DISORDER;SCHIZOPHRENIA",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "BIPOLAR DISORDER;SCHIZOPHRENIA;DEPRESSIVE",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "COCCIDIOIDES IMMITIS SPHERULE",
+                            "value": "Approved",
+                            "children": [
+                                {
+                                    "name": "INDICATED TO DETECT DELAYED-TYPE HYPERSENSITIVITY ",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ASTEMIZOLE",
+                            "value": "4",
+                            "children": [
+                                {
+                                    "name": "HYPERSENSITIVITY",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "HYPERSENSITIVITY",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "TRAZODONE HYDROCHLORIDE",
+                            "value": "4",
+                            "children": [
+                                {
+                                    "name": "DEPRESSION",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "AMYOTROPHIC LATERAL SCLEROSIS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "DOXAZOSIN MESYLATE",
+                            "value": "4",
+                            "children": [
+                                {
+                                    "name": "HYPERTENSION;PROSTATIC HYPERPLASIA",
+                                    "value": 1
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "ANXA4",
+                    "children": [
+                        {
+                            "name": "COPPER",
+                            "value": "Approved",
+                            "children": [
+                                {
+                                    "name": "PARENTERAL NUTRITION",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "FLUOCINOLONE ACETONIDE",
+                            "value": "Approved",
+                            "children": [
+                                {
+                                    "name": "ACUTE OTITIS MEDIA; ALLERGY SKIN",
+                                    "value": 1
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "ANTXR1",
+                    "children": [
+                        {
+                            "name": "MDX-1303",
+                            "value": "Investigational",
+                            "children": [
+                                {
+                                    "name": "TREATMENT IN ANTHRAX EXPOSURE AND BACTERIAL INFECTION.",
+                                    "value": 1
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "NAGLU",
+                    "children": [
+                        {
+                            "name": "N-ACETYLGLUCOSAMINE",
+                            "value": "Approved",
+                            "children": [
+                                {
+                                    "name": "OSTEOARTHRITIS",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ABO-101",
+                            "value": "Phase 1/2",
+                            "children": [
+                                {
+                                    "name": "MUCOPOLYSACCHARIDOSIS",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "N-ACETYL-D-GLUCOSAMINE",
+                            "value": "Approved",
+                            "children": [
+                                {
+                                    "name": "AUTOIMMUNE DIABETES",
+                                    "value": 1
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "LGALS1",
+                    "children": [
+                        {
+                            "name": "MARDEPODECT",
+                            "value": "2",
+                            "children": [
+                                {
+                                    "name": "HUNTINGTON DISEASE;SCHIZOPHRENIA",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "LACTOSE, ANHYDROUS",
+                            "value": "3",
+                            "children": [
+                                {
+                                    "name": "ATTENTION DEFICIT DISORDER WITH HYPERACTIVITY",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "GALACTOSE",
+                            "value": "3",
+                            "children": [
+                                {
+                                    "name": "GLOMERULOSCLEROSIS, FOCAL SEGMENTAL",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ARTENIMOL",
+                            "value": "Approved",
+                            "children": [
+                                {
+                                    "name": "UNCOMPLICATED PLASMODIUM FALCIPARUM INFECTION",
+                                    "value": 1
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "ALDH2",
+                    "children": [
+                        {
+                            "name": "PRUNETIN",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "FP-045",
+                            "value": "Phase 1",
+                            "children": [
+                                {
+                                    "name": "CARDIOVARIAN ASCULAR DISEASE",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "CYSTEAMINE HYDROCHLORIDE",
+                            "value": "4",
+                            "children": [
+                                {
+                                    "name": "CYSTINOSIS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ANS-6637",
+                            "value": "Phase 1",
+                            "children": [
+                                {
+                                    "name": "SUBSTANCE USE DISORDER",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "CROTYLALDEHYDE",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "DAIDZEIN",
+                            "value": "2",
+                            "children": [
+                                {
+                                    "name": "OSTEOPOROSIS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ISOFORMONENTIN",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "CLINICAL TRIAL TARGET",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "GS-6637",
+                            "value": "Phase 1",
+                            "children": [
+                                {
+                                    "name": "SUBSTANCE USE DISORDER",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ALD-401",
+                            "value": "Phase 2",
+                            "children": [
+                                {
+                                    "name": "CEREBROVARIAN ASCULAR ISCHAEMIA",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "CVT-10216",
+                            "value": "Investigative",
+                            "children": [
+                                {
+                                    "name": "ALCOHOL DEPENDENCE",
+                                    "value": 1
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "TPK1",
+                    "children": [
+                        {
+                            "name": "THIAMINE",
+                            "value": "4",
+                            "children": [
+                                {
+                                    "name": "THIAMINE DEFICIENCY;ANEMIA;BRAIN DISEASES;ANEMIA",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "HEART ARREST;THIAMINE DEFICIENCY",
+                                    "value": 0
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

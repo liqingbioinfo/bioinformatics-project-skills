@@ -1,0 +1,1877 @@
+{
+    "name": "Cancer",
+    "children": [
+        {
+            "name": "Prostate",
+            "children": [
+                {
+                    "name": "MSMB",
+                    "children": [
+                        {
+                            "name": "TIGAPOTIDE",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "PROSTATE CANCER",
+                                    "value": 1
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "MCL1",
+                    "children": [
+                        {
+                            "name": "VENETOCLAX",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "NEOPLASMS;LEUKEMIA, LYMPHOCYTIC, CHRONIC, B-CELL",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "LYMPHOMA, LARGE B-CELL, DIFFUSE;LEUKEMIA",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "AZD-5991",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "LEUKEMIA, MYELOID, ACUTE",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ABBV-467",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "MULTIPLE MYELOMA",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "AMG 176",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "ACUTE MYELOID LEUKAEMIA;MULTIPLE MYELOMA",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ABT 737",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "BREAST NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "MURIZATOCLAX",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "MULTIPLE MYELOMA;LEUKEMIA, MYELOID, ACUTE",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "PRT1419",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "MELANOMA",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "EU-517",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "SOLID TUMOUR/CANCER",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "CGM-097",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "OBATOCLAX",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "SOLID TUMOUR/CANCER",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "PRIMARY MYELOFIBROSIS;LUNG NEOPLASMS;LEUKEMIA",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "GOSSYPOL",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "CARCINOMA, NON-SMALL-CELL LUNG",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "NAVITOCLAX",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "LEUKEMIA; OVARIAN NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "TAPOTOCLAX",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "MULTIPLE MYELOMA",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "IMATINIB",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "ACUTE LYMPHOBLASTIC LEUKAEMIA;INTESTINAL, LUNG CANCER",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "CHONDROSARCOMA;",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "VORINOSTAT",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "LYMPHOMA, T-CELL, CUTANEOUS;LYMPHOMA, T-CELL;NEOPLASMS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "GLIOSARCOMA;MYCOSIS FUNGOIDES",
+                                    "value": 0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "ASRGL1",
+                    "children": [
+                        {
+                            "name": "CALASPARGASE PEGOL",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "PRECURSOR CELL LYMPHOBLASTIC LEUKEMIA-LYMPHOMA",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "LEUKEMIA, MYELOID, ACUTE",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "GRASPA",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "ACUTE LYMPHOBLASTIC LEUKAEMIA;PANCREATIC CANCER",
+                                    "value": 1
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "KLK3",
+                    "children": [
+                        {
+                            "name": "VTT-201",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "PROSTATE CANCER",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ADXS-PSA",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "PROSTATE CANCER",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "RILIMOGENE GALVACIREPVEC",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "PROSTATE CANCER",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "PROSTAREX",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "PROSTATE CANCER",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "PRX-302",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "PROSTATE CANCER",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "GALLIUM GA-68 GOZETOTIDE",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "PROSTATE CANCER METASTASIS",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ANTI-PSA MABS",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "PROSTATE CANCER",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "CYPROTERONE ACETATE",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "ADVANCED PROSTATIC CARCINOMA",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ENZALUTAMIDE",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "PROSTATIC NEOPLASMS;NEOPLASMS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "LYMPHOMA, MANTLE-CELL;OVARIAN ARIAN NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "METASTATIC CASTRATION-RESISTANT PROSTATE CANCER",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "MVA-BN BREAST",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "PROSTATE CANCER",
+                                    "value": 1
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "TYRO3",
+                    "children": [
+                        {
+                            "name": "NINTEDANIB",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "NEOPLASMS;SCLERODERMA, SYSTEMIC",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "CARCINOMA, NON-SMALL-CELL LUNG",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "SELICICLIB",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "CYSTIC FIBROSIS;BREAST NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ENZASTAURIN",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "COLORECTAL NEOPLASMS; BREAST NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "SIROLIMUS",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "IMMUNE SYSTEM DISEASES;EYE DISEASES",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "PANCREATIC NEOPLASMS;BREAST NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "GEFITINIB",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "CARCINOMA, NON-SMALL-CELL LUNG;NEOPLASMS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "BREAST NEOPLASMS;OVARIAN ARIAN NEOPLASMS;GLIOSARCOMA",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "LINIFANIB",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "BREAST NEOPLASMS; COLORECTAL NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "AT-7519",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "MULTIPLE MYELOMA;LYMPHOMA",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "DASATINIB",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "LEUKEMIA;NEOPLASMS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "COLORECTAL NEOPLASMS;MESOTHELIOMA",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "FORETINIB",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "BREAST NEOPLASMS;HEAD AND NECK NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "MIDOSTAURIN",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "NEOPLASMS;LEUKEMIA, MAST-CELL;MASTOCYTOSIS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "NEOPLASMS;LEUKEMIA",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "SGX-523",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "BRIVANIB",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "CARCINOMA;COLORECTAL NEOPLASMS;NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "SORAFENIB",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "NEOPLASMS;CARCINOMA, RENAL CELL;THYROID NEOPLASMS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "LYMPHOMA;LEUKEMIA;THROMBOSIS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "MASITINIB",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "NEOPLASMS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "GASTROINTESTINAL STROMAL TUMORS;PANCREATIC NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "TIVOZANIB",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "CARCINOMA, RENAL CELL;NEOPLASMS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "COLORECTAL NEOPLASMS;LIVER DISEASES",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "IMATINIB",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "LEUKEMIA, MYELOGENOUS;NEOPLASMS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "CARCINOMA;LEUKEMIA;GLIOSARCOMA;PROSTATIC NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "SELUMETINIB",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "NEOPLASMS;NEUROFIBROMATOSES",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "PANCREATIC NEOPLASMS;COLORECTAL NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "SUNITINIB",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "GASTROINTESTINAL STROMAL TUMORS;NEUROENDOCRINE TUMORS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "STOMACH NEOPLASMS;GLIOMA;NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "LESTAURTINIB",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "NEUROBLASTOMA;PROSTATIC NEOPLASMS;LEUKEMIA",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "DUBERMATINIB",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "LEUKEMIA, LYMPHOCYTIC;LEUKEMIA",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "SU-014813",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "BREAST NEOPLASMS;NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "BMS-387032",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "LEUKEMIA, LYMPHOCYTIC;NEOPLASMS;LYMPHOMA",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "CERITINIB",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "NEOPLASMS;CARCINOMA, NON-SMALL-CELL LUNG",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "SARCOMA;NEUROBLASTOMA;GRANULOMA;LYMPHOMA",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "MLN-8054",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "COLONIC NEOPLASMS;BREAST NEOPLASMS;NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "PICTILISIB",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "BREAST NEOPLASMS;CARCINOMA, NON-SMALL-CELL LUNG",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "RG-547",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "CP-724714",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "NEOPLASM METASTASIS;BREAST NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "BEMCENTINIB",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "MELANOMA;INFLAMMATORY BREAST NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "BOSUTINIB",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "NEOPLASMS;LEUKEMIA, MYELOGENOUS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "LEUKEMIA;DEMENTIA;BREAST NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "LAPATINIB",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "NEOPLASMS;BREAST NEOPLASMS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "COLORECTAL NEOPLASMS;ADENOCARCINOMA",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "TANDUTINIB",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "LEUKEMIA, MYELOID, ACUTE;GLIOBLASTOMA",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "GSK-461364",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "LYMPHOMA, NON-HODGKIN",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "PELITINIB",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "RECTAL NEOPLASMS;NEOPLASMS;COLONIC NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "VANDETANIB",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "NEOPLASMS;CARCINOMA, MEDULLARY;THYROID NEOPLASMS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "GASTROINTESTINAL STROMAL TUMORS;NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "DOVARIAN ITINIB",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "GLIOSARCOMA;CARCINOMA;PROSTATIC NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "BI-2536",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "LEUKEMIA;PROSTATIC NEOPLASMS;LYMPHOMA",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "RXDX-106",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "SOLID TUMOUR/CANCER",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ERLOTINIB",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "NEOPLASMS;CARCINOMA, NON-SMALL-CELL LUNG",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "BREAST NEOPLASMS;PANCREATIC ;PROSTATIC NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "CANERTINIB",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "LUNG NEOPLASMS;BREAST NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "CI-1040",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "BREAST NEOPLASMS;COLORECTAL NEOPLASMS;LUNG NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "CRIZOTINIB",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "CARCINOMA, NON-SMALL-CELL LUNG;NEOPLASMS;LYMPHOMA",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "COLORECTAL NEOPLASMS;ENDOMETRIAL NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "AFATINIB",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "CARCINOMA, NON-SMALL-CELL LUNG;NEOPLASMS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "GLIOBLASTOMA;GALLBLADDER NEOPLASMS;LUNG NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "TOZASERTIB",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "LEUKEMIA;NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "DEFACTINIB",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "PANCREATIC NEOPLASMS;CARCINOMA, PANCREATIC DUCTAL",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "QUIZARTINIB",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "NEOPLASMS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "LEUKEMIA, MYELOID, ACUTE;NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "PAZOPANIB",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "NEOPLASMS;SARCOMA;CARCINOMA, RENAL CELL",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "MESOTHELIOMA;GLIOMA;LYMPHEDEMA",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "GSK-690693",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "KW-2449",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "LEUKEMIA, MYELOID, ACUTE",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "BMS-777607",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "FEDRATINIB",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "NEOPLASMS;PRIMARY MYELOFIBROSIS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "NEOPLASMS;PRIMARY MYELOFIBROSIS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ALVOCIDIB",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "BREAST NEOPLASMS;PROSTATIC NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "MOTESANIB",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "NEOPLASMS; TUMORS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "NILOTINIB",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "NEOPLASMS;LEUKEMIA, MYELOGENOUS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "GLIOMA;BREAST NEOPLASMS; LEUKEMIA",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "NERATINIB",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "NEOPLASMS;BREAST NEOPLASMS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "BREAST NEOPLASMS;LEUKEMIA",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "CEDIRANIB",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "NEOPLASMS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "COLORECTAL NEOPLASMS;OVARIAN ARIAN NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "SEMAXANIB",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "BREAST NEOPLASMS;COLORECTAL NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "VATALANIB",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "BREAST NEOPLASMS;RECTAL NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "RUXOLITINIB",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "POLYCYTHEMIA VERA;NEOPLASMS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "POLYCYTHEMIA VERA;HIV INFECTIONS;NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ABEMACICLIB",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "BREAST NEOPLASMS;NEOPLASMS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "BRAIN NEOPLASMS;BREAST NEOPLASMS;PROSTATIC NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "RAF-265",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "MELANOMA;NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "AXITINIB",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "NEOPLASMS;CARCINOMA, RENAL CELL",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "MELANOMA;NEOPLASMS;CARCINOMA",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "PAXALISIB",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "GLIOBLASTOMA;BREAST NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "CTSS",
+                    "children": [
+                        {
+                            "name": "PMID27998201-COMPOUND-12",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "BONE CANCER;CANCER RELATED PAIN",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "PHENYLALANINE DERIVATIVE 1",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "GLIOMA",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "BORTEZOMIB",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "LYMPHOMA, MANTLE-CELL;MULTIPLE MYELOMA;NEOPLASMS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "LYMPHOPROLIFERATIVE DISORDERS;AMYLOIDOSIS, FAMILIAL",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ODANACATIB",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "PROSTATIC NEOPLASMS;BREAST NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "FSN-0503",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "SOLID TUMOUR/CANCER",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "DELANZOMIB",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "LYMPHOMA, NON-HODGKIN;MULTIPLE MYELOMA",
+                                    "value": 0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "RNF43",
+                    "children": [
+                        {
+                            "name": "RNF43-721",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "COLORECTAL CANCER",
+                                    "value": 1
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "PLG",
+                    "children": [
+                        {
+                            "name": "APROTININ",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "HEMORRHAGE",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "PANCREATITIS;BREAST NEOPLASMS;HEMORRHAGE",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "QUERCETIN",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "CORONARY DISEASE;NEOPLASMS;AGING",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "SMTP-0",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "SOLID TUMOUR/CANCER",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ALTEPLASE",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "STROKE;EYE DISEASES",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "STROKE;NEOPLASMS;CEREBRAL INFARCTION;HEART FAILURE",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "BORTEZOMIB",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "LYMPHOMA, MANTLE-CELL;MULTIPLE MYELOMA;NEOPLASMS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "LYMPHOPROLIFERATIVE DISORDERS;AMYLOIDOSIS, FAMILIAL",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "PENTAMIDINE",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "TRYPANOSOMIASIS;PNEUMONIA;LEISHMANIASIS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "MELANOMA;PNEUMONIA;COLORECTAL NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "TRANEXAMIC ACID",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "MENORRHAGIA;HEMORRHAGE;HEMOPHILIA A",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "NEOPLASMS;ASTROCYTOMA;BACK PAIN",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ISOQUERCETIN",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "RENAL INSUFFICIENCY, CHRONIC;CARCINOMA, RENAL CELL",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "DELANZOMIB",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "LYMPHOMA, NON-HODGKIN;MULTIPLE MYELOMA",
+                                    "value": 0
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Lung",
+            "children": [
+                {
+                    "name": "FGF7",
+                    "children": [
+                        {
+                            "name": "KERATINOCYTE GROWTH FACTOR",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "SOLID TUMOUR/CANCER",
+                                    "value": 1
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Colorectal",
+            "children": [
+                {
+                    "name": "LY75",
+                    "children": [
+                        {
+                            "name": "RASDEGAFUSPALFA",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "NEOPLASMS;MELANOMA;CARCINOMA, NON-SMALL-CELL LUNG",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "OBT076",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "BREAST CANCER",
+                                    "value": 1
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "HLA-A",
+                    "children": [
+                        {
+                            "name": "OVARIAN EMOTIDE",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "MELANOMA",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "RALOXIFENE HYDROCHLORIDE",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "BREAST NEOPLASMS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "PROSTATIC NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "VATALANIB",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "NEUROENDOCRINE TUMORS;PROSTATIC NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "DISOMOTIDE",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "MELANOMA",
+                                    "value": 0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "ASRGL1",
+                    "children": [
+                        {
+                            "name": "CALASPARGASE PEGOL",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "PRECURSOR CELL LYMPHOBLASTIC LEUKEMIA-LYMPHOMA",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "LEUKEMIA, MYELOID, ACUTE",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "GRASPA",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "ACUTE LYMPHOBLASTIC LEUKAEMIA;PANCREATIC CANCER",
+                                    "value": 1
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "HLA-DRA",
+                    "children": [
+                        {
+                            "name": "1D09C3",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "INTENDED FOR THE TREATMENT OF VARIOUS FORMS OF CANCER",
+                                    "value": 1
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "TF",
+                    "children": [
+                        {
+                            "name": "CALAA-01",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "SOLID TUMOUR/CANCER",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "VORINOSTAT",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "LYMPHOMA, T-CELL, CUTANEOUS;LYMPHOMA, T-CELL;NEOPLASMS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "GLIOSARCOMA;MYCOSIS FUNGOIDES",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ZILEUTON",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "ASTHMA",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "LUNG NEOPLASMS;ASTHMA;ANEMIA",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "CAPTOPRIL",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "HEART FAILURE;DIABETIC RETINOPATHY",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "GLIOBLASTOMA;PNEUMONIA;NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ACETAZOLAMIDE",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "HEART FAILURE;SEIZURES;ALTITUDE SICKNESS;EPILEPSY",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "SMALL CELL LUNG CARCINOMA;EPILEPSY;STROKE",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "EP-2167",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "SOLID TUMOUR/CANCER",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "DEFEROXAMINE",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "IRON OVARIAN ERLOAD",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "DIABETIC FOOT;BREAST NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "DOXORUBICIN HYDROCHLORIDE",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "BREAST NEOPLASMS;OVARIAN ARIAN NEOPLASMS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "NEOPLASM METASTASIS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "DEFERASIROX",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "MYELODYSPLASTIC SYNDROMES",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "OSTEOPOROSIS, POSTMENOPAUSAL;THALASSEMIA;LEUKEMIA",
+                                    "value": 0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "CSNK2B",
+                    "children": [
+                        {
+                            "name": "SILMITASERTIB",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "CARCINOMA, BASAL CELL;CHOLANGIOCARCINOMA",
+                                    "value": 0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "TGFB1",
+                    "children": [
+                        {
+                            "name": "FRESOLIMUMAB",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "BREAST NEOPLASMS;OSTEOGENESIS IMPERFECTA",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "SRK-181",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "SOLID TUMOUR/CANCER",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "LY2157299",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "GLIOMA;SOLID TUMOUR/CANCER;PANCREATIC CANCER",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ABBV-151",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "SOLID TUMOUR/CANCER",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "BINTRAFUSPALFA",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "PANCREATIC NEOPLASMS;COLORECTAL NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "AGER",
+                    "children": [
+                        {
+                            "name": "AZELIRAGON",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "ALZHEIMER DISEASE;DIABETIC NEPHROPATHIES",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "CEP-32496",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "ALDH2",
+                    "children": [
+                        {
+                            "name": "DISULFIRAM",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "ECTOPARASITIC INFESTATIONS;ALCOHOLISM",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "GLIOBLASTOMA;PROSTATIC NEOPLASMS;BREAST NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "THEOPHYLLINE",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "LUNG DISEASES, OBSTRUCTIVE;ASTHMA;BRONCHITIS, CHRONIC",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "LEUKEMIA;KIDNEY DISEASES;PROSTATIC NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "DOXORUBICIN HYDROCHLORIDE",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "BREAST NEOPLASMS;OVARIAN ARIAN NEOPLASMS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "NEOPLASM METASTASIS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "CAFFEINE",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "APNEA;ATTENTION DEFICIT DISORDER WITH HYPERACTIVITY;PAIN",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "PROSTATIC NEOPLASMS;BREAST NEOPLASMS;ALZHEIMER DISEASE",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "GENISTEIN",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "BREAST NEOPLASMS;PANCREATIC NEOPLASMS;COLORECTAL NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Breast",
+            "children": [
+                {
+                    "name": "ALDH2",
+                    "children": [
+                        {
+                            "name": "DISULFIRAM",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "ECTOPARASITIC INFESTATIONS;ALCOHOLISM",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "GLIOBLASTOMA;PANCREATIC NEOPLASMS;PROSTATIC NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "THEOPHYLLINE",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "LUNG DISEASES, OBSTRUCTIVE;ASTHMA;BRONCHITIS, CHRONIC",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "DEPRESSIVE DISORDER, MAJOR;URINARY BLADDER NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "DOXORUBICIN HYDROCHLORIDE",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "BREAST NEOPLASMS;OVARIAN ARIAN NEOPLASMS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "NEOPLASM METASTASIS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "CAFFEINE",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "APNEA;ATTENTION DEFICIT DISORDER WITH HYPERACTIVITY;PAIN",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "PROSTATIC NEOPLASMS;BREAST NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "GENISTEIN",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "PROSTATIC NEOPLASMS;PANCREATIC NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "HLA-A",
+                    "children": [
+                        {
+                            "name": "OVARIAN EMOTIDE",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "MELANOMA",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "RALOXIFENE HYDROCHLORIDE",
+                            "value": "true",
+                            "children": [
+                                {
+                                    "name": "BREAST NEOPLASMS",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "PROSTATIC NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "VATALANIB",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "LEUKEMIA; BREAST NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "DISOMOTIDE",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "MELANOMA",
+                                    "value": 0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "PLAUR",
+                    "children": [
+                        {
+                            "name": "RUXOLITINIB",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "HIGH-RISK MYELOFIBROSIS;ESSENTIAL THROMBOCYTHEMIA",
+                                    "value": 1
+                                },
+                                {
+                                    "name": "COLORECTAL NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "LGALS1",
+                    "children": [
+                        {
+                            "name": "DAVANAT",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "MELANOMA;COLORECTAL NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "OTX-008",
+                            "value": "false",
+                            "children": [
+                                {
+                                    "name": "NEOPLASMS",
+                                    "value": 0
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

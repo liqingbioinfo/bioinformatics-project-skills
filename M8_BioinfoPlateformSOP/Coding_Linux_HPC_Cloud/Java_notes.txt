@@ -1,0 +1,83 @@
+#Eclipse: if java --> Editor -->  content assistant  add .abcdefg... doest not triger the complement automatically, then
+content --> advance --> click on java proposal
+##静态和实例
+静态变量和实例变量（静态变量只有一个内存地址，不用被实例化也能访问，通常为多个实例都有的一个属性；实例变量是可以
+根据具体的对象发生变化的）
+静态变量其实是个全局变量
+静态方法
+1）仅能调用其他的static方法
+2）只能访问static数据
+3）不能以任何形式引用this或者super
+如果需要计算来初始化你的static变量，那么可以定义一个static块，
+static块仅在该类被加载时执行一次。（https://www.jianshu.com/p/2ee995a3a348）
+
+因此静态方法中不能用this和super关键字，
+不能直接访问所属类的实例变量和实例方法(就是不带static的成员变量和成员成员方法)，只能访问所属类的静态成员变量和成员方法。
+
+##extends 继承
+class Car extends Vehicle{
+}
+
+https://www.cnblogs.com/yickel/p/11837525.html
+
+private 修饰的变量不能被子类继承
+final 修饰的方法不能被子类继承； final修饰类，为最终类，不能被继承；final 修饰变量，不能被修改
+子类不能继承父类的构造函数，只能显式或者隐式的调用父类的构造方法
+	1.如果父类的构造方法中含有参数，则必须在子类的构造函数中通过super关键字显示调用构造方法、配适当的参数
+	2.如果父类的构造方法没有参数，不用显示调用父类构造函数，系统会自动调用父类的额无参构造方法（no super）
+	
+##overwrite重写
+重写是对父类中的方法的实现过程进行重写，方法的返回值、参数不能改变。
+重写（覆盖）的规则：(参数，访问修饰---且不能为private，返回值，异常)   
+1、参数必须完全相同,否则不能称其为重写而是重载.   
+2、访问修饰符一定要大于被重写方法的访问修饰符（public>protected>default>private）。   
+3、返回值必须一致；   
+4、所抛出的异常必须一致或是其子类；（如果父类抛出的异常是IOexception,那么子类不能抛出Exception异常）
+5、被重写的方法不能为private，否则在其子类中只是新定义了一个方法，并没有对其进行重写。  
+6、静态方法不能被重写为非静态的方法（会编译出错）。不能重写被标示为final的方法；
+
+
+##overload重载
+重载是指，在一个类中，可以定义名字相同、参数不同的多个方法。（参数不同：个数不同、或类型不同、或顺序不同）。
+最常用的是对类的构造函数进行重载。
+
+##buffer reader array
+
+
+##regular format 
+String regular_pattern = "[^0-9]"  //all char except 0-9
+Pattern p = Pattern.compile(regular_pattern)
+Matcher m = p.matcher("your target")
+m.matches() //true or false to show if the your target match the patterns
+m.replaceAll("").trim()
+ 
+==================useful pattern=============================
+[abc] // a or b or c
+[a-zA-Z] //any letter (only one)
+[a-z&&[^m-p]] //any letter from a to z but not located in m to p
+
+==================input values================================
+CommandLine cmd = commandParser.parseCommands(args);
+String input = cmd.getOptionValue("i");
+
+==================for==========================
+for (int i : int_arr){
+	System.out.println(i)
+}
+
+=================array copy====================
+double[][] data4thisblock=new double[data4cp1.length+data4cp2.length][];
+System.arraycopy(data4cp1, 0, data4thisblock, 0, data4cp1.length);
+System.arraycopy(data4cp2, 0, data4thisblock, data4cp1.length, data4cp2.length);
+
+================sort====================
+Arrays.sort() #for array
+Collections.sort() #for list
+
+1. 认清楚祖父类，父类，子类
+2. 子类构造时先调用祖父类的构造方法，再调用父类的构造方法，再调用子类的构造方法。所以子类输入的变量一定是包含父类需要的变量
+3. 子类不能调用祖父类的变量 【比较麻烦】
+4. 一个变量，它需要由类的方法算出，并且构造对象的时候可以不付值，那需要把这个变量设置为类的变量吗？
+5. 不能在static的方法中使用super关键词 [static是类的方法]
+6. 类的变量，需要在构造的时候都赋值吗？  【类的成员变量用final修饰的时候，需要在构造器中赋值；不然的话，可以在其他函数中赋值】
+7. 在使用“+”运算符连接字符串和 int 型（或 double 型）数据时，“+”将 int（或 double）型数据自动转换成 String 类型

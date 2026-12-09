@@ -1,0 +1,28 @@
+# nf-core/sarek parameters for consequence and population-frequency annotation of existing VCFs.
+# Run:  nextflow run nf-core/sarek -r 3.12.0 -profile <singularity|docker|institute> -params-file sarek_annotate.params.yaml
+# Keys checked against the sarek 3.12.0 parameter schema. Paths are placeholders.
+# Status: template. Not run as part of this repository.
+
+input: /path/to/samplesheet_vcf.csv   # columns: patient,sample,vcf  (VCFs must be sorted for --step annotate)
+outdir: /path/to/results/sarek_annotate
+
+genome: GATK.GRCh38       # sets vep_genome GRCh38, vep_species homo_sapiens, vep_cache_version 116 in sarek 3.12.0
+step: annotate
+
+# vep: Ensembl VEP consequences (transcript, protein, regulatory). bcfann: bcftools annotate with
+# the population-frequency VCF below.
+tools: vep,bcfann
+
+# Population allele frequencies from a gnomAD sites VCF (bgzipped and indexed, same build and
+# chromosome naming as the input). bcftools_columns names the fields to copy (one per line, e.g.
+# INFO/AF and an ancestry-specific AF matching the cohort); bcftools_header_lines holds their
+# ##INFO header definitions. Record the gnomAD release used: frequencies differ between releases.
+bcftools_annotations: /path/to/gnomad.genomes.sites.subset.vcf.gz
+bcftools_annotations_tbi: /path/to/gnomad.genomes.sites.subset.vcf.gz.tbi
+bcftools_columns: /path/to/gnomad_columns.txt
+bcftools_header_lines: /path/to/gnomad_info_header_lines.txt
+
+# sarek's default vep_custom_args include --filter_common (VEP shortcut that excludes variants
+# whose co-located known variant has a global allele frequency above 1%). That suits rare-disease filtering but not GWAS-scale
+# annotation, so it is removed here. --everything keeps VEP's co-located frequency fields.
+vep_custom_args: --everything --per_gene --total_length --offline --format vcf

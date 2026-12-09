@@ -1,0 +1,75 @@
+# Configuration for coloc_gwas_xqtl.R (GWAS x molecular-QTL colocalization).
+# Follows the M1 config convention (../../../../config/README.md): UPPER-CASE section keys,
+# {chrom}/{cell} templates, explicit genome build, comments state where each value came from.
+#
+# Values marked "from original script" were copied from Archive/coloc_gwas_xqtl_pre_config.R.
+# Paths are placeholders: replace /path/to/... with your own locations. Never put credentials here.
+
+BUILD: hg38                # GWAS, pvar and QTL variant IDs must all use this build and the same rsID/ID scheme
+CHROMS: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+
+# Optional. Defaults to coloc_gwas_xqtl_support.R next to the main script.
+# SUPPORT_SCRIPT: /path/to/coloc_gwas_xqtl_support.R
+
+GWAS:
+  # Original: CRC MetaXcan UK+US 180K summary statistics, one file per chromosome.
+  file_template: /path/to/CRC_GWAS_SS/chr{chrom}.assoc.dosage
+  drop_first_column: true   # from original script (gwas_df$V1 <- NULL); set false if the file has no index column
+  type: cc                  # coloc dataset type: cc (case-control) or quant
+  sample_size: 180000       # from original script; total N passed to coloc.abf
+  # Map required names (left) to the column names in your file (right).
+  # A1 must be the allele that BETA refers to (effect allele); FRQ is the frequency of A1.
+  columns:
+    SNP: SNP
+    A1: A1
+    A2: A2
+    BETA: BETA
+    SE: SE
+    P: P
+    FRQ: FRQ
+
+# One entry per QTL resource; choose with --dataset <key>.
+# qtl_template: tensorQTL cis_nominal output (columns phenotype_id, variant_id, slope, slope_se, pval_nominal).
+#   .parquet needs the R 'arrow' package; tab-delimited text is also accepted.
+# pvar_template: PLINK2 .pvar of the genotypes used for QTL mapping; supplies REF (A2) and ALT (A1, the
+#   allele tensorQTL's slope refers to). variant_id in the QTL table must match the pvar ID column.
+# sample_size and cells: from original script.
+QTL_DATASETS:
+  mQTLs_UVA:
+    qtl_type: mQTL
+    sample_size: 132
+    cells: [Enteriendocrine, Enterocyte, Goblet, Progenitor]
+    qtl_template: /path/to/Meth_UVA/tensor_cis500kqtls/{cell}/UVA.cis_qtl_pairs.{chrom}.parquet
+    pvar_template: /path/to/Meth_UVA/genotype_hg38/chr{chrom}.dose.filter.recode.R03.bgzip.hg38.rs.pvar
+  mQTLs_GTEx:
+    qtl_type: mQTL
+    sample_size: 161
+    cells: [Enteriendocrine, Enterocyte, Goblet, Progenitor]
+    qtl_template: /path/to/Meth_GTEx/tensor_cis500kqtls/{cell}/GTEx.cis_qtl_pairs.{chrom}.parquet
+    pvar_template: /path/to/GTEx_genotype_hg38/gtexV8_WGS_EUR_blood_genotype_PASS.chr{chrom}.rs.hg38.pvar
+  eQTLs_UVA:
+    qtl_type: eQTL
+    sample_size: 423
+    cells: [ABS, GOB, STM]
+    qtl_template: /path/to/Expr_CRC_EUR/tensor_cis500kqtls/{cell}/UVA.cis_qtl_pairs.{chrom}.parquet
+    pvar_template: /path/to/Genotype_CRC_EUR/chr{chrom}.dose.filter.R03.hg38.vcf.rs.pvar
+  eQTLs_GTEx:
+    qtl_type: eQTL
+    sample_size: 284
+    cells: [ABS, GOB, STM]
+    qtl_template: /path/to/Expr_GTEx/tensor_cis500kqtls/{cell}/GTEx.cis_qtl_pairs.{chrom}.parquet
+    pvar_template: /path/to/GTEx_genotype_hg38/gtexV8_WGS_EUR_blood_genotype_PASS.chr{chrom}.rs.hg38.pvar
+
+COLOC:
+  min_overlap_snps: 50          # from original script; phenotypes with fewer harmonized SNPs are skipped
+  pp_h4_details_threshold: 0.5  # from original script; per-SNP details written only when PP.H4 > this value
+  # Priors: coloc.abf defaults. State them so a change is a visible, reviewed decision.
+  p1: 1.0e-4
+  p2: 1.0e-4
+  p12: 1.0e-5
+  # Used only to label the summary file ("<cell>coloc.500K.sum.csv"). The tested region is the
+  # cis window used when the QTLs were mapped (tensorQTL), not this value.
+  flank_label_bp: 500000
+
+OUTPUT:
+  root: /path/to/results/coloc_mqtl_eqtl_gwas   # results go to <root>/<dataset>/
