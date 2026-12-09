@@ -20,6 +20,8 @@ OUTCOME:
     A2: A2
     BETA: BETA
     SE: SE
+    # N: N                         # optional per-SNP sample size (used by Steiger)
+  N: 100000                        # total N (cases + controls); used by Steiger when there is no N column
 
 EXPOSURES:
   name: deCODE-SMP                 # from original (alternative: UKB-PPP-European-processed)
@@ -35,6 +37,8 @@ EXPOSURES:
     P: P
     CIS: CIS
     LOCI: LOCI
+    # N: N                         # optional per-SNP sample size (used by Steiger)
+  N: 35000                         # pQTL study N; used by Steiger when there is no N column
 
 INSTRUMENTS:
   sets: [Cis, Trans, CisTrans]     # from original; analysed separately
@@ -46,6 +50,13 @@ SENSITIVITY:
   min_snps_for_sensitivity: 3      # MR-Egger and weighted median need >= 3 instruments
   weighted_median: true            # robust if < 50% of the weight comes from invalid instruments
   mr_egger: true                   # intercept tests directional pleiotropy; low power with few SNPs
+
+STEIGER:
+  enabled: true                    # MR-Steiger directionality (Hemani et al. 2017); needs exposure and outcome N
+  filter: true                     # drop instruments explaining more outcome than exposure variance
+
+# Multiple testing: mr_results.tsv always has p_bonferroni and q_fdr_bh for the main estimate
+# (Wald ratio / IVW), corrected across exposures within each instrument set.
 
 OUTPUT:
   dir: /path/to/results/mr

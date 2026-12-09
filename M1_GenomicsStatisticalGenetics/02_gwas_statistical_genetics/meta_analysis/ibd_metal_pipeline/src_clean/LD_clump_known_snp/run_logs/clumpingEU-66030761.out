@@ -1,21 +1,21 @@
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr1_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr1_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr1.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr1.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr1.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr1.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr1_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr1_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 6191833 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr1_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr1_clumped.nosex
 .
 --exclude: 5677634 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -26,26 +26,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 75 clumps formed from 720 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr1_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr1_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr2_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr2_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr2.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr2.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr2.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr2.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr2_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr2_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 6790551 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr2_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr2_clumped.nosex
 .
 --exclude: 6223500 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -56,26 +56,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 62 clumps formed from 1062 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr2_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr2_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr3_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr3_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr3.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr3.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr3.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr3.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr3_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr3_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 5641493 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr3_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr3_clumped.nosex
 .
 --exclude: 5169210 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -86,26 +86,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 12 clumps formed from 366 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr3_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr3_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr4_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr4_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr4.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr4.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr4.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr4.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr4_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr4_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 5477810 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr4_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr4_clumped.nosex
 .
 --exclude: 5017424 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -116,26 +116,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 6 clumps formed from 34 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr4_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr4_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr5_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr5_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr5.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr5.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr5.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr5.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr5_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr5_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 5115036 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr5_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr5_clumped.nosex
 .
 --exclude: 4686949 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -146,26 +146,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 124 clumps formed from 2373 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr5_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr5_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr6_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr6_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr6.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr6.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr6.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr6.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr6_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr6_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 4863337 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr6_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr6_clumped.nosex
 .
 --exclude: 4452355 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -176,26 +176,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 276 clumps formed from 3585 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr6_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr6_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr7_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr7_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr7.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr7.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr7.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr7.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr7_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr7_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 4511408 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr7_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr7_clumped.nosex
 .
 --exclude: 4131476 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -206,26 +206,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 53 clumps formed from 125 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr7_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr7_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr8_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr8_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr8.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr8.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr8.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr8.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr8_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr8_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 4425449 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr8_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr8_clumped.nosex
 .
 --exclude: 4062303 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -236,26 +236,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 9 clumps formed from 121 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr8_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr8_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr9_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr9_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr9.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr9.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr9.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr9.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr9_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr9_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 3384360 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr9_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr9_clumped.nosex
 .
 --exclude: 3107082 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -266,26 +266,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 28 clumps formed from 670 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr9_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr9_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr10_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr10_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr10.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr10.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr10.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr10.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr10_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr10_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 3874259 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr10_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr10_clumped.nosex
 .
 --exclude: 3550291 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -296,26 +296,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 42 clumps formed from 911 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr10_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr10_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr11_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr11_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr11.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr11.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr11.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr11.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr11_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr11_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 3881791 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr11_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr11_clumped.nosex
 .
 --exclude: 3564842 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -326,26 +326,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 7 clumps formed from 107 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr11_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr11_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr12_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr12_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr12.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr12.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr12.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr12.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr12_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr12_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 3745465 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr12_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr12_clumped.nosex
 .
 --exclude: 3430892 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -356,26 +356,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 11 clumps formed from 447 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr12_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr12_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr13_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr13_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr13.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr13.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr13.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr13.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr13_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr13_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 2760845 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr13_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr13_clumped.nosex
 .
 --exclude: 2527629 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -386,26 +386,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 2 clumps formed from 16 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr13_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr13_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr14_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr14_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr14.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr14.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr14.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr14.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr14_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr14_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 2548903 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr14_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr14_clumped.nosex
 .
 --exclude: 2335074 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -416,26 +416,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 5 clumps formed from 50 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr14_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr14_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr15_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr15_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr15.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr15.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr15.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr15.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr15_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr15_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 2301453 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr15_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr15_clumped.nosex
 .
 --exclude: 2111336 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -446,26 +446,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 3 clumps formed from 22 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr15_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr15_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr16_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr16_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr16.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr16.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr16.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr16.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr16_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr16_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 2548920 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr16_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr16_clumped.nosex
 .
 --exclude: 2342337 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -476,26 +476,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 109 clumps formed from 743 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr16_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr16_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr17_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr17_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr17.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr17.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr17.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr17.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr17_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr17_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 2209149 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr17_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr17_clumped.nosex
 .
 --exclude: 2026350 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -506,26 +506,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 24 clumps formed from 411 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr17_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr17_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr18_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr18_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr18.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr18.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr18.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr18.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr18_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr18_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 2189529 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr18_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr18_clumped.nosex
 .
 --exclude: 2008976 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -536,26 +536,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 8 clumps formed from 80 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr18_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr18_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr19_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr19_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr19.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr19.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr19.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr19.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr19_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr19_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 1738824 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr19_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr19_clumped.nosex
 .
 --exclude: 1597852 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -566,26 +566,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 37 clumps formed from 231 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr19_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr19_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr20_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr20_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr20.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr20.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr20.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr20.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr20_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr20_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 1817492 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr20_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr20_clumped.nosex
 .
 --exclude: 1665553 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -596,26 +596,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 18 clumps formed from 205 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr20_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr20_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr21_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr21_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr21.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr21.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr21.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr21.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr21_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr21_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 1045269 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr21_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr21_clumped.nosex
 .
 --exclude: 951569 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -626,26 +626,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 14 clumps formed from 155 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr21_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr21_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr22_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr22_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr22.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr22.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr22.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr22.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr22_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr22_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 1059079 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr22_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr22_clumped.nosex
 .
 --exclude: 970724 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -656,26 +656,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 12 clumps formed from 188 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr22_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_cd_5e-8_chr22_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr1_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr1_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr1.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr1.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr1.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr1.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr1_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr1_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 6191833 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr1_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr1_clumped.nosex
 .
 --exclude: 5677634 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -686,26 +686,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 176 clumps formed from 1469 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr1_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr1_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr2_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr2_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr2.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr2.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr2.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr2.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr2_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr2_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 6790551 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr2_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr2_clumped.nosex
 .
 --exclude: 6223500 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -716,26 +716,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 82 clumps formed from 1215 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr2_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr2_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr3_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr3_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr3.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr3.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr3.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr3.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr3_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr3_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 5641493 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr3_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr3_clumped.nosex
 .
 --exclude: 5169210 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -746,26 +746,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 37 clumps formed from 1017 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr3_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr3_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr4_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr4_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr4.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr4.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr4.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr4.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr4_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr4_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 5477810 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr4_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr4_clumped.nosex
 .
 --exclude: 5017424 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -776,26 +776,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 8 clumps formed from 85 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr4_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr4_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr5_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr5_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr5.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr5.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr5.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr5.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr5_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr5_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 5115036 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr5_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr5_clumped.nosex
 .
 --exclude: 4686949 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -806,26 +806,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 122 clumps formed from 1870 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr5_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr5_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr6_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr6_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr6.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr6.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr6.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr6.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr6_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr6_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 4863337 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr6_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr6_clumped.nosex
 .
 --exclude: 4452355 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -836,26 +836,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 538 clumps formed from 6604 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr6_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr6_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr7_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr7_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr7.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr7.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr7.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr7.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr7_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr7_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 4511408 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr7_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr7_clumped.nosex
 .
 --exclude: 4131476 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -866,26 +866,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 232 clumps formed from 969 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr7_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr7_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr8_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr8_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr8.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr8.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr8.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr8.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr8_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr8_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 4425449 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr8_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr8_clumped.nosex
 .
 --exclude: 4062303 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -896,26 +896,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 5 clumps formed from 32 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr8_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr8_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr9_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr9_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr9.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr9.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr9.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr9.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr9_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr9_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 3384360 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr9_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr9_clumped.nosex
 .
 --exclude: 3107082 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -926,26 +926,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 41 clumps formed from 793 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr9_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr9_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr10_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr10_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr10.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr10.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr10.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr10.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr10_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr10_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 3874259 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr10_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr10_clumped.nosex
 .
 --exclude: 3550291 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -956,26 +956,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 44 clumps formed from 846 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr10_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr10_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr11_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr11_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr11.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr11.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr11.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr11.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr11_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr11_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 3881791 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr11_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr11_clumped.nosex
 .
 --exclude: 3564842 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -986,26 +986,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 16 clumps formed from 164 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr11_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr11_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr12_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr12_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr12.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr12.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr12.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr12.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr12_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr12_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 3745465 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr12_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr12_clumped.nosex
 .
 --exclude: 3430892 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1016,26 +1016,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 19 clumps formed from 580 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr12_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr12_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr13_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr13_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr13.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr13.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr13.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr13.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr13_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr13_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 2760845 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr13_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr13_clumped.nosex
 .
 --exclude: 2527629 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1046,26 +1046,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 9 clumps formed from 36 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr13_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr13_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr14_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr14_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr14.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr14.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr14.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr14.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr14_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr14_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 2548903 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr14_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr14_clumped.nosex
 .
 --exclude: 2335074 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1076,26 +1076,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 7 clumps formed from 92 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr14_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr14_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr15_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr15_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr15.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr15.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr15.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr15.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr15_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr15_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 2301453 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr15_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr15_clumped.nosex
 .
 --exclude: 2111336 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1106,26 +1106,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 6 clumps formed from 43 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr15_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr15_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr16_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr16_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr16.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr16.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr16.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr16.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr16_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr16_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 2548920 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr16_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr16_clumped.nosex
 .
 --exclude: 2342337 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1136,26 +1136,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 60 clumps formed from 553 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr16_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr16_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr17_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr17_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr17.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr17.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr17.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr17.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr17_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr17_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 2209149 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr17_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr17_clumped.nosex
 .
 --exclude: 2026350 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1166,26 +1166,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 38 clumps formed from 621 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr17_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr17_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr18_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr18_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr18.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr18.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr18.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr18.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr18_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr18_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 2189529 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr18_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr18_clumped.nosex
 .
 --exclude: 2008976 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1196,26 +1196,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 11 clumps formed from 94 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr18_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr18_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr19_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr19_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr19.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr19.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr19.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr19.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr19_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr19_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 1738824 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr19_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr19_clumped.nosex
 .
 --exclude: 1597852 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1226,26 +1226,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 32 clumps formed from 139 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr19_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr19_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr20_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr20_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr20.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr20.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr20.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr20.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr20_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr20_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 1817492 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr20_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr20_clumped.nosex
 .
 --exclude: 1665553 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1256,26 +1256,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 37 clumps formed from 303 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr20_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr20_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr21_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr21_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr21.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr21.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr21.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr21.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr21_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr21_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 1045269 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr21_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr21_clumped.nosex
 .
 --exclude: 951569 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1286,26 +1286,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 19 clumps formed from 185 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr21_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr21_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr22_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr22_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr22.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr22.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr22.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr22.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr22_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr22_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 1059079 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr22_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr22_clumped.nosex
 .
 --exclude: 970724 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1316,26 +1316,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 21 clumps formed from 400 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr22_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_5e-8_chr22_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr1_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr1_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr1.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr1.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr1.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr1.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr1_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr1_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 6191833 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr1_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr1_clumped.nosex
 .
 --exclude: 5677634 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1346,26 +1346,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 117 clumps formed from 839 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr1_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr1_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr2_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr2_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr2.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr2.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr2.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr2.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr2_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr2_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 6790551 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr2_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr2_clumped.nosex
 .
 --exclude: 6223500 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1376,26 +1376,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 28 clumps formed from 398 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr2_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr2_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr3_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr3_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr3.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr3.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr3.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr3.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr3_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr3_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 5641493 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr3_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr3_clumped.nosex
 .
 --exclude: 5169210 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1406,26 +1406,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 18 clumps formed from 706 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr3_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr3_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr4_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr4_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr4.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr4.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr4.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr4.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr4_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr4_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 5477810 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr4_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr4_clumped.nosex
 .
 --exclude: 5017424 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1436,22 +1436,22 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr5_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr5_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr5.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr5.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr5.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr5.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr5_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr5_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 5115036 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr5_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr5_clumped.nosex
 .
 --exclude: 4686949 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1462,26 +1462,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 28 clumps formed from 345 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr5_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr5_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr6_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr6_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr6.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr6.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr6.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr6.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr6_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr6_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 4863337 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr6_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr6_clumped.nosex
 .
 --exclude: 4452355 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1492,26 +1492,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 589 clumps formed from 6953 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr6_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr6_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr7_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr7_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr7.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr7.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr7.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr7.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr7_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr7_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 4511408 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr7_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr7_clumped.nosex
 .
 --exclude: 4131476 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1522,26 +1522,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 150 clumps formed from 652 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr7_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr7_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr8_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr8_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr8.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr8.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr8.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr8.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr8_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr8_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 4425449 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr8_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr8_clumped.nosex
 .
 --exclude: 4062303 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1552,26 +1552,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 1 clump formed from 2 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr8_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr8_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr9_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr9_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr9.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr9.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr9.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr9.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr9_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr9_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 3384360 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr9_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr9_clumped.nosex
 .
 --exclude: 3107082 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1582,26 +1582,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 24 clumps formed from 562 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr9_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr9_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr10_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr10_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr10.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr10.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr10.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr10.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr10_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr10_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 3874259 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr10_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr10_clumped.nosex
 .
 --exclude: 3550291 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1612,26 +1612,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 13 clumps formed from 118 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr10_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr10_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr11_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr11_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr11.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr11.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr11.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr11.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr11_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr11_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 3881791 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr11_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr11_clumped.nosex
 .
 --exclude: 3564842 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1642,26 +1642,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 8 clumps formed from 109 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr11_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr11_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr12_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr12_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr12.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr12.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr12.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr12.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr12_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr12_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 3745465 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr12_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr12_clumped.nosex
 .
 --exclude: 3430892 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1672,26 +1672,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 8 clumps formed from 133 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr12_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr12_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr13_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr13_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr13.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr13.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr13.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr13.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr13_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr13_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 2760845 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr13_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr13_clumped.nosex
 .
 --exclude: 2527629 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1702,26 +1702,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 3 clumps formed from 17 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr13_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr13_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr14_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr14_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr14.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr14.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr14.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr14.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr14_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr14_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 2548903 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr14_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr14_clumped.nosex
 .
 --exclude: 2335074 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1732,26 +1732,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 9 clumps formed from 51 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr14_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr14_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr15_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr15_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr15.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr15.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr15.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr15.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr15_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr15_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 2301453 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr15_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr15_clumped.nosex
 .
 --exclude: 2111336 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1762,26 +1762,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 3 clumps formed from 12 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr15_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr15_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr16_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr16_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr16.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr16.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr16.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr16.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr16_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr16_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 2548920 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr16_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr16_clumped.nosex
 .
 --exclude: 2342337 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1792,26 +1792,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 6 clumps formed from 67 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr16_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr16_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr17_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr17_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr17.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr17.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr17.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr17.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr17_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr17_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 2209149 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr17_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr17_clumped.nosex
 .
 --exclude: 2026350 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1822,26 +1822,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 26 clumps formed from 261 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr17_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr17_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr18_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr18_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr18.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr18.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr18.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr18.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr18_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr18_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 2189529 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr18_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr18_clumped.nosex
 .
 --exclude: 2008976 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1852,22 +1852,22 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr19_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr19_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr19.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr19.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr19.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr19.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr19_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr19_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 1738824 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr19_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr19_clumped.nosex
 .
 --exclude: 1597852 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1878,26 +1878,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 12 clumps formed from 55 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr19_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr19_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr20_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr20_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr20.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr20.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr20.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr20.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr20_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr20_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 1817492 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr20_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr20_clumped.nosex
 .
 --exclude: 1665553 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1908,26 +1908,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 24 clumps formed from 197 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr20_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr20_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr21_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr21_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr21.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr21.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr21.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr21.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr21_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr21_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 1045269 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr21_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr21_clumped.nosex
 .
 --exclude: 951569 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1938,26 +1938,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 12 clumps formed from 145 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr21_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr21_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr22_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr22_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr22.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr22.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr22.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr22.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr22_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr22_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 1059079 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr22_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr22_clumped.nosex
 .
 --exclude: 970724 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1968,26 +1968,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 10 clumps formed from 146 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr22_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_uc_5e-8_chr22_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr1_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr1_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr1.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr1.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr1.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr1.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr1_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr1_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 6191833 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr1_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr1_clumped.nosex
 .
 --exclude: 5677634 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1998,26 +1998,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 226 clumps formed from 1812 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr1_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr1_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr2_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr2_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr2.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr2.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr2.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr2.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr2_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr2_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 6790551 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr2_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr2_clumped.nosex
 .
 --exclude: 6223500 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2028,26 +2028,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 113 clumps formed from 1821 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr2_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr2_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr3_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr3_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr3.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr3.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr3.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr3.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr3_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr3_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 5641493 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr3_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr3_clumped.nosex
 .
 --exclude: 5169210 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2058,26 +2058,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 40 clumps formed from 1056 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr3_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr3_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr4_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr4_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr4.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr4.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr4.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr4.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr4_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr4_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 5477810 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr4_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr4_clumped.nosex
 .
 --exclude: 5017424 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2088,26 +2088,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 12 clumps formed from 93 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr4_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr4_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr5_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr5_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr5.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr5.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr5.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr5.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr5_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr5_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 5115036 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr5_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr5_clumped.nosex
 .
 --exclude: 4686949 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2118,26 +2118,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 157 clumps formed from 2604 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr5_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr5_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr6_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr6_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr6.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr6.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr6.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr6.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr6_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr6_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 4863337 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr6_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr6_clumped.nosex
 .
 --exclude: 4452355 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2148,26 +2148,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 880 clumps formed from 10807 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr6_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr6_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr7_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr7_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr7.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr7.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr7.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr7.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr7_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr7_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 4511408 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr7_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr7_clumped.nosex
 .
 --exclude: 4131476 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2178,26 +2178,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 242 clumps formed from 1065 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr7_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr7_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr8_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr8_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr8.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr8.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr8.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr8.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr8_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr8_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 4425449 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr8_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr8_clumped.nosex
 .
 --exclude: 4062303 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2208,26 +2208,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 11 clumps formed from 124 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr8_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr8_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr9_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr9_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr9.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr9.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr9.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr9.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr9_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr9_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 3384360 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr9_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr9_clumped.nosex
 .
 --exclude: 3107082 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2238,26 +2238,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 47 clumps formed from 817 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr9_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr9_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr10_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr10_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr10.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr10.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr10.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr10.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr10_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr10_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 3874259 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr10_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr10_clumped.nosex
 .
 --exclude: 3550291 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2268,26 +2268,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 53 clumps formed from 1038 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr10_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr10_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr11_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr11_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr11.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr11.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr11.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr11.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr11_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr11_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 3881791 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr11_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr11_clumped.nosex
 .
 --exclude: 3564842 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2298,26 +2298,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 20 clumps formed from 209 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr11_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr11_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr12_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr12_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr12.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr12.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr12.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr12.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr12_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr12_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 3745465 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr12_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr12_clumped.nosex
 .
 --exclude: 3430892 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2328,26 +2328,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 25 clumps formed from 630 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr12_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr12_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr13_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr13_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr13.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr13.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr13.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr13.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr13_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr13_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 2760845 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr13_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr13_clumped.nosex
 .
 --exclude: 2527629 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2358,26 +2358,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 10 clumps formed from 46 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr13_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr13_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr14_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr14_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr14.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr14.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr14.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr14.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr14_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr14_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 2548903 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr14_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr14_clumped.nosex
 .
 --exclude: 2335074 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2388,26 +2388,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 16 clumps formed from 120 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr14_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr14_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr15_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr15_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr15.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr15.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr15.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr15.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr15_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr15_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 2301453 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr15_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr15_clumped.nosex
 .
 --exclude: 2111336 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2418,26 +2418,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 8 clumps formed from 46 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr15_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr15_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr16_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr16_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr16.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr16.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr16.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr16.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr16_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr16_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 2548920 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr16_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr16_clumped.nosex
 .
 --exclude: 2342337 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2448,26 +2448,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 128 clumps formed from 860 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr16_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr16_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr17_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr17_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr17.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr17.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr17.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr17.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr17_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr17_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 2209149 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr17_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr17_clumped.nosex
 .
 --exclude: 2026350 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2478,26 +2478,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 43 clumps formed from 662 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr17_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr17_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr18_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr18_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr18.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr18.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr18.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr18.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr18_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr18_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 2189529 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr18_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr18_clumped.nosex
 .
 --exclude: 2008976 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2508,26 +2508,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 12 clumps formed from 96 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr18_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr18_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr19_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr19_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr19.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr19.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr19.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr19.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr19_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr19_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 1738824 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr19_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr19_clumped.nosex
 .
 --exclude: 1597852 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2538,26 +2538,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 46 clumps formed from 259 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr19_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr19_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr20_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr20_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr20.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr20.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr20.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr20.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr20_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr20_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 1817492 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr20_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr20_clumped.nosex
 .
 --exclude: 1665553 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2568,26 +2568,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 43 clumps formed from 346 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr20_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr20_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr21_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr21_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr21.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr21.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr21.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr21.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr21_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr21_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 1045269 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr21_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr21_clumped.nosex
 .
 --exclude: 951569 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2598,26 +2598,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 23 clumps formed from 195 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr21_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr21_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr22_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr22_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr22.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr22.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr22.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr22.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr22_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr22_clumped
 
 128722 MB RAM detected; reserving 64361 MB for main workspace.
 1059079 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr22_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr22_clumped.nosex
 .
 --exclude: 970724 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2628,5 +2628,5 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 26 clumps formed from 409 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr22_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EURgwas/EUR_ibd_all_5e-8_chr22_clumped.clumped
 .

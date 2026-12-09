@@ -5,7 +5,7 @@
 ### Genotype
 1. vcf to bed/bim/fam
 ```
-/nobackup/sbcs/liq17/biosoft/plink --vcf "$vcfs" --keep "$sample" --make-bed --keep-allele-order --out "$output"
+/path/to/biosoft/plink --vcf "$vcfs" --keep "$sample" --make-bed --keep-allele-order --out "$output"
 ```
 VCF[REF: A2     ALT: A1] [.vcf (1000 Genomes Project text Variant Call Format)]
 --keep-allele-order forces the original A1/A2 allele encoding to be preserved
@@ -19,7 +19,7 @@ Output BIM format:
 
 2. calculate maf
 ```
-/nobackup/sbcs/liq17/biosoft/plink --bfile xx --freq --keep-allele-order --out xx.freq
+/path/to/biosoft/plink --bfile xx --freq --keep-allele-order --out xx.freq
 ```
 
 3. Extract SNP subsets based on list of ExpressionDirectedSNPsWeights_b38
@@ -72,7 +72,7 @@ def get_gene_annotation(gene_annot_file_name):
         "direction": gene_df1[6]})
     # Filter for the specified chromosome
     return gene_used
-gtf_df=get_gene_annotation("/nobackup/sbcs/liq17/ref/gencode/gencode.v19.annotation.gtf")
+gtf_df=get_gene_annotation("/path/to/ref/gencode/gencode.v19.annotation.gtf")
 ```
 ```
 #R
@@ -119,15 +119,15 @@ varids_extend_df.columns=["CHR","POS","A2","A1","BUILD"]
 varids_extend_df["END"]=varids_extend_df["POS"]
 varids_extend_df[["CHR","POS","END","A2","A1"]].to_csv(wk+"/"+out_prefix+".forAnnova.txt",sep="\t",index=False,header=False)
 
-wk="/nobackup/sbcs/chenz27/CRC_TF/twas/UVA/genotype/plink2/"
+wk="/path/to/CRC_TF/twas/UVA/genotype/plink2/"
 for chrom in range(1,23):
     b_s=pd.read_csv(wk+"chr"+str(chrom)+".dose.filter.R03.pvar", sep="\t")
     for_annovar(b_s, wk, str(chrom))
 	
-print("/nobackup/sbcs/liq17/biosoft/annovar/annotate_variation.pl "+str(chrom)+".forAnnova.txt /nobackup/sbcs/liq17/biosoft/annovar/humandb/ -filter -build hg38 -dbtype avsnp151")
+print("/path/to/biosoft/annovar/annotate_variation.pl "+str(chrom)+".forAnnova.txt /path/to/biosoft/annovar/humandb/ -filter -build hg38 -dbtype avsnp151")
 
 for chrom in range(1,23):
-    wk="/nobackup/sbcs/chenz27/CRC_TF/twas/UVA/genotype/plink2/"
+    wk="/path/to/CRC_TF/twas/UVA/genotype/plink2/"
     pvar=pd.read_csv(wk+"chr"+str(chrom)+".dose.filter.R03.pvar", sep="\t")
     dropped_file=pd.read_csv(wk+str(chrom)+".forAnnova.txt.hg38_avsnp151_dropped", sep="\t", header=None)
     dropped_file.columns=["avsnp","SNP","chr","start","end","REF","ALT"]
@@ -139,25 +139,25 @@ for chrom in range(1,23):
     print(pvar_dropped[pvar_dropped["SNP"].isna()].shape)
     pvar_dropped_out=pvar_dropped[["#CHROM","POS","SNP","REF","ALT"]] ##CHROM	POS	ID	REF	ALT
     pvar_dropped_out.rename(columns={"SNP":"ID"},inplace=True)
-    pvar_dropped_out.to_csv("/nobackup/sbcs/chenz27/CRC_TF/twas/UVA/genotype/plink2/rsformat/chr"+str(chrom)+".dose.filter.R03.pvar", na_rep=".", sep="\t", index=False)
+    pvar_dropped_out.to_csv("/path/to/CRC_TF/twas/UVA/genotype/plink2/rsformat/chr"+str(chrom)+".dose.filter.R03.pvar", na_rep=".", sep="\t", index=False)
 ```
 ##### ANNOVA databases
 https://annovar.openbioinformatics.org/en/latest/user-guide/download/
 Here is the link to download ANNOVAR: http://www.openbioinformatics.org/annovar/download/0wgxR2rIVP/annovar.latest.tar.gz
 
 - 首先下载注释用数据库：[https://annovar.openbioinformatics.org/en/latest/user-guide/download/]
-cd /work/long_lab/qli/biosoft/annovar
+cd /path/to/biosoft/annovar
 ./annotate_variation.pl -downdb -webfrom annovar -buildver hg19 avsnp150 humandb/
 ./annotate_variation.pl -downdb -webfrom annovar -buildver hg38 avsnp151 humandb/
 ./annotate_variation.pl -downdb -webfrom annovar -buildver hg38 1000g2015aug humandb/  [1000G is not good for rs number, use avsnp151]
 
 - chr pos --> rs 完成后即可进行转换[https://annovar.openbioinformatics.org/en/latest/user-guide/input/]
 awk 'BEGIN {OFS="\t"} {print $1, $4, $4, $6, $5}' ALL.chr1_shapeit2_snvindels_v2a_27022019.GRCh38.phased_EAS.bim > chr1.avinput
-/work/long_lab/qli/biosoft/annovar/annotate_variation.pl 1.anno.txt /work/long_lab/qli/biosoft/annovar/humandb/ -filter -build hg38 -dbtype avsnp150
+/path/to/biosoft/annovar/annotate_variation.pl 1.anno.txt /path/to/biosoft/annovar/humandb/ -filter -build hg38 -dbtype avsnp150
 
-/nobackup/sbcs/liq17/biosoft/annovar/annotate_variation.pl chr1.avinput /nobackup/sbcs/liq17/biosoft/annovar/humandb/ -filter -build hg38 -dbtype avsnp151
+/path/to/biosoft/annovar/annotate_variation.pl chr1.avinput /path/to/biosoft/annovar/humandb/ -filter -build hg38 -dbtype avsnp151
 [variants in hg38_avsnp151_filtered usually have maf < 0.001]
-/nobackup/sbcs/liq17/biosoft/annovar/annotate_variation.pl chr1.avinput /nobackup/sbcs/liq17/biosoft/annovar/humandb/ -filter -build hg38 -dbtype 1000g2015aug_all
+/path/to/biosoft/annovar/annotate_variation.pl chr1.avinput /path/to/biosoft/annovar/humandb/ -filter -build hg38 -dbtype 1000g2015aug_all
 [1000G is not as good as avsnp151 for rs number]
 
 head T1D.txt, Chromosome ("chr" prefix is optional), Start, End, Reference Allele, Alternative Allele
@@ -289,7 +289,7 @@ ref:
 ftp://hgdownload.cse.ucsc.edu/goldenPath/hg38/database/snp151.txt.gz
 
 6. Plink (2.0)
-seq 1 22 | parallel "/home/ec2-user/project/biosoft/plink2 --pfile  ../MEGA4_chr{} --glm no-firth hide-covar omit-ref --pheno MEGA4_pheno_set1.txt --pheno-col-nums 10 --covar MEGA4_pheno_set1.txt --covar-name Sex,Age,PC1,PC2,PC3,PC4,PC5 --covar-variance-standardize --min-af 0.01 --out set1_chr{}"
+seq 1 22 | parallel "/path/to/biosoft/plink2 --pfile  ../MEGA4_chr{} --glm no-firth hide-covar omit-ref --pheno MEGA4_pheno_set1.txt --pheno-col-nums 10 --covar MEGA4_pheno_set1.txt --covar-name Sex,Age,PC1,PC2,PC3,PC4,PC5 --covar-variance-standardize --min-af 0.01 --out set1_chr{}"
 
 ./biosoft/annovar/annotate_variation.pl set2_Pheno.4annova.txt ./biosoft/annovar/humandb/ -filter -build hg19 -dbtype avsnp150
 
@@ -314,8 +314,8 @@ java –Xmx2g –jar jawamix5.jar emmax -ig Example.hdf5 -ip ExamplePheno.tsv -o
 
 - Summary statistics
 ```
-/work/long_lab/qli/biosoft/plink --bfile $1 --pca --out $1
-/work/long_lab/qli/biosoft/plink -bfile $1 --allow-no-sex --covar $1.eigenvec --out $1_beta --logistic beta --ci 0.95 --adjust
+/path/to/biosoft/plink --bfile $1 --pca --out $1
+/path/to/biosoft/plink -bfile $1 --allow-no-sex --covar $1.eigenvec --out $1_beta --logistic beta --ci 0.95 --adjust
 ```
 
 7. EMMAx

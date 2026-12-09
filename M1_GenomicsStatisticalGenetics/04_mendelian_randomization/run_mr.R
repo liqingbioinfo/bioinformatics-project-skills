@@ -23,8 +23,18 @@
 #   * outcome rows are dropped only for missing values in the columns MR uses;
 #   * added: instrument F-statistics, Cochran's Q, and (with >= 3 instruments) MR-Egger with its
 #     intercept and the weighted median, plus per-SNP instrument and harmonization QC tables.
-# Validation status: run end-to-end on simulated data with PLINK 1.9 (see tests/). Not yet re-run on
-# the original deCODE / UKB-PPP cancer analyses.
+# Added 2026-12 (second revision, not yet run):
+#   * MR-Steiger directionality. Per instrument, the variance explained in exposure and outcome is
+#     r2 = z^2 / (z^2 + N - 2) (t-statistic approximation; on the observed scale for a binary outcome,
+#     which is conservative for the Steiger test). Instruments explaining more outcome than exposure
+#     variance (wrong direction) are removed when STEIGER.filter is true; the per-set Steiger test
+#     (Fisher z of the summed r2, independent samples) is reported. Needs EXPOSURES.N / OUTCOME.N or
+#     N columns.
+#   * Multiple-testing correction across exposures: Bonferroni P and BH FDR for the main estimate
+#     (Wald ratio or IVW), computed separately for each instrument set.
+# Validation status: the first revision was run end-to-end on simulated data with PLINK 1.9 (test
+# script not present in this folder; see README). The Steiger and multiple-testing additions have
+# not been run. Not yet re-run on the original deCODE / UKB-PPP cancer analyses.
 # -----------------------------------------------------------------------------
 suppressMessages({
   library(yaml)
@@ -37,6 +47,9 @@ if (length(args) != 2 || args[1] != "--config") stop("Usage: Rscript run_mr.R --
 cfg <- yaml::read_yaml(args[2])
 ins <- cfg$INSTRUMENTS
 sens <- cfg$SENSITIVITY
+steiger_cfg <- cfg$STEIGER
+if (is.null(steiger_cfg)) steiger_cfg <- list(enabled = FALSE)
+steiger_on <- isTRUE(steiger_cfg$enabled)
 out_dir <- cfg$OUTPUT$dir
 dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
 tmp_dir <- file.path(out_dir, "tmp_clump")
@@ -106,10 +119,34 @@ estimate <- function(x) {
   list(main = res, extra = extra)
 }
 
+# MR-Steiger directionality. r2 per instrument from the t-statistic: r2 = z^2 / (z^2 + N - 2).
+# Per SNP, an instrument is "correct direction" when r2_exp > r2_out. The set-level test compares the
+# summed r2 with Fisher's z for two independent correlations (as TwoSampleMR::mr_steiger).
+steiger <- function(x) {
+  na <- list(x = x, n_removed = NA_integer_, r2_exp = NA_real_, r2_out = NA_real_, correct = NA, pval = NA_real_)
+  if (!steiger_on || nrow(x) == 0) return(na)
+  r2 <- function(b, se, n) { z2 <- (b / se)^2; z2 / (z2 + n - 2) }
+  x[, `:=`(r2_exp = r2(b_exp, se_exp, n_exp), r2_out = r2(b_out, se_out, n_out))]
+  x[, steiger_dir := r2_exp > r2_out]
+  n_removed <- 0L
+  if (isTRUE(steiger_cfg$filter)) {
+    n_removed <- sum(!x$steiger_dir, na.rm = TRUE)
+    x <- x[steiger_dir %in% TRUE]
+  }
+  if (nrow(x) == 0) return(modifyList(na, list(x = x, n_removed = n_removed)))
+  s_exp <- sum(x$r2_exp); s_out <- sum(x$r2_out)
+  n_e <- median(x$n_exp); n_o <- median(x$n_out)
+  zd <- (atanh(sqrt(s_exp)) - atanh(sqrt(s_out))) / sqrt(1 / (n_e - 3) + 1 / (n_o - 3))
+  list(x = x, n_removed = n_removed, r2_exp = s_exp, r2_out = s_out, correct = s_exp > s_out,
+       pval = 2 * pnorm(-abs(zd)))
+}
+
 # ---- outcome ------------------------------------------------------------------
 outcome <- rename_cols(fread(cfg$OUTCOME$file), cfg$OUTCOME$columns)
 outcome <- outcome[!is.na(SNP) & !is.na(A1) & !is.na(A2) & !is.na(BETA) & !is.na(SE)]
-outcome <- outcome[!duplicated(SNP), .(SNP, A1, A2, BETA = as.numeric(BETA), SE = as.numeric(SE))]
+if (!"N" %in% names(outcome)) outcome[, N := if (is.null(cfg$OUTCOME$N)) NA_real_ else as.numeric(cfg$OUTCOME$N)]
+outcome <- outcome[!duplicated(SNP), .(SNP, A1, A2, BETA = as.numeric(BETA), SE = as.numeric(SE), N = as.numeric(N))]
+if (steiger_on && all(is.na(outcome$N))) stop("STEIGER.enabled needs OUTCOME.N or an N column in OUTCOME.columns")
 
 # ---- exposures ----------------------------------------------------------------
 exp_files <- list.files(cfg$EXPOSURES$dir, pattern = cfg$EXPOSURES$file_pattern, full.names = TRUE)
@@ -130,6 +167,9 @@ for (f in exp_files) {
   ex0 <- rename_cols(fread(f), cfg$EXPOSURES$columns)
   ex0 <- ex0[!duplicated(SNP)]
   ex0[, `:=`(BETA = as.numeric(BETA), SE = as.numeric(SE), P = as.numeric(P))]
+  if (!"N" %in% names(ex0)) ex0[, N := if (is.null(cfg$EXPOSURES$N)) NA_real_ else as.numeric(cfg$EXPOSURES$N)]
+  ex0[, N := as.numeric(N)]
+  if (steiger_on && all(is.na(ex0$N))) stop("STEIGER.enabled needs EXPOSURES.N or an N column in EXPOSURES.columns")
   if (!"LOCI" %in% names(ex0)) ex0[, LOCI := CHR]   # no locus column: one locus per chromosome
   if ("CIS" %in% names(ex0)) {
     ex0[, CIS := as.logical(toupper(as.character(CIS)))]
@@ -159,13 +199,15 @@ for (f in exp_files) {
       e <- qe$dt[keep]; o <- qo$dt[keep]
       harmonized[[as.character(locus)]] <- data.table(SNP = e$SNP, LOCI = locus, CHR = chrom, effect_allele = e$A1,
                                                       other_allele = e$A2, b_exp = e$BETA, se_exp = e$SE, p_exp = e$P,
-                                                      b_out = o$BETA, se_out = o$SE)
+                                                      n_exp = e$N, b_out = o$BETA, se_out = o$SE, n_out = o$N)
       sig <- e[P < as.numeric(ins$p_threshold)]
       ivs <- c(ivs, clump_locus(sig, chrom, paste(exposure, focus, locus, sep = "_")))
     }
     h <- rbindlist(harmonized)
     x <- if (nrow(h)) h[SNP %in% ivs] else h
     if (nrow(x)) x[, F_stat := (b_exp / se_exp)^2]
+    st <- steiger(x)
+    x <- st$x
     est <- estimate(x)
     extra <- est$extra
     results[[length(results) + 1]] <- cbind(
@@ -175,16 +217,26 @@ for (f in exp_files) {
                  Q = if (is.null(extra$Q)) NA_real_ else extra$Q, Q_pval = if (is.null(extra$Q_pval)) NA_real_ else extra$Q_pval,
                  egger_intercept = if (is.null(extra$egger_intercept)) NA_real_ else extra$egger_intercept,
                  egger_intercept_pval = if (is.null(extra$egger_intercept_pval)) NA_real_ else extra$egger_intercept_pval,
+                 n_steiger_removed = st$n_removed, steiger_r2_exp = st$r2_exp, steiger_r2_out = st$r2_out,
+                 steiger_correct_direction = st$correct, steiger_pval = st$pval,
                  instruments = paste(x$SNP, collapse = ";")))
     if (nrow(x)) instruments[[length(instruments) + 1]] <- cbind(data.table(exposure = exposure, instrument_set = focus), x)
     qc[[length(qc) + 1]] <- data.table(exposure = exposure, instrument_set = focus, t(counts),
-                                        n_harmonized = nrow(h), n_instruments = nrow(x))
+                                        n_harmonized = nrow(h), n_steiger_removed = st$n_removed,
+                                        n_instruments = nrow(x))
   }
   unlink(list.files(tmp_dir, pattern = paste0("^", exposure, "_"), full.names = TRUE))
 }
 
 prefix <- file.path(out_dir, paste0(cfg$OUTCOME$name, "_", cfg$EXPOSURES$name))
-fwrite(rbindlist(results, fill = TRUE), paste0(prefix, ".mr_results.tsv"), sep = "\t")
+res_all <- rbindlist(results, fill = TRUE)
+# Multiple testing across exposures: main estimate only (Wald ratio for 1 instrument, IVW for >= 2),
+# separately per instrument set. Sensitivity rows (weighted median, MR-Egger) are not corrected.
+res_all[, main_estimate := method %in% c("Wald ratio", "IVW") & is.finite(pval)]
+res_all[, `:=`(n_tests = NA_integer_, p_bonferroni = NA_real_, q_fdr_bh = NA_real_)]
+res_all[main_estimate == TRUE, `:=`(n_tests = .N, p_bonferroni = pmin(1, pval * .N),
+                                    q_fdr_bh = p.adjust(pval, method = "BH")), by = instrument_set]
+fwrite(res_all, paste0(prefix, ".mr_results.tsv"), sep = "\t")
 fwrite(rbindlist(instruments, fill = TRUE), paste0(prefix, ".instruments.tsv"), sep = "\t")
 fwrite(rbindlist(qc, fill = TRUE), paste0(prefix, ".harmonization_qc.tsv"), sep = "\t")
 writeLines(capture.output(sessionInfo()), paste0(prefix, ".sessionInfo.txt"))

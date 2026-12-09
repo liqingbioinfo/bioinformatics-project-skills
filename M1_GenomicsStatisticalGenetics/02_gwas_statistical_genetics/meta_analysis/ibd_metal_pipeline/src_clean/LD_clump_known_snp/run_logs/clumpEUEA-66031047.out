@@ -1,21 +1,21 @@
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr1_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr1_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr1.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr1.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr1.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr1.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr1_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr1_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 6191833 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr1_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr1_clumped.nosex
 .
 --exclude: 5677634 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -26,26 +26,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 126 clumps formed from 1403 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr1_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr1_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr2_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr2_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr2.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr2.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr2.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr2.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr2_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr2_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 6790551 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr2_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr2_clumped.nosex
 .
 --exclude: 6223500 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -56,26 +56,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 118 clumps formed from 1763 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr2_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr2_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr3_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr3_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr3.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr3.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr3.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr3.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr3_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr3_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 5641493 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr3_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr3_clumped.nosex
 .
 --exclude: 5169210 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -86,26 +86,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 25 clumps formed from 759 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr3_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr3_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr4_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr4_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr4.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr4.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr4.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr4.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr4_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr4_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 5477810 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr4_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr4_clumped.nosex
 .
 --exclude: 5017424 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -116,26 +116,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 39 clumps formed from 255 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr4_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr4_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr5_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr5_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr5.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr5.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr5.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr5.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr5_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr5_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 5115036 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr5_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr5_clumped.nosex
 .
 --exclude: 4686949 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -146,26 +146,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 184 clumps formed from 2696 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr5_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr5_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr6_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr6_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr6.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr6.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr6.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr6.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr6_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr6_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 4863337 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr6_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr6_clumped.nosex
 .
 --exclude: 4452355 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -176,26 +176,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 1177 clumps formed from 11042 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr6_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr6_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr7_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr7_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr7.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr7.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr7.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr7.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr7_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr7_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 4511408 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr7_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr7_clumped.nosex
 .
 --exclude: 4131476 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -206,26 +206,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 73 clumps formed from 295 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr7_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr7_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr8_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr8_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr8.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr8.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr8.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr8.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr8_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr8_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 4425449 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr8_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr8_clumped.nosex
 .
 --exclude: 4062303 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -236,26 +236,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 10 clumps formed from 133 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr8_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr8_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr9_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr9_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr9.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr9.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr9.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr9.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr9_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr9_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 3384360 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr9_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr9_clumped.nosex
 .
 --exclude: 3107082 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -266,26 +266,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 87 clumps formed from 1143 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr9_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr9_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr10_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr10_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr10.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr10.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr10.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr10.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr10_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr10_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 3874259 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr10_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr10_clumped.nosex
 .
 --exclude: 3550291 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -296,26 +296,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 87 clumps formed from 1441 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr10_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr10_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr11_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr11_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr11.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr11.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr11.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr11.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr11_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr11_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 3881791 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr11_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr11_clumped.nosex
 .
 --exclude: 3564842 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -326,26 +326,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 17 clumps formed from 210 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr11_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr11_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr12_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr12_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr12.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr12.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr12.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr12.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr12_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr12_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 3745465 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr12_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr12_clumped.nosex
 .
 --exclude: 3430892 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -356,26 +356,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 27 clumps formed from 480 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr12_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr12_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr13_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr13_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr13.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr13.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr13.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr13.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr13_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr13_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 2760845 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr13_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr13_clumped.nosex
 .
 --exclude: 2527629 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -386,26 +386,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 17 clumps formed from 202 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr13_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr13_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr14_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr14_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr14.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr14.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr14.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr14.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr14_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr14_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 2548903 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr14_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr14_clumped.nosex
 .
 --exclude: 2335074 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -416,26 +416,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 24 clumps formed from 198 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr14_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr14_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr15_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr15_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr15.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr15.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr15.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr15.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr15_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr15_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 2301453 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr15_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr15_clumped.nosex
 .
 --exclude: 2111336 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -446,26 +446,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 5 clumps formed from 43 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr15_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr15_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr16_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr16_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr16.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr16.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr16.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr16.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr16_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr16_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 2548920 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr16_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr16_clumped.nosex
 .
 --exclude: 2342337 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -476,26 +476,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 127 clumps formed from 885 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr16_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr16_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr17_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr17_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr17.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr17.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr17.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr17.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr17_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr17_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 2209149 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr17_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr17_clumped.nosex
 .
 --exclude: 2026350 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -506,26 +506,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 42 clumps formed from 620 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr17_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr17_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr18_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr18_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr18.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr18.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr18.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr18.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr18_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr18_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 2189529 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr18_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr18_clumped.nosex
 .
 --exclude: 2008976 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -536,26 +536,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 13 clumps formed from 131 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr18_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr18_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr19_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr19_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr19.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr19.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr19.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr19.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr19_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr19_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 1738824 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr19_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr19_clumped.nosex
 .
 --exclude: 1597852 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -566,26 +566,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 55 clumps formed from 380 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr19_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr19_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr20_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr20_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr20.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr20.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr20.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr20.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr20_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr20_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 1817492 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr20_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr20_clumped.nosex
 .
 --exclude: 1665553 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -596,26 +596,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 34 clumps formed from 285 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr20_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr20_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr21_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr21_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr21.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr21.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr21.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr21.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr21_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr21_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 1045269 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr21_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr21_clumped.nosex
 .
 --exclude: 951569 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -626,26 +626,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 18 clumps formed from 217 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr21_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr21_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr22_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr22_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr22.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr22.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_cd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr22.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr22.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr22_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr22_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 1059079 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr22_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr22_clumped.nosex
 .
 --exclude: 970724 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -656,26 +656,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 25 clumps formed from 369 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr22_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_cd_5e-8_chr22_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr1_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr1_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr1.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr1.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr1.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr1.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr1_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr1_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 6191833 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr1_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr1_clumped.nosex
 .
 --exclude: 5677634 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -686,26 +686,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 257 clumps formed from 2521 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr1_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr1_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr2_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr2_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr2.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr2.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr2.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr2.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr2_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr2_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 6790551 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr2_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr2_clumped.nosex
 .
 --exclude: 6223500 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -716,26 +716,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 153 clumps formed from 2625 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr2_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr2_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr3_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr3_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr3.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr3.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr3.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr3.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr3_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr3_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 5641493 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr3_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr3_clumped.nosex
 .
 --exclude: 5169210 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -746,26 +746,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 57 clumps formed from 1126 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr3_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr3_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr4_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr4_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr4.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr4.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr4.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr4.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr4_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr4_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 5477810 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr4_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr4_clumped.nosex
 .
 --exclude: 5017424 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -776,26 +776,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 36 clumps formed from 374 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr4_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr4_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr5_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr5_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr5.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr5.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr5.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr5.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr5_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr5_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 5115036 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr5_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr5_clumped.nosex
 .
 --exclude: 4686949 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -806,26 +806,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 175 clumps formed from 2471 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr5_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr5_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr6_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr6_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr6.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr6.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr6.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr6.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr6_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr6_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 4863337 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr6_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr6_clumped.nosex
 .
 --exclude: 4452355 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -836,26 +836,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 1106 clumps formed from 12032 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr6_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr6_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr7_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr7_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr7.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr7.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr7.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr7.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr7_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr7_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 4511408 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr7_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr7_clumped.nosex
 .
 --exclude: 4131476 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -866,26 +866,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 261 clumps formed from 1312 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr7_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr7_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr8_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr8_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr8.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr8.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr8.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr8.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr8_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr8_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 4425449 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr8_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr8_clumped.nosex
 .
 --exclude: 4062303 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -896,26 +896,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 9 clumps formed from 110 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr8_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr8_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr9_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr9_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr9.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr9.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr9.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr9.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr9_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr9_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 3384360 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr9_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr9_clumped.nosex
 .
 --exclude: 3107082 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -926,26 +926,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 98 clumps formed from 1287 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr9_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr9_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr10_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr10_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr10.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr10.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr10.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr10.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr10_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr10_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 3874259 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr10_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr10_clumped.nosex
 .
 --exclude: 3550291 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -956,26 +956,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 92 clumps formed from 1817 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr10_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr10_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr11_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr11_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr11.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr11.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr11.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr11.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr11_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr11_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 3881791 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr11_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr11_clumped.nosex
 .
 --exclude: 3564842 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -986,26 +986,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 37 clumps formed from 326 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr11_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr11_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr12_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr12_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr12.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr12.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr12.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr12.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr12_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr12_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 3745465 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr12_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr12_clumped.nosex
 .
 --exclude: 3430892 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1016,26 +1016,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 24 clumps formed from 622 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr12_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr12_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr13_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr13_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr13.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr13.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr13.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr13.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr13_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr13_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 2760845 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr13_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr13_clumped.nosex
 .
 --exclude: 2527629 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1046,26 +1046,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 25 clumps formed from 509 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr13_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr13_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr14_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr14_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr14.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr14.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr14.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr14.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr14_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr14_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 2548903 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr14_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr14_clumped.nosex
 .
 --exclude: 2335074 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1076,26 +1076,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 27 clumps formed from 282 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr14_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr14_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr15_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr15_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr15.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr15.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr15.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr15.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr15_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr15_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 2301453 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr15_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr15_clumped.nosex
 .
 --exclude: 2111336 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1106,26 +1106,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 19 clumps formed from 136 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr15_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr15_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr16_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr16_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr16.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr16.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr16.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr16.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr16_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr16_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 2548920 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr16_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr16_clumped.nosex
 .
 --exclude: 2342337 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1136,26 +1136,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 100 clumps formed from 816 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr16_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr16_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr17_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr17_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr17.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr17.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr17.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr17.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr17_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr17_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 2209149 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr17_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr17_clumped.nosex
 .
 --exclude: 2026350 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1166,26 +1166,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 72 clumps formed from 1171 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr17_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr17_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr18_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr18_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr18.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr18.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr18.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr18.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr18_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr18_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 2189529 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr18_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr18_clumped.nosex
 .
 --exclude: 2008976 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1196,26 +1196,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 15 clumps formed from 124 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr18_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr18_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr19_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr19_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr19.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr19.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr19.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr19.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr19_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr19_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 1738824 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr19_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr19_clumped.nosex
 .
 --exclude: 1597852 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1226,26 +1226,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 48 clumps formed from 185 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr19_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr19_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr20_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr20_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr20.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr20.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr20.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr20.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr20_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr20_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 1817492 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr20_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr20_clumped.nosex
 .
 --exclude: 1665553 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1256,26 +1256,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 65 clumps formed from 550 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr20_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr20_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr21_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr21_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr21.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr21.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr21.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr21.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr21_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr21_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 1045269 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr21_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr21_clumped.nosex
 .
 --exclude: 951569 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1286,26 +1286,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 32 clumps formed from 270 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr21_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr21_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr22_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr22_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr22.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr22.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr22.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr22.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr22_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr22_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 1059079 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr22_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr22_clumped.nosex
 .
 --exclude: 970724 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1316,26 +1316,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 47 clumps formed from 728 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr22_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_5e-8_chr22_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr1_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr1_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr1.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr1.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr1.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr1.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr1_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr1_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 6191833 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr1_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr1_clumped.nosex
 .
 --exclude: 5677634 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1346,26 +1346,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 172 clumps formed from 1281 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr1_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr1_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr2_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr2_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr2.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr2.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr2.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr2.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr2_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr2_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 6790551 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr2_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr2_clumped.nosex
 .
 --exclude: 6223500 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1376,26 +1376,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 63 clumps formed from 1087 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr2_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr2_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr3_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr3_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr3.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr3.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr3.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr3.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr3_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr3_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 5641493 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr3_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr3_clumped.nosex
 .
 --exclude: 5169210 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1406,26 +1406,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 27 clumps formed from 936 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr3_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr3_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr4_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr4_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr4.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr4.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr4.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr4.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr4_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr4_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 5477810 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr4_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr4_clumped.nosex
 .
 --exclude: 5017424 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1436,26 +1436,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 7 clumps formed from 104 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr4_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr4_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr5_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr5_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr5.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr5.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr5.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr5.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr5_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr5_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 5115036 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr5_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr5_clumped.nosex
 .
 --exclude: 4686949 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1466,26 +1466,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 42 clumps formed from 723 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr5_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr5_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr6_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr6_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr6.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr6.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr6.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr6.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr6_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr6_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 4863337 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr6_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr6_clumped.nosex
 .
 --exclude: 4452355 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1496,26 +1496,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 1602 clumps formed from 15496 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr6_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr6_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr7_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr7_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr7.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr7.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr7.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr7.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr7_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr7_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 4511408 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr7_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr7_clumped.nosex
 .
 --exclude: 4131476 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1526,26 +1526,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 163 clumps formed from 770 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr7_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr7_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr8_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr8_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr8.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr8.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr8.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr8.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr8_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr8_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 4425449 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr8_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr8_clumped.nosex
 .
 --exclude: 4062303 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1556,26 +1556,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 3 clumps formed from 137 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr8_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr8_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr9_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr9_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr9.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr9.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr9.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr9.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr9_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr9_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 3384360 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr9_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr9_clumped.nosex
 .
 --exclude: 3107082 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1586,26 +1586,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 47 clumps formed from 720 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr9_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr9_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr10_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr10_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr10.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr10.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr10.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr10.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr10_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr10_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 3874259 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr10_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr10_clumped.nosex
 .
 --exclude: 3550291 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1616,26 +1616,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 31 clumps formed from 737 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr10_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr10_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr11_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr11_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr11.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr11.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr11.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr11.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr11_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr11_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 3881791 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr11_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr11_clumped.nosex
 .
 --exclude: 3564842 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1646,26 +1646,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 19 clumps formed from 176 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr11_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr11_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr12_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr12_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr12.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr12.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr12.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr12.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr12_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr12_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 3745465 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr12_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr12_clumped.nosex
 .
 --exclude: 3430892 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1676,26 +1676,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 9 clumps formed from 137 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr12_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr12_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr13_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr13_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr13.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr13.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr13.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr13.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr13_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr13_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 2760845 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr13_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr13_clumped.nosex
 .
 --exclude: 2527629 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1706,26 +1706,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 21 clumps formed from 335 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr13_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr13_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr14_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr14_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr14.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr14.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr14.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr14.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr14_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr14_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 2548903 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr14_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr14_clumped.nosex
 .
 --exclude: 2335074 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1736,26 +1736,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 19 clumps formed from 156 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr14_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr14_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr15_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr15_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr15.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr15.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr15.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr15.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr15_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr15_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 2301453 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr15_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr15_clumped.nosex
 .
 --exclude: 2111336 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1766,26 +1766,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 12 clumps formed from 61 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr15_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr15_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr16_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr16_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr16.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr16.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr16.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr16.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr16_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr16_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 2548920 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr16_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr16_clumped.nosex
 .
 --exclude: 2342337 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1796,26 +1796,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 31 clumps formed from 267 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr16_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr16_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr17_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr17_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr17.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr17.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr17.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr17.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr17_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr17_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 2209149 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr17_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr17_clumped.nosex
 .
 --exclude: 2026350 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1826,26 +1826,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 51 clumps formed from 700 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr17_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr17_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr18_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr18_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr18.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr18.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr18.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr18.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr18_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr18_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 2189529 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr18_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr18_clumped.nosex
 .
 --exclude: 2008976 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1856,26 +1856,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 5 clumps formed from 48 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr18_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr18_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr19_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr19_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr19.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr19.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr19.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr19.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr19_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr19_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 1738824 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr19_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr19_clumped.nosex
 .
 --exclude: 1597852 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1886,26 +1886,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 16 clumps formed from 81 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr19_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr19_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr20_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr20_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr20.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr20.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr20.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr20.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr20_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr20_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 1817492 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr20_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr20_clumped.nosex
 .
 --exclude: 1665553 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1916,26 +1916,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 32 clumps formed from 251 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr20_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr20_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr21_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr21_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr21.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr21.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr21.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr21.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr21_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr21_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 1045269 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr21_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr21_clumped.nosex
 .
 --exclude: 951569 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1946,26 +1946,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 15 clumps formed from 148 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr21_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr21_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr22_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr22_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr22.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr22.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_uc_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr22.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr22.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr22_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr22_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 1059079 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr22_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr22_clumped.nosex
 .
 --exclude: 970724 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -1976,26 +1976,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 27 clumps formed from 572 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr22_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_uc_5e-8_chr22_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr1_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr1_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr1.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr1.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr1.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr1.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr1_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr1_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 6191833 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr1_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr1_clumped.nosex
 .
 --exclude: 5677634 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2006,26 +2006,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 331 clumps formed from 3267 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr1_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr1_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr2_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr2_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr2.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr2.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr2.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr2.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr2_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr2_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 6790551 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr2_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr2_clumped.nosex
 .
 --exclude: 6223500 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2036,26 +2036,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 197 clumps formed from 3261 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr2_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr2_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr3_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr3_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr3.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr3.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr3.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr3.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr3_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr3_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 5641493 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr3_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr3_clumped.nosex
 .
 --exclude: 5169210 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2066,26 +2066,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 70 clumps formed from 1526 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr3_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr3_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr4_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr4_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr4.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr4.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr4.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr4.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr4_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr4_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 5477810 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr4_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr4_clumped.nosex
 .
 --exclude: 5017424 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2096,26 +2096,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 54 clumps formed from 488 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr4_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr4_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr5_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr5_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr5.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr5.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr5.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr5.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr5_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr5_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 5115036 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr5_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr5_clumped.nosex
 .
 --exclude: 4686949 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2126,26 +2126,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 235 clumps formed from 3144 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr5_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr5_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr6_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr6_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr6.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr6.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr6.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr6.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr6_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr6_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 4863337 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr6_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr6_clumped.nosex
 .
 --exclude: 4452355 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2156,26 +2156,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 2296 clumps formed from 22150 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr6_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr6_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr7_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr7_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr7.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr7.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr7.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr7.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr7_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr7_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 4511408 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr7_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr7_clumped.nosex
 .
 --exclude: 4131476 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2186,26 +2186,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 284 clumps formed from 1493 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr7_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr7_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr8_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr8_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr8.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr8.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr8.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr8.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr8_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr8_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 4425449 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr8_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr8_clumped.nosex
 .
 --exclude: 4062303 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2216,26 +2216,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 17 clumps formed from 276 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr8_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr8_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr9_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr9_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr9.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr9.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr9.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr9.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr9_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr9_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 3384360 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr9_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr9_clumped.nosex
 .
 --exclude: 3107082 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2246,26 +2246,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 120 clumps formed from 1394 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr9_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr9_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr10_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr10_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr10.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr10.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr10.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr10.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr10_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr10_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 3874259 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr10_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr10_clumped.nosex
 .
 --exclude: 3550291 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2276,26 +2276,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 121 clumps formed from 2084 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr10_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr10_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr11_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr11_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr11.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr11.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr11.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr11.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr11_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr11_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 3881791 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr11_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr11_clumped.nosex
 .
 --exclude: 3564842 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2306,26 +2306,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 44 clumps formed from 424 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr11_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr11_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr12_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr12_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr12.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr12.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr12.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr12.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr12_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr12_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 3745465 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr12_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr12_clumped.nosex
 .
 --exclude: 3430892 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2336,26 +2336,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 44 clumps formed from 667 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr12_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr12_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr13_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr13_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr13.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr13.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr13.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr13.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr13_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr13_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 2760845 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr13_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr13_clumped.nosex
 .
 --exclude: 2527629 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2366,26 +2366,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 46 clumps formed from 777 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr13_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr13_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr14_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr14_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr14.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr14.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr14.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr14.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr14_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr14_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 2548903 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr14_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr14_clumped.nosex
 .
 --exclude: 2335074 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2396,26 +2396,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 46 clumps formed from 354 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr14_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr14_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr15_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr15_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr15.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr15.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr15.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr15.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr15_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr15_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 2301453 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr15_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr15_clumped.nosex
 .
 --exclude: 2111336 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2426,26 +2426,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 21 clumps formed from 161 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr15_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr15_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr16_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr16_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr16.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr16.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr16.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr16.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr16_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr16_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 2548920 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr16_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr16_clumped.nosex
 .
 --exclude: 2342337 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2456,26 +2456,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 178 clumps formed from 1252 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr16_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr16_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr17_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr17_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr17.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr17.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr17.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr17.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr17_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr17_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 2209149 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr17_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr17_clumped.nosex
 .
 --exclude: 2026350 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2486,26 +2486,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 84 clumps formed from 1279 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr17_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr17_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr18_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr18_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr18.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr18.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr18.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr18.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr18_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr18_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 2189529 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr18_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr18_clumped.nosex
 .
 --exclude: 2008976 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2516,26 +2516,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 19 clumps formed from 171 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr18_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr18_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr19_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr19_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr19.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr19.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr19.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr19.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr19_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr19_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 1738824 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr19_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr19_clumped.nosex
 .
 --exclude: 1597852 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2546,26 +2546,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 70 clumps formed from 427 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr19_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr19_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr20_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr20_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr20.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr20.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr20.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr20.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr20_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr20_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 1817492 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr20_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr20_clumped.nosex
 .
 --exclude: 1665553 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2576,26 +2576,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 78 clumps formed from 634 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr20_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr20_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr21_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr21_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr21.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr21.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr21.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr21.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr21_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr21_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 1045269 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr21_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr21_clumped.nosex
 .
 --exclude: 951569 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2606,26 +2606,26 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 33 clumps formed from 285 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr21_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr21_clumped.clumped
 .
 PLINK v1.90b7.2 64-bit (11 Dec 2023)           www.cog-genomics.org/plink/1.9/
 (C) 2005-2023 Shaun Purcell, Christopher Chang   GNU General Public License v3
-Logging to /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr22_clumped.log.
+Logging to /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr22_clumped.log.
 Options in effect:
-  --bfile /nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr22.EUR
-  --clump /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
+  --bfile /path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr22.EUR
+  --clump /path/to/GWAS_SS/IBD/IBD_sign/clumping/input/EASEUR_ibd_all_5e-8.txt
   --clump-kb 500
   --clump-p1 5e-8
   --clump-r2 0.6
-  --exclude /nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr22.txt
+  --exclude /path/to/Reference/1KG_hg38/allsamples/EUR/processed/missingid/duplicate_exclude_chr22.txt
   --keep-allele-order
-  --out /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr22_clumped
+  --out /path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr22_clumped
 
 128674 MB RAM detected; reserving 64337 MB for main workspace.
 1059079 variants loaded from .bim file.
 503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
 Ambiguous sex IDs written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr22_clumped.nosex
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr22_clumped.nosex
 .
 --exclude: 970724 variants remaining.
 Using 1 thread (no multithreaded calculations invoked).
@@ -2636,5 +2636,5 @@ Total genotyping rate is in [0.9999995, 1).
 Note: No phenotypes present.
 --clump: 51 clumps formed from 784 top variants.
 Results written to
-/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr22_clumped.clumped
+/path/to/GWAS_SS/IBD/IBD_sign/clumping/output/EASEURgwas/EURref/EASEUR_ibd_all_5e-8_chr22_clumped.clumped
 .

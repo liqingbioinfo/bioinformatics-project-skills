@@ -6,8 +6,7 @@
 lead variants (Part 2) ─┬─> variant_annotation/       what the variant is: consequence, population frequency
                         ├─> proximity_gene_links/     which genes are nearby          [positional evidence only]
                         ├─> qtl_integration/          which molecular trait shares the signal
-                        │     coloc_xqtl/ · coloc_pqtl/  shared causal variant? (Bayesian colocalization)
-                        │     smr/                       effect consistent with mediation? (SMR + HEIDI)
+                        │     GWAS_leadvar_coloc_SMR/    lead variant → cis/trans features → coloc + SMR/HEIDI (latest)
                         │     → Part 4 (../04_mendelian_randomization/): causal estimate under IV assumptions
                         └─> gene_evidence_databases/  gene-level context (DepMap dependency, reported genes)
 ```
@@ -29,7 +28,7 @@ lead variants (Part 2) ─┬─> variant_annotation/       what the variant is:
 | --- | --- | --- |
 | [`variant_annotation/`](variant_annotation/) | Template (nf-core/sarek VEP + gnomAD). Not run here | New config; tools are external |
 | [`proximity_gene_links/`](proximity_gene_links/) | `proximity_genes.R` is config-driven and tested on synthetic data. `ProximalDistal.sh` is a study-specific script | `proximity_genes.R`: Qing Li (2026-12, from her earlier functions). `ProximalDistal.sh`: co-developed (Guo lab) |
-| [`qtl_integration/`](qtl_integration/) | coloc xQTL and MR are config-driven and tested on synthetic data. SMR and pQTL coloc scripts are study-specific | See the README in that folder |
+| [`qtl_integration/`](qtl_integration/) | `GWAS_leadvar_coloc_SMR/` (coloc + SMR/HEIDI) is config-driven and tested on synthetic data. Earlier pQTL SMR scripts stay in M6 | See the README in that folder |
 | [`gene_evidence_databases/`](gene_evidence_databases/) | Utility functions with study-specific paths | Qing Li |
 
-TWAS and expression-model building are **not** repeated here. They live in [M2 · Bulk Transcriptomics](../../M2_BulkTranscriptomics/TWAS/), and molecular QTL mapping (tensorQTL) is in [M2 · QTLs](../../M2_BulkTranscriptomics/QTLs/). This module consumes the QTL summary statistics they produce.
+TWAS and expression-model building are **not** repeated here. They live in [M2 · Bulk Transcriptomics](../../M2_BulkTranscriptomics/03_transcriptome_wide_associaitons_stidues/), and molecular QTL mapping (tensorQTL) is in [M2 · QTLs](../../M2_BulkTranscriptomics/02_quantitative_trait_loci/). This module consumes the QTL summary statistics they produce.

@@ -6,17 +6,17 @@ library(ggrepel)
 
 
 
-setwd<- "/nobackup/sbcs/lyul1/IBD/metal_update/withUKB/gc_0.01/GC_Final/Plots/Manhattan"
+setwd<- "/path/to/IBD/metal_update/withUKB/gc_0.01/GC_Final/Plots/Manhattan"
 
 # lead novel variants
-alltraits<- read.csv("/nobackup/sbcs/lyul1/IBD/metal_update/withUKB/gc_0.01/select/lead.var.for.plots.csv", header=T)
+alltraits<- read.csv("/path/to/IBD/metal_update/withUKB/gc_0.01/select/lead.var.for.plots.csv", header=T)
 
 inputfile<- "_META1.TBL.SNP.txt"
 
 mk.mhtplt<- function (trait) {
 
 inputfilename<- paste0(trait, inputfile)
-gwas.ss<- fread(paste0("/nobackup/sbcs/lyul1/IBD/metal_update/withUKB/gc_0.01/GC_Final/processed/", inputfilename), fill = T)   #%>% subset(CHR %in% 1:22)
+gwas.ss<- fread(paste0("/path/to/IBD/metal_update/withUKB/gc_0.01/GC_Final/processed/", inputfilename), fill = T)   #%>% subset(CHR %in% 1:22)
 gwas.ss$BP<- as.numeric(gwas.ss$BP)
 colnames(gwas.ss)[11]<- "P"
 gwas.ss$P<- as.numeric(gwas.ss$P)

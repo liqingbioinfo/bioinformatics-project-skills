@@ -1,6 +1,7 @@
-# Meta-analysis weighted by standard error does not work well
-# because different studies used very different transformations
-# SCHEME   STDERR
+# Inverse-variance weighted fixed-effect meta-analysis (all studies report log-OR and SE).
+# Edited 2026-12: ANALYZE HETEROGENEITY adds Cochran's Q (HetChiSq, HetDf, HetPVal) and I^2 (HetISq)
+# to the .TBL output. AVERAGEFREQ / MINMAXFREQ below help detect allele flips, but need a FREQ line
+# for every study: uncomment the FREQ lines (and add one for studies without) before turning them on.
 SCHEME   STDERR
 # Not sure if genomic control is a good idea, given the large
 # number of true associations in these three regions ...
@@ -27,7 +28,7 @@ STDERR   StdErr
 PVAL     P.value
 # ADDFILTER maf > 0.01
 
-PROCESS /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_2017NG/processed/uc_build38_markername_rmdup.txt
+PROCESS /path/to/GWAS_SS/IBD/IBD_2017NG/processed/uc_build38_markername_rmdup.txt
 
 
 #### STUDY 2 MVP; ea=ea ref = nea
@@ -40,7 +41,7 @@ STDERR   se
 PVAL     pval
 # ADDFILTER maf > 0.01
 
-PROCESS /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_2023MVP/processed/Phe_555_2.EUR.UC_markername_rmdup.txt
+PROCESS /path/to/GWAS_SS/IBD/IBD_2023MVP/processed/Phe_555_2.EUR.UC_markername_rmdup.txt
 
 
 #### STUDY 3 FINNGENE; alt = ea; ref = ref
@@ -53,7 +54,7 @@ STDERR   sebeta
 PVAL     pval
 # ADDFILTER maf > 0.01
 
-PROCESS /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_FinnGen/processed/finngen_R11_K11_UC_STRICT2_markername_rmdup.txt 
+PROCESS /path/to/GWAS_SS/IBD/IBD_FinnGen/processed/finngen_R11_K11_UC_STRICT2_markername_rmdup.txt 
 
 
 #### STUDY 4 NG23; Allele 2=ea Allele 1 = nea
@@ -66,8 +67,8 @@ PVAL     P.value
 # COLUMNCOUNTING LENIENT
 # ADDFILTER maf > 0.01
 
-PROCESS /nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_2023NG/processed/ibd_EAS_SiKJ_meta_UC_markername_rmdup.txt
+PROCESS /path/to/GWAS_SS/IBD/IBD_2023NG/processed/ibd_EAS_SiKJ_meta_UC_markername_rmdup.txt
 
 
 OUTFILE EASEUR_UC_META .TBL
-ANALYZE
+ANALYZE HETEROGENEITY

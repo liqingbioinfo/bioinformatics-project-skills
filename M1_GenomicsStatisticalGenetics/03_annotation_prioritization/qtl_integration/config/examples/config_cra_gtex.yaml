@@ -1,0 +1,132 @@
+# Worked example from the original project (kept as used; paths refer to the original cluster).
+# For a new project start from ../leadvar_coloc_smr.example.yaml. Both layouts are accepted (leadvar_config.R).
+# CRA associations using existing GTEx RNA models
+# Model prefixes retain their original CRC names; GWAS inputs are CRA.
+COHORT: GTEx
+BUILD: hg38
+gene_annot_file: /path/to/LQ_references/gencode/gencode.v26.annotation.gtf
+CHROMS: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+
+# Shared CRA GWAS settings for all molecular association analyses.
+# BETA is the effect for A1; RSID must match model weight identifiers.
+tfs_chip_files:  /path/to/human_factor_full_QC.txt_pass_all_quality_Colon.txt.bedpaths.txt
+smr_ld_eur: /path/to/LQ_references/1KG_hg38/EUR/processed/chr${chrom}.EUR.clean
+smr_ld_all: /path/to/LQ_references/1KG_hg38/ALL/processed/chr${chrom}.ALL.clean
+
+ASSOCIATION_DEFAULTS: &association_defaults
+  spredixcan: /path/to/biosoft/MetaXcan/software/SPrediXcan.py
+  python_bin: python
+  snp_column: RSID
+  effect_allele_column: A1
+  non_effect_allele_column: A2
+  beta_column: BETA
+  pvalue_column: P
+  verbosity: 1
+  skip_existing: true
+  expected_gwas_files: 22
+  throw: true
+  append_model_r2: true
+  require_model_r2: false
+  gwas:
+    - name: EUR
+      N_case: 224418
+      N_control: 1572578
+      N_total: 1796996
+      lead_variants: /path/to/CRA_proteins_2026/GWAS/EUR/CRA_EUR_rsID_105.txt
+      dir: /path/to/CRA_proteins_2026/GWAS/EUR/rsid_annotated_CHRPOS
+      pattern: '^EUR_metal_final_QCed[.]chr([1-9]|1[0-9]|2[0-2])[.]chrpos[.]rsid[.]assoc[.]dosage[.]gz$'
+    - name: ALL
+      N_case: 334783
+      N_control: 2525455
+      N_total: 2860238
+      lead_variants: /path/to/CRA_proteins_2026/GWAS/CrossAnce/CRA_ALL_rsID_novel_41.txt
+      dir: /path/to/CRA_proteins_2026/GWAS/CrossAnce/rsid_annotated_CHRPOS
+      pattern: '^CrossAnce_metal_final_QCed_updated[.]chr([1-9]|1[0-9]|2[0-2])[.]chrpos[.]rsid[.]assoc[.]dosage[.]gz$'
+
+
+TWAS:
+  model_prefix: CRC_GTEx_Expr
+  residuals_file: /path/to/RNA-seq/GTEx_CRC_RNA-seq/processed/Expr/GTEx_Colon_Transverse_expression.txt_QN_inverse_PEER_inverse_02092023.csv.tensorqtl.csv
+  genotype:
+    traw_template: /path/to/RNA-seq/GTEx_CRC_RNA-seq/genotype/vcf/annot_with_hg38/plink2/gtexV8_WGS_EUR_blood_genotype_PASS.chr{chrom}.rs.hg38.traw
+    sample_id_mode: auto
+    snp_id_separator: ";"
+    snp_id_rsid_field: 1
+    snp_id_varid_field: 2
+    missing_genotype: drop
+    require_rsid: true
+    
+  snp_filter_rsid_file: /path/to/CRA_proteins_2026/GWAS/EUR/rsid_annotated_CHRPOS/SNPs_in_51CRCTFs/EUR_metal_final_QCed.chr1_22.annnote.tsv
+  snp_filter_rsid_column: SNP
+  model:
+    maf: 0.05
+    n_times: 3
+    n_k_folds: 10
+    cis_window: 1000000
+    alpha: 0.5
+    seed: 202612
+    # Floor on subjects with both protein and genotype (323 expected here).
+    min_common_samples: 100
+    min_cis_snps: 2
+  
+  output_dir: /path/to/CRA_proteins_2026/TWAS_PWAS/BULK_models/TWAS/GTEx
+  model_filter:
+    min_R2_global: 0.01
+  association:
+    <<: *association_defaults
+    output_dir: /path/to/CRA_proteins_2026/TWAS_PWAS/BULK_models/TWAS/asso_res
+
+
+Expr_QTLs:
+    # Lead lists: ASSOCIATION_DEFAULTS.gwas[*].lead_variants; RNA inputs: TWAS.
+    lm_flank_bp: 500000
+    lm_outdir: /path/to/CRA_proteins_2026/xQTLs_Genes/Expr_QTLs/GTEx
+    gwas_leadvar_regions: /path/to/CRA_proteins_2026/GWAS/EUR_L105_ALL_L41_flank500K_regions.txt
+    genotype_22chrs: /path/to/RNA-seq/GTEx_CRC_RNA-seq/genotype/vcf/annot_with_hg38/plink2/pca/gtexV8_WGS_EUR_blood_genotype_PASS.chr1_22.rs.hg38 #pvar/pgen/psam
+    # plink2 --pfile $genotype_22chrs --extract bed1 $gwas_leadvar_regions --make-pgen --out /path/to/CRA_proteins_2026/xQTLs_Genes/GWAS_Loci_Trans_xQTLs/genotype/GTEx_N284_CRA_N146_flank500K
+    tensorqtl_gwasloci_regions: /path/to/CRA_proteins_2026/xQTLs_Genes/GWAS_Loci_Trans_xQTLs/genotype/GTEx_N284_CRA_N146_flank500K  #rs111283265;chr1_5698260_C_T
+    tensorqtl_bed_file: /path/to/RNA-seq/GTEx_CRC_RNA-seq/processed/Expr/GTEx_Colon_Transverse_expression.txt_QN_inverse_PEER_inverse_02092023.csv.tensorqtl.bed.gz
+    tensorqtl_gwasloci_trans_parquet: /path/to/CRA_proteins_2026/xQTLs_Genes/GWAS_Loci_Trans_xQTLs/Expr_GTEx_N284_CRA_N146_cis_trans_no_cis_filter.trans_qtl_pairs.parquet
+    lm_cis: /path/to/CRA_proteins_2026/xQTLs_Genes/Expr_QTLs/GTEx/Expr_EUR_ALL_cis_BFsig.csv
+    lm_trans: /path/to/CRA_proteins_2026/xQTLs_Genes/Expr_QTLs/GTEx/Expr_EUR_ALL_trans_BFsig.csv
+    coloc:
+        qtl_sdY: 1.0
+        min_overlap_snps: 50
+        batch_size: 250000
+        p1: 0.0001
+        p2: 0.0001
+        p12: 0.00001
+    coloc_res: 
+        cis_gtex: /path/to/CRA_proteins_2026/xQTLs_Genes/Expr_QTLs/GTEx/coloc/Expr_EUR_ALL_cis_BFsig.coloc.csv
+        trans_gtex: /path/to/CRA_proteins_2026/xQTLs_Genes/Expr_QTLs/GTEx/coloc/Expr_EUR_ALL_trans_BFsig.coloc.csv
+    SMR_res: 
+        cis_trans_gtex: /path/to/CRA_proteins_2026/xQTLs_Genes/Expr_QTLs/GTEx/SMR_HEIDI/SMR_HEIDI.Expr.cis_and_trans.SMR_HEIDI.results.tsv
+    lm_coloc_SMR_res: /path/to/CRA_proteins_2026/xQTLs_Genes/Expr_QTLs/GTEx/Expr_EUR_ALL_cis_trans_BFsig.coloc_smrheidi.csv
+    #!!!!KEEP!!! QTls for lm sig genes
+    # Rscript GWAS_leadvar_coloc_SMR/01_LeadVariants_Profile_lm_complete.R --config config/examples/config_cra_gtex.yaml --analysis Expr --cohort ALL
+    # Rscript GWAS_leadvar_coloc_SMR/01b_LeadVariants_BF_significant.R --config config/examples/config_cra_gtex.yaml --analysis Expr --cohort ALL
+    # tensorqtl_bed_file: /path/to/RNA-seq/GTEx_CRC_RNA-seq/processed/Expr/GTEx_Colon_Transverse_expression.txt_QN_inverse_PEER_inverse_02092023.csv.tensorqtl.bed.gz
+    # lm_cis: /path/to/CRA_proteins_2026/xQTLs_Genes/Expr_QTLs/GTEx/Expr_EUR_ALL_cis_BFsig.csv
+    # lm_trans: /path/to/CRA_proteins_2026/xQTLs_Genes/Expr_QTLs/GTEx/Expr_EUR_ALL_trans_BFsig.csv
+    # gtf_file: /path/to/LQ_references/gencode/gencode.v26.annotation.gtf
+    # lm_cis_trans_tensorqtl_pheno: /path/to/CRA_proteins_2026/xQTLs_Genes/Expr_QTLs/GTEx/lm_cis_trans_GTEx_Colon_Transverse_expression.txt_QN_inverse_PEER_inverse_02092023.csv.tensorqtl.pheno.txt.gz
+    # Rscript 01c_LeadVariants_BF_significant_tensorqtls.R "$tensorqtl_bed_file" "$lm_cis" "$lm_trans" "$gtf_file" "$lm_cis_trans_tensorqtl_pheno"
+    # module load StdEnvACCRE/2023 python/3.11 arrow/19.0.1
+    # source /path/to/LQ_frameworks/QTLS/pyenv/bin/activate
+    # python -m tensorqtl $tensorqtl_gwasloci_regions $lm_cis_trans_tensorqtl_pheno $tensorqtl_gwasloci_trans_parquet --mode trans --dosages --maf_threshold 0.01 --pval_threshold 1
+    # source /path/to/LQ_frameworks/QTLS/coloc/activate_renv.sh
+    # Rscript GWAS_leadvar_coloc_SMR/coloc.R --config config/examples/config_cra_gtex.yaml --analysis Expr
+    # bash GWAS_leadvar_coloc_SMR/GWAS_leadvar_run_SMR_HEIDI.sh --config config/examples/config_cra_vumc.yaml --analysis Expr
+    # Rscript GWAS_leadvar_coloc_SMR/01d_LeadVariants_BF_significant_coloc_smrheidi.R --config config/examples/config_cra_vumc.yaml --analysis Expr
+    
+APA_QTLs:
+    lm_flank_bp: 500000
+    lm_outdir: /path/to/CRA_proteins_2026/xQTLs_Genes/APA_QTLs/GTEx
+    gwas_leadvar_regions: /path/to/CRA_proteins_2026/GWAS/EUR_L105_ALL_L41_flank500K_regions.txt    
+    genotype_22chrs: /path/to/RNA-seq/UVA_CRC_RNA-seq/genotype/vcf/R0.3/annot_with_hg38/plink2/pca/UVA.chr1_22.dose.filter.R03.hg38.vcf.rs #pvar/pgen/psam
+    # Rscript GWAS_leadvar_coloc_SMR/01_LeadVariants_Profile_lm_complete.R --config config/examples/config_cra_vumc.yaml --analysis APA --cohort ALL
+    # Rscript GWAS_leadvar_coloc_SMR/01b_LeadVariants_BF_significant.R --config config/examples/config_cra_vumc.yaml --analysis APA --cohort ALL
+    # tensorqtl_bed_file: /path/to/RNA-seq/UVA_CRC_RNA-seq/processed/APA/UVA_CRC_APA_QN_INV_PEER_residuals_INV.tensorqtl.bed.gz
+    # lm_cis: /path/to/CRA_proteins_2026/xQTLs_Genes/APA_QTLs/GTEx/Expr_EUR_ALL_cis_BFsig.csv
+    # lm_trans: /path/to/CRA_proteins_2026/xQTLs_Genes/APA_QTLs/GTEx/Expr_EUR_ALL_trans_BFsig.csv
+    # gtf_file: /path/to/LQ_references/gencode/gencode.v26.annotation.gtf

@@ -8,29 +8,29 @@ library(readxl)
 
 ####### selecting significant snps (p<5e-08) from GWAS meta #########
 
-setwd("/nobackup/sbcs/lyul1/IBD/metal_v2")
+setwd("/path/to/IBD/metal_v2")
 
 ####### read in previous gwas significant snps #######
 # EUR
-kn_cd_sig<- fread("/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/v1.0/cd_5e-8.txt")
+kn_cd_sig<- fread("/path/to/GWAS_SS/IBD/IBD_sign/v1.0/cd_5e-8.txt")
 colnames(kn_cd_sig)[9]<- "MarkerName"
 
-kn_uc_sig<- fread("/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/v1.0/uc_5e-8.txt")
+kn_uc_sig<- fread("/path/to/GWAS_SS/IBD/IBD_sign/v1.0/uc_5e-8.txt")
 colnames(kn_uc_sig)[9]<- "MarkerName"
 
-kn_ibd_sig<- fread("/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/v1.0/ibd_5e-8.txt")
+kn_ibd_sig<- fread("/path/to/GWAS_SS/IBD/IBD_sign/v1.0/ibd_5e-8.txt")
 colnames(kn_ibd_sig)[9]<- "MarkerName"
 
 kn_ibd_all_sig<- rbind(kn_cd_sig, kn_uc_sig, kn_ibd_sig)
 
 # EAS ***** please note here, the reference previous snp list for EUREAS meta are based on 3EUR gwas and 1EAS only gwas
-kn_eascd_sig<- fread("/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/v1.0/EASEUR_cd_5e-8.txt")
+kn_eascd_sig<- fread("/path/to/GWAS_SS/IBD/IBD_sign/v1.0/EASEUR_cd_5e-8.txt")
 colnames(kn_eascd_sig)[9]<- "MarkerName"
 
-kn_easuc_sig<- fread("/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/v1.0/EASEUR_uc_5e-8.txt")
+kn_easuc_sig<- fread("/path/to/GWAS_SS/IBD/IBD_sign/v1.0/EASEUR_uc_5e-8.txt")
 colnames(kn_easuc_sig)[9]<- "MarkerName"
 
-kn_easibd_sig<- fread("/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/v1.0/EASEUR_ibd_5e-8.txt")
+kn_easibd_sig<- fread("/path/to/GWAS_SS/IBD/IBD_sign/v1.0/EASEUR_ibd_5e-8.txt")
 colnames(kn_easibd_sig)[9]<- "MarkerName"
 
 kn_easibd_all_sig<- rbind(kn_eascd_sig, kn_easuc_sig, kn_easibd_sig)

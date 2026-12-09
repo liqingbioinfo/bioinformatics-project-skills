@@ -39,7 +39,7 @@ Requires Python 3 and PyYAML. The R workflows read YAML with the `yaml` package.
 | Somatic tumor–normal calling (nf-core/sarek) | [`01_variant_calling/config/sarek_somatic_pair.params.yaml`](../01_variant_calling/config/sarek_somatic_pair.params.yaml) |
 | VEP + gnomAD annotation (nf-core/sarek) | [`03_annotation_prioritization/variant_annotation/config/sarek_annotate.params.yaml`](../03_annotation_prioritization/variant_annotation/config/sarek_annotate.params.yaml) |
 | Proximity gene links | [`03_annotation_prioritization/proximity_gene_links/config/proximity_genes.example.yaml`](../03_annotation_prioritization/proximity_gene_links/config/proximity_genes.example.yaml) |
-| GWAS × xQTL colocalization | [`03_annotation_prioritization/qtl_integration/coloc_xqtl/config/coloc_gwas_xqtl.example.yaml`](../03_annotation_prioritization/qtl_integration/coloc_xqtl/config/coloc_gwas_xqtl.example.yaml) |
+| GWAS lead variants × QTLs: coloc + SMR/HEIDI | [`03_annotation_prioritization/qtl_integration/config/leadvar_coloc_smr.example.yaml`](../03_annotation_prioritization/qtl_integration/config/leadvar_coloc_smr.example.yaml) |
 | Two-sample Mendelian randomization | [`04_mendelian_randomization/config/mr.example.yaml`](../04_mendelian_randomization/config/mr.example.yaml) |
 | REGENIE case-control GWAS | [`02_gwas_statistical_genetics/association/regenie/config/regenie_gwas.example.yaml`](../02_gwas_statistical_genetics/association/regenie/config/regenie_gwas.example.yaml) |
 | Imputed-genotype QC | [`02_gwas_statistical_genetics/genotype_qc_imputation/config/genotype_qc.example.yaml`](../02_gwas_statistical_genetics/genotype_qc_imputation/config/genotype_qc.example.yaml) |

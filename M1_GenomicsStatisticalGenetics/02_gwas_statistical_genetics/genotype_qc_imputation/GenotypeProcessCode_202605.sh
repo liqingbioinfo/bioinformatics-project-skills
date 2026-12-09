@@ -5,8 +5,8 @@
 #   - keeps all positions; missing shown as "./.:.:.:."
 #   - handles mixed ID formats (rs vs chr:pos:ref:alt) across cohorts
 
-BCFTOOLS=/nobackup/sbcs/liq17/biosoft/bcftools/bcftools
-PLINK2=/nobackup/sbcs/liq17/biosoft/plink2
+BCFTOOLS=/path/to/biosoft/bcftools/bcftools
+PLINK2=/path/to/biosoft/plink2
 
 # ── 1.1 VUMC: filter + extract samples ───────────────────────────────────────
 for i in {1..22}; do

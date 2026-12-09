@@ -9,7 +9,7 @@ library(tidyr)
 ref_process_eas <- function(chr_id) {
   
   # read bim files
-  path_bim <- sprintf("/nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr%d.EUR.bim", chr_id)
+  path_bim <- sprintf("/path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr%d.EUR.bim", chr_id)
   
   ref_bim <- fread(path_bim)
   
@@ -74,48 +74,48 @@ res_process_eas <- function(merged, trait) {
 }
 
 
-eas<- "/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/"
+eas<- "/path/to/GWAS_SS/IBD/IBD_sign/"
 
-cd<- fread("/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/cd_5e-8.txt", fill = T) 
+cd<- fread("/path/to/GWAS_SS/IBD/IBD_sign/cd_5e-8.txt", fill = T) 
 res_process_eas(cd, "cd_5e-8")
 
 easeur_cd <- fread(paste0(eas,"EASEUR_cd_5e-8.txt"), fill = T)
 res_process_eas(easeur_cd, "EASEUR_cd_5e-8")
 
-uc<- fread("/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/uc_5e-8.txt", fill = T) 
+uc<- fread("/path/to/GWAS_SS/IBD/IBD_sign/uc_5e-8.txt", fill = T) 
 res_process_eas(uc, "uc_5e-8")
 
 easeur_uc <- fread(paste0(eas,"EASEUR_uc_5e-8.txt"), fill = T)
 res_process_eas(easeur_uc, "EASEUR_uc_5e-8")
 
-ibd<- fread("/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/ibd_all_5e-8.txt", fill = T)
+ibd<- fread("/path/to/GWAS_SS/IBD/IBD_sign/ibd_all_5e-8.txt", fill = T)
 res_process_eas(ibd, "ibd_5e-8")
 
-ibd<- fread("/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/ibd_all_5e-8.txt", fill = T)
+ibd<- fread("/path/to/GWAS_SS/IBD/IBD_sign/ibd_all_5e-8.txt", fill = T)
 res_process_eas(ibd, "ibd_all_5e-8")
 
 easeur_ibd <- fread(paste0(eas,"EASEUR_ibd_5e-8.txt"), fill = T)
 res_process_eas(easeur_ibd, "EASEUR_ibd_5e-8")
 
-easeur_ibd<- fread("/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/EASEUR_ibd_all_5e-8.txt", fill = T)
+easeur_ibd<- fread("/path/to/GWAS_SS/IBD/IBD_sign/EASEUR_ibd_all_5e-8.txt", fill = T)
 res_process_eas(easeur_ibd, "EASEUR_ibd_all_5e-8")
 
 
 
 
 ##### format data for clumping ######
-cd<- "/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/cd_5e-8_markername_SNP.txt" %>% fread()
-uc<- "/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/uc_5e-8_markername_SNP.txt" %>% fread()
-ibd<- "/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/ibd_5e-8_markername_SNP.txt" %>% fread()
+cd<- "/path/to/GWAS_SS/IBD/IBD_sign/cd_5e-8_markername_SNP.txt" %>% fread()
+uc<- "/path/to/GWAS_SS/IBD/IBD_sign/uc_5e-8_markername_SNP.txt" %>% fread()
+ibd<- "/path/to/GWAS_SS/IBD/IBD_sign/ibd_5e-8_markername_SNP.txt" %>% fread()
 
-eascd<- "/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/EASEUR_cd_5e-8_markername_SNP.txt" %>% fread()
-easuc<- "/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/EASEUR_uc_5e-8_markername_SNP.txt" %>% fread()
-easibd<- "/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/EASEUR_ibd_5e-8_markername_SNP.txt" %>% fread()
+eascd<- "/path/to/GWAS_SS/IBD/IBD_sign/EASEUR_cd_5e-8_markername_SNP.txt" %>% fread()
+easuc<- "/path/to/GWAS_SS/IBD/IBD_sign/EASEUR_uc_5e-8_markername_SNP.txt" %>% fread()
+easibd<- "/path/to/GWAS_SS/IBD/IBD_sign/EASEUR_ibd_5e-8_markername_SNP.txt" %>% fread()
 kn_ibd_all_sig<- rbind(cd, uc, ibd)
-#write.table(kn_ibd_all_sig, "/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/ibd_all_5e-8_markername_SNP.txt", sep = "\t", row.names = FALSE, col.names = TRUE, quote = FALSE)
+#write.table(kn_ibd_all_sig, "/path/to/GWAS_SS/IBD/IBD_sign/ibd_all_5e-8_markername_SNP.txt", sep = "\t", row.names = FALSE, col.names = TRUE, quote = FALSE)
 
 kn_easibd_all_sig<- rbind(eascd, easuc, easibd)
-#write.table(kn_easibd_all_sig, "/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/EASEUR_ibd_all_5e-8_markername_SNP.txt", sep = "\t", row.names = FALSE, col.names = TRUE, quote = FALSE)
+#write.table(kn_easibd_all_sig, "/path/to/GWAS_SS/IBD/IBD_sign/EASEUR_ibd_all_5e-8_markername_SNP.txt", sep = "\t", row.names = FALSE, col.names = TRUE, quote = FALSE)
 
 # format data for PLINK clumping
 formatpl<- function(data, trait) {
@@ -127,7 +127,7 @@ formatpl<- function(data, trait) {
   
   colnames(data) <- c("SNP", "CHR", "BP", "A1", "A2", "P")
   
-  write.table(data, paste0("/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/",trait, "_5e-8.txt"), sep = "\t", row.names = FALSE, col.names = TRUE, quote = FALSE)
+  write.table(data, paste0("/path/to/GWAS_SS/IBD/IBD_sign/clumping/input/",trait, "_5e-8.txt"), sep = "\t", row.names = FALSE, col.names = TRUE, quote = FALSE)
   
 }
 
@@ -157,7 +157,7 @@ formatpl<- function(data, trait) {
   
   colnames(data) <- c("SNP", "CHR", "BP", "A1", "A2", "P")
   
-  write.table(data, paste0("/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/clumping/input/",trait, "5e-8_rmdup.txt"), sep = "\t", row.names = FALSE, col.names = TRUE, quote = FALSE)
+  write.table(data, paste0("/path/to/GWAS_SS/IBD/IBD_sign/clumping/input/",trait, "5e-8_rmdup.txt"), sep = "\t", row.names = FALSE, col.names = TRUE, quote = FALSE)
   
 }
 

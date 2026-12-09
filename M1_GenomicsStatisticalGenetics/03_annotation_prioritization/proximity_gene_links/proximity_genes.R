@@ -11,7 +11,7 @@
 # functional data (../qtl_integration/) before calling a gene "prioritized".
 #
 # Provenance: written by Qing (Leah) Li in 2026-12, based on her get_cisgene_annotation() and
-# get_gene_annotation() functions (../qtl_integration/coloc_xqtl/coloc_gwas_xqtl_support.R and
+# get_gene_annotation() functions (formerly in qtl_integration/coloc_xqtl/coloc_gwas_xqtl_support.R, removed 2026-12, and
 # ../../02_gwas_statistical_genetics/notes/Genotype_GWAS_Phenotype_process.md). One deliberate
 # difference: those functions kept a gene only if its start or end fell inside the window, which
 # misses a gene that spans the whole window (variant deep inside a long gene). Here any overlap counts.

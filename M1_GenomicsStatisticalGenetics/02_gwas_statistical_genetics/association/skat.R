@@ -5,7 +5,7 @@ cur_chrom=args[1]
 folder=args[2]
 k=fread("super_csv_adj12tt.hIBS.kinf",header=FALSE,sep="\t")
 k_matrix=matrix(unlist(k), ncol = dim(k)[2], byrow = TRUE)
-setwd(paste('/work/long_lab/qli/MSSNG/SKAT/chr', cur_chrom, folder, sep = "/"))  # fixed 2026-12: was 'setwd=(...)', which assigned a variable instead of changing directory
+setwd(paste('/path/to/MSSNG/SKAT/chr', cur_chrom, folder, sep = "/"))  # fixed 2026-12: was 'setwd=(...)', which assigned a variable instead of changing directory
 Generate_SSD_SetID("plink.bed","plink.bim","plink.fam","plink.setid","plink.ssd","plink.info")
 FAM <- Read_Plink_FAM("plink.fam", Is.binary = FALSE)
 y <- FAM$Phenotype

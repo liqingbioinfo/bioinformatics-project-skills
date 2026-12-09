@@ -43,8 +43,8 @@ import gzip
 from pathlib import Path
 from pyliftover import LiftOver
 from multiprocessing import Pool
-HG19_DIR = Path("/data/l2_bioinfo1/liq17/MethExp/Meth_UVA/SNPsImputation2019/plink/hg19/annot_with_hg19")
-HG38_DIR = Path("/data/l2_bioinfo1/liq17/MethExp/Meth_UVA/SNPsImputation2019/plink/hg38")
+HG19_DIR = Path("/path/to/MethExp/Meth_UVA/SNPsImputation2019/plink/hg19/annot_with_hg19")
+HG38_DIR = Path("/path/to/MethExp/Meth_UVA/SNPsImputation2019/plink/hg38")
 def process_chrom(chrom):
     lo = LiftOver('hg19', 'hg38')
     in_vcf  = HG19_DIR / f"chr{chrom}.dose.filter.recode.R03.bgzip.hg19.rs.vcf.gz"
@@ -118,10 +118,10 @@ chr${i}.dose.filter.recode.R03.vcf.gz
 chr${i}.dose.filter.recode.R03.bgzip.vcf.gz  +  .tbi.  ###(Note: ID in the format of chr_num:pos, 1:9999)###
         │
         │  bcftools annotate \
-        │    -a /data/l2_bioinfo1/liq17/ref/NCBI/dbsnp_157/GCF_000001405.25.chrnum.gz \
+        │    -a /path/to/ref/NCBI/dbsnp_157/GCF_000001405.25.chrnum.gz \
         │    -c ID \
         │    -O z \
-        │    -o /annot_with_hg19/chr${i}.dose.filter.recode.R03.bgzip.hg19.vcf.gz \
+        │    -o /path/to/annot_with_hg19/chr${i}.dose.filter.recode.R03.bgzip.hg19.vcf.gz \
         │    chr${i}.dose.filter.recode.R03.bgzip.vcf.gz
         │  bcftools index -t chr${i}.rs.vcf.gz
         ▼

@@ -12,10 +12,10 @@
 
 
 # set dir
-REF_DIR="/nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EAS/processed"
-GWAS_DIR="/nobackup/sbcs/lyul1/IBD/metal_v2/clumping/input"
-OUT_DIR="/nobackup/sbcs/lyul1/IBD/metal_v2/clumping/output_EAS.EURmeta/EASref"
-EX_DIR="/nobackup/sbcs/lyul1/Reference/1KG_hg38/allsamples/EAS/processed/duplicateid"
+REF_DIR="/path/to/For_others/GuoLab/Reference/1KG_hg38/EAS/processed"
+GWAS_DIR="/path/to/IBD/metal_v2/clumping/input"
+OUT_DIR="/path/to/IBD/metal_v2/clumping/output_EAS.EURmeta/EASref"
+EX_DIR="/path/to/Reference/1KG_hg38/allsamples/EAS/processed/duplicateid"
 
 mkdir -p "$EX_DIR"
 mkdir -p "$OUT_DIR"
@@ -39,7 +39,7 @@ for gwas_file in "${GWAS_FILES[@]}"; do
 
         # LD clumping for the current GWAS file and chr   chr1.EUR.bim (excluded "." id) 
                           
-        /home/lyul1/plink --bfile "$REF_DIR/chr${chr}.EAS" \
+        /path/to/plink --bfile "$REF_DIR/chr${chr}.EAS" \
                   --clump "$GWAS_DIR/$gwas_file" \
                   --clump-p1 5e-8 \
                   --clump-r2 0.6 \

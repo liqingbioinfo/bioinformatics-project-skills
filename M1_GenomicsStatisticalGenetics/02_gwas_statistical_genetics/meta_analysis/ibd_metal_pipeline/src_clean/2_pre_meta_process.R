@@ -6,7 +6,7 @@ library(tidyr)
 
 # EUR IBD
 # mvp
-mvp<- "/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_2023MVP/"
+mvp<- "/path/to/GWAS_SS/IBD/IBD_2023MVP/"
 mvp_cd<- fread(paste0(mvp,"MVP_R4.1000G_AGR.Phe_555_1.EUR.GIA.dbGaP.txt"), fill = T) # Phe_555_1	binary	AfAdE	PheCodes	Digestive System	Regional enteritis
 mvp_uc<- fread(paste0(mvp,"MVP_R4.1000G_AGR.Phe_555_2.EUR.GIA.dbGaP.txt"), fill = T) # Phe_555_2	binary	AfAdE	PheCodes	Digestive System	Ulcerative colitis
 mvp_ibd<- fread(paste0(mvp,"MVP_R4.1000G_AGR.Phe_555.EUR.GIA.dbGaP.txt"), fill = T)  # Phe_555	binary	AfAdE	PheCodes	Digestive System	Inflammatory bowel disease and other gasteroenteritis and colitis
@@ -55,7 +55,7 @@ rm(mvp_uc)
 rm(mvp_ibd)
 
 # finn
-finn<- "/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_FinnGen/"
+finn<- "/path/to/GWAS_SS/IBD/IBD_FinnGen/"
 header<- c("chrom","pos", "ref","alt","rsids", "nearest_genes", "pval","mlogp", "beta","sebeta","af_alt","af_alt_cases","af_alt_controls")
 finn_cd<- read.table(paste0(finn, "finngen_R11_K11_CD_STRICT2"),header=F, sep="\t", stringsAsFactors = F) %>%  setNames(header)
 finn_uc<- read.table(paste0(finn, "finngen_R11_K11_UC_STRICT2"),header=F, sep="\t", stringsAsFactors = F) %>%  setNames(header)
@@ -127,7 +127,7 @@ rm(finn_cd)
 
 # ng17
 # read in grch 38 converted ng17 gwas ss ### this processing code was provided in liftover.R file
-ng17<- "/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_2017NG/processed/" 
+ng17<- "/path/to/GWAS_SS/IBD/IBD_2017NG/processed/" 
 ng17_cd<- fread(paste0(ng17, "cd_build38.txt"), fill = T)
 ng17_uc<- fread(paste0(ng17, "uc_build38.txt"), fill = T)
 ng17_ibd<- fread(paste0(ng17, "ibd_build38.txt"), fill = T)
@@ -194,7 +194,7 @@ rm(ng17_uc)
 rm(ng17_ibd)
 
 # east asian IBD | Allele1: reference allele Allele2: effect allele
-eas<- "/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_2023NG/liu-2022-east-asian-gwas/summary-stats/"
+eas<- "/path/to/GWAS_SS/IBD/IBD_2023NG/liu-2022-east-asian-gwas/summary-stats/"
 # EAS only GWAS
 eas_cd<- fread(paste0(eas, "ibd_EAS_SiKJ_meta_CD.TBL.txt"), fill = T) 
 eas_uc <- fread(paste0(eas,"ibd_EAS_SiKJ_meta_UC.TBL.txt"), fill = T) 
@@ -271,7 +271,7 @@ eas_process <- function(data, trait) {
     markernames = paste0(CHR, ":", BP, ":", Allele1_sorted, ":", Allele2_sorted)
   )
   
-  write.table(data, paste0("/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_2023NG/processed/", trait, "_markername.txt"), sep = "\t", row.names = FALSE, col.names = TRUE, quote = FALSE)
+  write.table(data, paste0("/path/to/GWAS_SS/IBD/IBD_2023NG/processed/", trait, "_markername.txt"), sep = "\t", row.names = FALSE, col.names = TRUE, quote = FALSE)
   
   data_rmdup <- data %>%
     arrange(markernames, P.value) %>%
@@ -279,7 +279,7 @@ eas_process <- function(data, trait) {
     slice(1) %>%
     ungroup()
   
-  write.table(data_rmdup, paste0("/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_2023NG/processed/", trait, "_markername_rmdup.txt"), sep = "\t", row.names = FALSE, col.names = TRUE, quote = FALSE)
+  write.table(data_rmdup, paste0("/path/to/GWAS_SS/IBD/IBD_2023NG/processed/", trait, "_markername_rmdup.txt"), sep = "\t", row.names = FALSE, col.names = TRUE, quote = FALSE)
   
   
 }

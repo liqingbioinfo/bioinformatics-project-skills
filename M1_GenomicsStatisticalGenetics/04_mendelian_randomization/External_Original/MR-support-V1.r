@@ -50,9 +50,9 @@ clumping.iv <- function(SS.original, protein, r2.threshold = 0.001) {
     )
 
     # Put together the command and execute
-    command <- "/work/long_lab/qli/biosoft/plink"
+    command <- "/path/to/biosoft/plink"
     command <- paste0(command)
-    command <- paste0(command, " --bfile ", "/ProteinsDrugs/MR/1000-Genome/1000G.EUR.ALLSNP.QC.nodups.CHR", chromosome)
+    command <- paste0(command, " --bfile ", "/path/to/ProteinsDrugs/MR/1000-Genome/1000G.EUR.ALLSNP.QC.nodups.CHR", chromosome)
     command <- paste0(command, " --chr ", chromosome)
     command <- paste0(command, " --extract ", temp.snpfile)
     command <- paste0(command, " --make-bed")
@@ -70,7 +70,7 @@ clumping.iv <- function(SS.original, protein, r2.threshold = 0.001) {
         row.names = FALSE
     )
     
-    command <- "/biosoft/plink"
+    command <- "/path/to/biosoft/plink"
     command <- paste0(command, " --bfile ", temp.outdir, gene)
     command <- paste0(command, " --clump ", temp.snpfile)
     command <- paste0(command, " --clump-p1 1")

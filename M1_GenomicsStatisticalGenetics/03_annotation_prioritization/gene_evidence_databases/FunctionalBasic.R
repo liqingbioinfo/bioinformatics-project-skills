@@ -10,7 +10,7 @@ library("readxl")
 # Gene effect estimates for all models, integrated using Chronos.  Copy number corrected, scaled, and screen quality corrected.
 # - Columns: Gene - Rows: ModelID
 
-w_k="/work/long_lab/qli/ref/GeneFunctioalSupports/FunctionalDatabases/"
+w_k="/path/to/ref/GeneFunctioalSupports/FunctionalDatabases/"
 
 get_depmap_diseases <- function(){
   depmap_CRISPRCAS9_meta=paste0(w_k, "depmap/1_depmap_ModelV2.csv")

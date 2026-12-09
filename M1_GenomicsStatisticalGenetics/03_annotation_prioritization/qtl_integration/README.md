@@ -2,12 +2,16 @@
 
 **Purpose.** Test whether a GWAS signal and a molecular QTL (expression, splicing, methylation or protein) point to the same variant and molecular trait. That links a locus to a gene through more than proximity.
 
-The QTL summary statistics come from [M2 · QTLs](../../../M2_BulkTranscriptomics/QTLs/) (tensorQTL) or from public resources such as GTEx, deCODE and UKB-PPP.
+The QTL summary statistics come from [M2 · QTLs](../../../M2_BulkTranscriptomics/02_quantitative_trait_loci/) (tensorQTL) or from public resources such as GTEx, deCODE and UKB-PPP.
+
+## Environment
+
+This folder has its own R environment: [`renv.lock`](renv.lock) (R 4.5.0; coloc, susieR, arrow, data.table, yaml and their dependencies). Run `renv::restore()` from this folder to recreate it. See the [M1 README](../../README.md#analysis-environments-one-per-project) for the per-project convention.
 
 ## Shared prerequisites and checkpoints
 
 1. **Same build and variant IDs** for the GWAS, the QTL table and the LD reference. Lift over or map IDs first ([Part 2](../../02_gwas_statistical_genetics/genotype_qc_imputation/)).
-2. **Allele alignment.** Align the effect allele of each dataset, flip betas where alleles are swapped, and **drop strand-ambiguous A/T and C/G SNPs**. The coloc support function reports how many were removed.
+2. **Allele alignment.** Align the effect allele of each dataset, flip betas where alleles are swapped, and **drop strand-ambiguous A/T and C/G SNPs**. `GWAS_leadvar_coloc_SMR` writes a harmonization QC table per SMR task and records SNP counts for each coloc test.
 3. **Enough overlap.** The coloc workflow skips a trait that has fewer than 50 harmonized SNPs. The skip is recorded, not hidden.
 4. **Matched ancestry.** The QTL panel, the GWAS and any LD reference should be from the same ancestry.
 
@@ -23,18 +27,18 @@ The QTL summary statistics come from [M2 · QTLs](../../../M2_BulkTranscriptomic
 
 | Folder | Status | Provenance |
 | --- | --- | --- |
-| [`coloc_xqtl/`](coloc_xqtl/) | **Config-driven.** Tested end-to-end on synthetic data. `Archive/` keeps earlier study-specific versions | Qing Li |
-| [`coloc_pqtl/`](coloc_pqtl/) | Study-specific scripts (see the table below) | Mixed |
-| [`smr/`](smr/) | Pointer to the SMR/HEIDI scripts kept in M6 | Qing Li (M6) |
+| [`GWAS_leadvar_coloc_SMR/`](GWAS_leadvar_coloc_SMR/) | **Latest coloc + SMR/HEIDI workflow. Config-driven** ([`config/leadvar_coloc_smr.example.yaml`](config/leadvar_coloc_smr.example.yaml)). GWAS lead variants → cis and trans associations with expression/protein, APA or splicing → coloc and SMR/HEIDI → one table with support flags. Expr path tested end-to-end on synthetic data (SMR and PLINK2 replaced by stand-ins); the original project configs are in [`config/examples/`](config/examples/) | Qing Li (Guo lab project; generalized 2026-12) |
 | [`../../04_mendelian_randomization/`](../../04_mendelian_randomization/) (Part 4) | **Config-driven** `run_mr.R`, tested on simulated data. `External_Original/` keeps the third-party source | `run_mr.R`: Qing Li. Originals: external |
 
-### `coloc_pqtl/`
+### Earlier pQTL SMR scripts (kept in M6)
 
-| Script | What it does | Provenance |
-| --- | --- | --- |
-| `coloc_pQTLs_eQTLs_GWAS.R` | Runs coloc between pQTLs at cancer GWAS index variants and five cancer GWASs. Supplies the case fraction `s` per cancer | Qing Li. Study-specific inputs |
-| `coloc_GWAS_signals.R` | Runs coloc between UKB-PPP pQTLs and mammographic-density GWAS | Co-developed (Guo lab) |
-| `coloc-disease.sh` | Reproduces a published pQTL–disease coloc table | Adapted from the code availability of a Nature Immunology paper (DOI 10.1038/s41590-023-01588-w, cited in the script) |
+The SMR/HEIDI scripts of the protein–cancer project stay in [`M6_TherapeuticTargetsDrugs_EHR/IPTW_EHR_local/lead_variants_proteins/`](../../../M6_TherapeuticTargetsDrugs_EHR/IPTW_EHR_local/lead_variants_proteins/) (`5.*` steps: BESD conversion, GWAS × pQTL SMR with `--target-snp`, pQTL × eQTL SMR, result notebooks). They use SMR 1.3.1 with absolute paths from that project and are not config-driven. For new work use `GWAS_leadvar_coloc_SMR/`.
+
+**Checks before reading any SMR result**
+- Report `p_HEIDI` with `p_SMR`. A non-rejected HEIDI is consistent with one shared variant; it does not prove one.
+- The LD reference must match the GWAS ancestry, build, variant IDs and alleles. Check the SMR log for variants matched and removed.
+- State whether the instrument was the top cis-QTL or a chosen `--target-snp`.
+- Correct for the number of SMR tests actually run, and report that number.
 
 ### Mendelian randomization (now Part 4: `04_mendelian_randomization/`)
 

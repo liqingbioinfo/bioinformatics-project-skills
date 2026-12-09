@@ -39,5 +39,6 @@ sbatch --mem=40G --time=24:00:00 run_ld_clumping.sh config/my_clumping.yaml
 ## Choices and caveats
 
 - **Ancestry-matched reference.** LD differs between populations. Use a panel matching the GWAS; for multi-ancestry meta-analyses no single panel is correct.
-- **r² = 0.6 is permissive.** It can leave more than one index variant per locus. Downstream locus definitions (for example "within 500 kb") merge them. Stricter thresholds (r² 0.1, 1 Mb) are common when independence matters.
+- **r² = 0.6 is permissive.** It can leave more than one index variant per locus. The original IBD analysis used it.
+- **For lead variants that feed fine-mapping or Part 3, use r² 0.1 within 500 kb.** M1 defines a lead variant as the smallest-P variant of its clump, approximately independent of the other leads, and a locus as lead ± 500 kb with overlapping windows merged. See [`../fine_mapping/`](../fine_mapping/), which reads the concatenated `.clumped` file directly.
 - **The concatenated file repeats the header** for every chromosome, as the original did. Drop the extra header lines when reading it.

@@ -10,15 +10,20 @@ The four parts run in order. Each part's output is the next part's input.
  01 Variant calling              reads ──► QC'd VCFs (SNV, indel, SV; CNV with some pipelines)
         │                        nf-core/sarek · raredisease · longraredisease · pacvar · hlatyping
         ▼
- 02 GWAS & statistical genetics  genotypes / WGS / summary stats ──► association signals, lead variants
-        │                        genotype QC · REGENIE · METAL meta-analysis · LD clumping · h² · Q/I²
+ 02 GWAS & statistical genetics  genotypes / WGS / summary stats ──► association signals, lead variants, credible sets
+        │                        genotype QC · REGENIE · METAL meta-analysis · LD clumping · SuSiE fine-mapping · h² · Q/I²
         ▼
  03 Annotation & prioritization  lead variants ──► candidate genes and molecular traits
         │                        VEP + gnomAD · proximity · coloc · SMR + HEIDI · DepMap
         ▼
  04 Mendelian randomization      prioritized molecular traits ──► causal effect estimates
-                                 Wald ratio / IVW · weighted median · MR-Egger
+                                 Wald ratio / IVW · weighted median · MR-Egger · Steiger
 ```
+
+**Terms used throughout M1.**
+- **Lead variant:** the smallest-P variant (P < 5×10⁻⁸) of its LD clump, approximately independent of other leads (clumping r² < 0.1 within 500 kb).
+- **Locus:** lead ± 500 kb, with overlapping windows merged.
+- **Signal:** one 95% credible set from fine-mapping. A locus can hold several.
 
 | Part | Question | Start here |
 | --- | --- | --- |
@@ -43,23 +48,24 @@ The four parts run in order. Each part's output is the next part's input.
 | Run a rare-variant gene-set test (SKAT) | [`02_…/association/`](02_gwas_statistical_genetics/association/) | `skat.R` | Study-specific |
 | Meta-analyse GWAS across studies and ancestries | [`02_…/meta_analysis/`](02_gwas_statistical_genetics/meta_analysis/) | `src_clean/` steps 1–8 | Study-specific · run logs |
 | Select independent lead variants | [`02_…/ld_clumping/`](02_gwas_statistical_genetics/ld_clumping/) | `run_ld_clumping.sh` | Config-driven · tested on simulated data |
+| Fine-map GWAS loci (lead ± 500 kb): PIPs and credible sets | [`02_…/fine_mapping/`](02_gwas_statistical_genetics/fine_mapping/) | `run_finemap_susie.R` | Config-driven · not yet run |
 | Estimate heritability (GCTA, LDAK, LDSC) | [`02_…/heritability/`](02_gwas_statistical_genetics/heritability/) | `gcta_ldak_ldsc_heri.md` | Command notes |
-| Test cross-study heterogeneity (Q, I²) | [`02_…/heterogeneity/`](02_gwas_statistical_genetics/heterogeneity/) | `Heterogenity_I2_Q_pQTLs.R` | Study-specific |
+| Test cross-study heterogeneity (Q, I²) | [`02_…/heterogeneity/`](02_gwas_statistical_genetics/heterogeneity/) | `Heterogenity_I2_Q_pQTLs.R` | Study-specific · tested on synthetic data |
 | Draw Manhattan plots | [`02_…/plots/`](02_gwas_statistical_genetics/plots/) | `manhatan_ggplot*.R` | Study-specific |
 | Annotate consequences and gnomAD frequencies | [`03_…/variant_annotation/`](03_annotation_prioritization/variant_annotation/) | `config/sarek_annotate.params.yaml` | Template |
 | List genes near lead variants | [`03_…/proximity_gene_links/`](03_annotation_prioritization/proximity_gene_links/) | `proximity_genes.R` | Config-driven · tested on synthetic data |
-| Colocalize GWAS with eQTL/mQTL | [`03_…/qtl_integration/coloc_xqtl/`](03_annotation_prioritization/qtl_integration/coloc_xqtl/) | `coloc_gwas_xqtl.R` | Config-driven · tested on synthetic data |
-| Colocalize GWAS with pQTLs | [`03_…/qtl_integration/coloc_pqtl/`](03_annotation_prioritization/qtl_integration/coloc_pqtl/) | `coloc_pQTLs_eQTLs_GWAS.R` | Study-specific |
-| Run SMR + HEIDI | [`03_…/qtl_integration/smr/`](03_annotation_prioritization/qtl_integration/smr/) | README (scripts are in [M6](../M6_TherapeuticTargetsDrugs_EHR/IPTW_EHR_local/lead_variants_proteins/)) | Study-specific |
+| Test GWAS lead variants against cis/trans QTLs with coloc + SMR/HEIDI | [`03_…/qtl_integration/GWAS_leadvar_coloc_SMR/`](03_annotation_prioritization/qtl_integration/GWAS_leadvar_coloc_SMR/) | `01`…`01d` scripts, one YAML | Config-driven · Expr path tested on synthetic data |
+| Run SMR + HEIDI | [`03_…/qtl_integration/GWAS_leadvar_coloc_SMR/`](03_annotation_prioritization/qtl_integration/GWAS_leadvar_coloc_SMR/) (earlier pQTL scripts: [M6](../M6_TherapeuticTargetsDrugs_EHR/IPTW_EHR_local/lead_variants_proteins/)) | `GWAS_leadvar_run_SMR_HEIDI.sh` | Config-driven · tested with an SMR stand-in |
 | Add gene-level context (DepMap, reported genes) | [`03_…/gene_evidence_databases/`](03_annotation_prioritization/gene_evidence_databases/) | `FunctionalBasic.R` | Utilities |
-| Estimate a causal effect (two-sample MR) | [`04_mendelian_randomization/`](04_mendelian_randomization/) | `run_mr.R` | Config-driven · tested on simulated data |
+| Estimate a causal effect (two-sample MR) | [`04_mendelian_randomization/`](04_mendelian_randomization/) | `run_mr.R` | Config-driven · tested on simulated data (Steiger and FDR additions not yet run) |
+| Run one path start to finish on public data | [`worked_example/chr22_1000G_EUR/`](worked_example/chr22_1000G_EUR/) | `run_example.sh` | Public 1000G EUR chr22 + simulated trait · not yet run |
 
 **What the status labels mean**
 - **Config-driven:** reads one YAML config. Copy the `*.example.yaml`, replace the `/path/to/...` placeholders, then run.
 - **Tested on synthetic/simulated data**, **stub-tested** or **dry run:** the code path was exercised. No real result was reproduced.
 - **Template:** parameters for an established pipeline (nf-core/sarek 3.12.0), checked against its parameter schema but not run here.
 - **Guide only:** a documented pipeline choice (version and tools checked on nf-co.re), with no config in this repository.
-- **Study-specific:** the original analysis script, with hard-coded HPC paths. Read it as a record of the method.
+- **Study-specific:** the original analysis script. Its HPC paths are replaced by `/path/to/...` placeholders (project-relative part kept), so it doesn't run as is. Read it as a record of the method.
 
 No workflow in M1 is claimed to be production-ready.
 
@@ -75,13 +81,15 @@ M1_GenomicsStatisticalGenetics/
 │   ├── association/                 regenie/ (WGS case-control GWAS), skat.R
 │   ├── meta_analysis/               IBD METAL meta-analysis and novel-locus selection
 │   ├── ld_clumping/                 lead-variant selection with reference-panel QC
+│   ├── fine_mapping/                SuSiE-RSS credible sets for lead ± 500 kb loci
 │   └── heritability/ · heterogeneity/ · plots/ · notes/
 ├── 03_annotation_prioritization/
 │   ├── variant_annotation/          VEP + gnomAD (sarek annotate) template
 │   ├── proximity_gene_links/        window-based gene links (positional evidence only)
-│   ├── qtl_integration/             coloc_xqtl/ · coloc_pqtl/ · smr/
+│   ├── qtl_integration/             GWAS_leadvar_coloc_SMR/ (coloc + SMR/HEIDI)
 │   └── gene_evidence_databases/     DepMap and reported-gene utilities
-├── 04_mendelian_randomization/      run_mr.R (cis / trans / cis+trans instruments); External_Original/
+├── 04_mendelian_randomization/      run_mr.R (cis / trans / cis+trans instruments, Steiger, FDR); External_Original/
+├── worked_example/                  chr22_1000G_EUR/: public genotypes → GWAS → clumping → fine-mapping
 └── reference_material/              slides and tutorials
 ```
 
@@ -92,46 +100,61 @@ Each part, and each config-driven workflow, has a README covering:
 - dependencies
 - caveats and provenance
 
-Smaller folders (`heritability/`, `heterogeneity/`, `plots/`, `notes/`, `coloc_pqtl/`) are described in their part's README.
+Smaller folders (`heritability/`, `heterogeneity/`, `plots/`, `notes/`) are described in their part's README.
 
 ## Quick start
 
 ```bash
-cd M1_GenomicsStatisticalGenetics/03_annotation_prioritization/qtl_integration/coloc_xqtl
-cp config/coloc_gwas_xqtl.example.yaml config/my_coloc.yaml          # edit paths, sample sizes, thresholds
-Rscript coloc_gwas_xqtl.R --config config/my_coloc.yaml --dataset eQTLs_UVA
+cd M1_GenomicsStatisticalGenetics/03_annotation_prioritization/qtl_integration
+cp config/leadvar_coloc_smr.example.yaml config/my_project.yaml       # edit paths, sample sizes, thresholds
+Rscript GWAS_leadvar_coloc_SMR/01_LeadVariants_Profile_lm_complete.R --config config/my_project.yaml --analysis Expr --cohort ALL
+# ... steps 01b to 01d: see GWAS_leadvar_coloc_SMR/README.md
 
-# try any tested workflow on simulated data first, e.g.
-Rscript tests/make_synthetic_inputs.R /tmp/coloc_test
-Rscript coloc_gwas_xqtl.R --config /tmp/coloc_test/test_config.yaml --dataset SYN
+# try a tested workflow on simulated data first, e.g.
+bash GWAS_leadvar_coloc_SMR/tests/run_synthetic_test.sh /path/to/plink1.9 /tmp/leadvar_test
+
+# or run the public-data example (GWAS → clumping → fine-mapping, known causal SNPs)
+bash ../../worked_example/chr22_1000G_EUR/run_example.sh
 ```
 
 **Dependencies by language**
-- **R:** `yaml`, `data.table`, plus `coloc` (colocalization) or `TwoSampleMR` (MR) where used.
+- **R:** `yaml`, `data.table`, plus `coloc` (colocalization), `susieR` (fine-mapping) or `TwoSampleMR` (MR) where used.
 - **Python 3:** PyYAML.
 - **Command-line tools:** PLINK 1.9/2.0, bcftools, REGENIE, Nextflow.
 
 Each README lists exactly what its workflow needs.
 
+## Analysis environments: one per project
+
+The parts of M1 use different tools (Nextflow pipelines, PLINK and REGENIE, R packages for coloc or MR, tensorQTL in Python). A single environment for 01–04 would pin conflicting versions, so **each analysis project gets its own environment**, created from that project's lock file:
+
+- **R: `renv`.** Each project folder holds an `renv.lock`. To recreate it:
+  ```r
+  install.packages("renv")
+  renv::restore()
+  ```
+  After installing or upgrading packages, run `renv::snapshot()` and commit the updated `renv.lock`.
+  - Example: [`03_annotation_prioritization/qtl_integration/renv.lock`](03_annotation_prioritization/qtl_integration/renv.lock), R 4.5.0 with coloc, susieR, arrow and data.table.
+  - Workflows without their own lock file list their R packages in their README.
+- **Python: `pyenv`.** Pin the interpreter per project with `pyenv local 3.x.y` (writes `.python-version`). Create a virtual environment and record exact versions:
+  ```bash
+  python -m venv .venv
+  pip install -r requirements.txt
+  pip freeze > requirements.lock
+  ```
+- **Command-line tools** (PLINK 1.9/2, bcftools, REGENIE, SMR, METAL): load them as cluster modules or install from bioconda, and record the versions in the project README. nf-core pipelines are pinned with `-r <version>` and run in containers.
+
+Commit `renv.lock`, `.python-version` and the requirements files. Don't commit `renv/library/` or `.venv/`.
+
+
 ## Practices applied throughout
 
-- **One YAML per analysis.** The config-driven workflows have no hard-coded paths, and each config parameter is commented with its source ([config convention](config/README.md)). No credentials appear in configs. Study-specific scripts keep their original HPC paths.
+- **One YAML per analysis.** The config-driven workflows have no hard-coded paths, and each config parameter is commented with its source ([config convention](config/README.md)). No credentials appear in configs. Study-specific scripts had their HPC paths replaced by `/path/to/...` placeholders (2026-12).
 - **Build, ID and allele checks before combining data.** Each config states one genome build (`BUILD`). Effect alleles are explicit. The coloc and MR harmonization steps remove strand-ambiguous and allele-mismatched SNPs.
 - **QC counts are reported, not hidden.** Examples: SNPs dropped in harmonization, traits skipped for low overlap, lead-variant candidates missing from the LD reference, case and control counts.
 - **Evidence is labelled.** Proximity, colocalization, SMR and MR are reported as separate evidence types, each with its limits. A nearby gene is never presented as the causal gene.
-- **Established tools, pinned versions.** nf-core pipelines are run with `-r <version>`. The R workflows (coloc, MR) write `sessionInfo.txt`. The tool versions used or checked against (PLINK 1.9, SMR 1.3.1, REGENIE v4.1) are stated in the workflow READMEs.
+- **Established tools, pinned versions.** nf-core pipelines are run with `-r <version>`. The MR workflow writes `sessionInfo.txt`. The tool versions used or checked against (PLINK 1.9, SMR 1.3.1, REGENIE v4.1, tensorQTL 1.0.10) are stated in the workflow READMEs.
 
-## Provenance
-
-The folder READMEs label each script with one of:
-
+## Contributors
 - **Qing Li:** written by Qing (Leah) Li.
 - **Co-developed:** developed with members of [Dr. Xingyi Guo's lab](https://www.guoxlab.org/).
-- **External:** third-party code, kept unchanged (for example `04_mendelian_randomization/External_Original/`).
-- **Template / notes:** pipeline configs not run here, or methods notes.
-
-## Related modules
-
-- **TWAS/PWAS model building** (expression preprocessing, PEER, model training) is in [M2 · Bulk Transcriptomics](../M2_BulkTranscriptomics/TWAS/). M1 uses its outputs and doesn't repeat it.
-- **QTL mapping with tensorQTL** is in [M2 · QTLs](../M2_BulkTranscriptomics/QTLs/).
-- **SMR scripts, the protein–cancer lead-variant pipeline and drug prioritization** are in [M6](../M6_TherapeuticTargetsDrugs_EHR/).

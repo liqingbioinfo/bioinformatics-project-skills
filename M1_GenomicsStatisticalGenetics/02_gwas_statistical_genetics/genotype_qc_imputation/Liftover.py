@@ -4,8 +4,8 @@ from pyliftover import LiftOver
 
 lo = LiftOver('hg19', 'hg38')
 
-HG19_DIR = Path("/data/l2_bioinfo1/liq17/MethExp/Meth_UVA/SNPsImputation2019/plink/hg19/annot_with_hg19")
-HG38_DIR = Path("/data/l2_bioinfo1/liq17/MethExp/Meth_UVA/SNPsImputation2019/plink/hg38")
+HG19_DIR = Path("/path/to/MethExp/Meth_UVA/SNPsImputation2019/plink/hg19/annot_with_hg19")
+HG38_DIR = Path("/path/to/MethExp/Meth_UVA/SNPsImputation2019/plink/hg38")
 
 for chrom in range(1, 23):
     in_vcf  = HG19_DIR / f"chr{chrom}.dose.filter.recode.R03.bgzip.hg19.rs.vcf.gz"

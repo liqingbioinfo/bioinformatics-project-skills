@@ -7,7 +7,7 @@ library(ggrepel)
 # lead novel variants
 mk.mhtplt <- function(trait, inputfilename, genesOfInterest = NULL) {
   # Read TWAS result
-  twas.res <- fread(paste0("/nobackup/sbcs/keep/data/GuoLab/backup/liq17/R01/IBD_proteins/", inputfilename), fill = TRUE)
+  twas.res <- fread(paste0("/path/to/R01/IBD_proteins/", inputfilename), fill = TRUE)
   twas.res$BP <- as.numeric(twas.res$mid)  # mid-point of the gene
   twas.res$P <- as.numeric(twas.res$pvalue)
   # Basic color scheme for chromosomes

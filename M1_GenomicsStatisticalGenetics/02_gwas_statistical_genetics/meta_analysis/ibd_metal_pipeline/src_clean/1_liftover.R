@@ -6,9 +6,9 @@ library(tidyr)
 ########## converting grch37 build to grch38 for NG 17 paper ############
 
 # format chr:pos for liftover ucsc online conversion
-setwd("/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_2017NG")
+setwd("/path/to/GWAS_SS/IBD/IBD_2017NG")
 ibd_list=c("cd_build37_40266_20161107.txt","ibd_build37_59957_20161107.txt", "uc_build37_45975_20161107.txt")
-ng17<- "/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_2017NG/processed/"
+ng17<- "/path/to/GWAS_SS/IBD/IBD_2017NG/processed/"
 # cd
 
 format_pos<- function(dt, trait) {
@@ -72,16 +72,16 @@ select_success<- function(uc, df, success, trait) {
 }
 
 ng17_cd <-  fread(ibd_list[1])
-failed_cd <- read.table("/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_2017NG/processed/liftover/cd_failed.txt", header = FALSE, sep = "\t")
-success_cd<- read.table("/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_2017NG/processed/liftover/cd_success_hglft_genome_3910e_571cb0.bed", header = F, sep = "\t", stringsAsFactors = F) %>% as.data.frame() 
+failed_cd <- read.table("/path/to/GWAS_SS/IBD/IBD_2017NG/processed/liftover/cd_failed.txt", header = FALSE, sep = "\t")
+success_cd<- read.table("/path/to/GWAS_SS/IBD/IBD_2017NG/processed/liftover/cd_success_hglft_genome_3910e_571cb0.bed", header = F, sep = "\t", stringsAsFactors = F) %>% as.data.frame() 
 
 ng17_uc <-  fread(ibd_list[3])
-failed_uc <- read.table("/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_2017NG/processed/liftover/uc_failed.txt", header = FALSE, sep = "\t")
-success_uc<- read.table("/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_2017NG/processed/liftover/uc_success_hglft_genome_3cc68_574470.bed", header = F, sep = "\t", stringsAsFactors = F) %>% as.data.frame() 
+failed_uc <- read.table("/path/to/GWAS_SS/IBD/IBD_2017NG/processed/liftover/uc_failed.txt", header = FALSE, sep = "\t")
+success_uc<- read.table("/path/to/GWAS_SS/IBD/IBD_2017NG/processed/liftover/uc_success_hglft_genome_3cc68_574470.bed", header = F, sep = "\t", stringsAsFactors = F) %>% as.data.frame() 
 
 ng17_ibd <- fread(ibd_list[2])
-failed_ibd <- read.table("/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_2017NG/processed/liftover/ibd_failed.txt", header = FALSE, sep = "\t")
-success_ibd<- read.table("/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_2017NG/processed/liftover/ibd_success_hglft_genome_2e90a_592350.bed", header = F, sep = "\t", stringsAsFactors = F) %>% as.data.frame() 
+failed_ibd <- read.table("/path/to/GWAS_SS/IBD/IBD_2017NG/processed/liftover/ibd_failed.txt", header = FALSE, sep = "\t")
+success_ibd<- read.table("/path/to/GWAS_SS/IBD/IBD_2017NG/processed/liftover/ibd_success_hglft_genome_2e90a_592350.bed", header = F, sep = "\t", stringsAsFactors = F) %>% as.data.frame() 
 
 select_success(ng17_cd, failed_cd, success_cd, "cd")
 select_success(ng17_uc, failed_uc, success_uc, "uc")

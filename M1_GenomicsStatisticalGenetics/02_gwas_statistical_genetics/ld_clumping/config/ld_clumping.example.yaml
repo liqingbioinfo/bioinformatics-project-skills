@@ -25,7 +25,7 @@ INPUT:
 CLUMP:
   p1: 5.0e-8              # from original scripts; index-variant threshold (genome-wide significance)
   p2: 0.01                # PLINK default (the original scripts did not set it)
-  r2: 0.6                 # from original scripts
+  r2: 0.6                 # from original scripts. For lead variants feeding fine-mapping use 0.1 (see ../README.md)
   kb: 500                 # from original scripts
 
 OUTPUT:

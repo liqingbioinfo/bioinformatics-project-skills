@@ -6,12 +6,12 @@ library(tidyr)
 
 ###### map rsid, allele freq for GWAS meta results ########
 
-setwd("/nobackup/sbcs/lyul1/IBD/metal_v2")
+setwd("/path/to/IBD/metal_v2")
 
 # loop through chr 1 to 22
 ref_process <- function(chr_id) {
   # read bim files
-  path_bim <- sprintf("/nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr%d.EUR.bim", chr_id)
+  path_bim <- sprintf("/path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr%d.EUR.bim", chr_id)
   
   ref_bim <- fread(path_bim)
   
@@ -26,7 +26,7 @@ ref_process <- function(chr_id) {
     ungroup()
   
   # frq file to get maf
-  path_frq <- sprintf("/nobackup/sbcs/chenz27/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr%d.EUR.frq", chr_id)
+  path_frq <- sprintf("/path/to/For_others/GuoLab/Reference/1KG_hg38/EUR/processed/chr%d.EUR.frq", chr_id)
   
   ref_frq <- fread(path_frq)
   

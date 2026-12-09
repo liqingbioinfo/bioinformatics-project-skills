@@ -1,0 +1,61 @@
+# Configuration for run_finemap_susie.R (SuSiE-RSS fine-mapping of GWAS lead-variant loci).
+# Follows the M1 config convention (../../../config/README.md). Paths are placeholders; no credentials.
+
+BUILD: hg38          # GWAS, lead variants, LD reference and exclude_regions must share build and IDs
+
+SOFTWARE:
+  plink: plink       # PLINK 1.9, computes the signed LD matrix (--r square --keep-allele-order)
+
+GWAS:
+  # One file per chromosome ({chrom} is filled in) or one genome-wide file (no {chrom}).
+  file_template: /path/to/gwas/sumstats.chr{chrom}.txt.gz
+  columns:           # required name: column in file. BETA refers to A1 (effect allele).
+    SNP: SNP         # must match the reference .bim IDs (rsID here)
+    CHR: CHR
+    BP: BP
+    A1: A1
+    A2: A2
+    BETA: BETA       # log(OR) for case-control GWAS
+    SE: SE
+    P: P
+    # N: N           # optional per-variant N; otherwise GWAS.N is used
+  N: 50000           # total sample size (cases + controls for a case-control GWAS)
+
+LEAD_VARIANTS:
+  # Index variants from ../ld_clumping/run_ld_clumping.sh (the *_all_clumped.clumped file works as is:
+  # blank lines and repeated headers are skipped) or any table with these columns.
+  file: /path/to/results/ld_clumping/GWAS_all_clumped.clumped
+  columns: {SNP: SNP, CHR: CHR, BP: BP, P: P}
+  p_threshold: 5.0e-8          # genome-wide significance
+
+LOCUS:
+  flank_bp: 500000             # locus = lead +/- 500 kb; overlapping windows are merged into one region
+  max_snps: 10000              # skip a region with more harmonized variants (LD matrix memory ~ n^2)
+  exclude_regions:             # long-range LD / extreme polymorphism; fine-map separately if needed
+    - {chr: 6, start: 28510120, end: 33480577, label: MHC (GRCh38)}   # GRCh37: 28477797-33448354
+
+REFERENCE_PANEL:
+  # PLINK bed/bim/fam per chromosome. Best: the GWAS samples themselves (in-sample LD).
+  # Otherwise an ancestry-matched panel much larger than a few hundred samples if possible.
+  bfile_template: /path/to/ld_reference/chr{chrom}
+  in_sample: false             # true only when the panel is the GWAS sample (also sets SUSIE.estimate_residual_variance)
+  min_maf: 0.001               # monomorphic variants in the panel have no LD and are removed
+
+HARMONIZATION:
+  drop_ambiguous: true         # A/T and C/G SNPs cannot be aligned by strand without frequencies
+
+SUSIE:
+  L: 10                        # maximum number of causal signals per region
+  coverage: 0.95
+  min_abs_corr: 0.5            # purity: CS whose variants are not in LD with each other are dropped
+  max_iter: 1000
+  # estimate_residual_variance: defaults to REFERENCE_PANEL.in_sample (FALSE for an external panel)
+
+DIAGNOSTICS:
+  kriging_logLR: 2             # flag variants whose z disagrees with LD (susieR::kriging_rss)
+  kriging_abs_z: 2
+
+OUTPUT:
+  dir: /path/to/results/finemap
+  prefix: GWAS_susie
+  keep_ld: false               # true keeps the per-region .ld matrices in OUTPUT.dir/tmp_ld

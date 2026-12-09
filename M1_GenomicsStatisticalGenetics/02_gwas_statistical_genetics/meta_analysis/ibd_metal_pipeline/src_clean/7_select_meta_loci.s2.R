@@ -8,21 +8,21 @@ library(readxl)
 
 ##### applying additional filters (eg., distance, MAF) and selecting loci; format data for clumping; selecting lead variants from clumped results #####
 
-setwd("/nobackup/sbcs/lyul1/IBD/metal_v2/select")
+setwd("/path/to/IBD/metal_v2/select")
 
 ####### read in previous gwas significant snps #######  ***** please note here, the reference previous snp list for EUREAS meta are based on 3EUR gwas, 1EAS only gwas, and 1EASEUR gwas meta.
-kn_cd_sig<- fread("/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/cd_5e-8_nodup.txt")
-kn_uc_sig<- fread("/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/uc_5e-8_nodup.txt")
+kn_cd_sig<- fread("/path/to/GWAS_SS/IBD/IBD_sign/cd_5e-8_nodup.txt")
+kn_uc_sig<- fread("/path/to/GWAS_SS/IBD/IBD_sign/uc_5e-8_nodup.txt")
 
-kn_ibd_sig<- fread("/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/ibd_5e-8_nodup.txt")
-kn_ibd_all_sig<- fread("/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/kn_ibd_all_sig_5e-8_nodup.txt")
+kn_ibd_sig<- fread("/path/to/GWAS_SS/IBD/IBD_sign/ibd_5e-8_nodup.txt")
+kn_ibd_all_sig<- fread("/path/to/GWAS_SS/IBD/IBD_sign/kn_ibd_all_sig_5e-8_nodup.txt")
 
 
-kn_eascd_sig<- fread("/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/EASEUR_cd_5e-8_nodup.txt")
-kn_easuc_sig<- fread("/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/EASEUR_uc_5e-8_nodup.txt")
+kn_eascd_sig<- fread("/path/to/GWAS_SS/IBD/IBD_sign/EASEUR_cd_5e-8_nodup.txt")
+kn_easuc_sig<- fread("/path/to/GWAS_SS/IBD/IBD_sign/EASEUR_uc_5e-8_nodup.txt")
 
-kn_easibd_sig<- fread("/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/EASEUR_ibd_5e-8_nodup.txt")
-kn_easibd_all_sig<- fread("/nobackup/sbcs/lyul1/GWAS_SS/IBD/IBD_sign/kn_easibd_all_sig_5e-8_nodup.txt")
+kn_easibd_sig<- fread("/path/to/GWAS_SS/IBD/IBD_sign/EASEUR_ibd_5e-8_nodup.txt")
+kn_easibd_all_sig<- fread("/path/to/GWAS_SS/IBD/IBD_sign/kn_easibd_all_sig_5e-8_nodup.txt")
 
 ####### read processed meta results #######
 ## EUR ## Allele 1 = EA; Allele 2 = NEA
@@ -206,7 +206,7 @@ wr_tables(sig_easuc, "EASEUR_UC")
 wr_tables(sig_easibd, "EASEUR_IBD")
 
 #### format for clumping ####
-dir<- "/nobackup/sbcs/lyul1/IBD/metal_v2/clumping/input/"
+dir<- "/path/to/IBD/metal_v2/clumping/input/"
 format_dt<- function(sig, trait) {
   col_select<- sig %>% select(, c("CHR","BP","Allele1","REF","SNP","P.value" ))
   colnames(col_select)[3]<- "A1"
@@ -248,9 +248,9 @@ sig_easuc<- read_ex_to_list("EASEUR_UC_5e-08_SNP.xlsx")
 sig_easibd<- read_ex_to_list("EASEUR_IBD_5e-08_SNP.xlsx")
 
 ####### Clumped results #########
-eur<- "/nobackup/sbcs/lyul1/IBD/metal_v2/clumping/output_EUR.meta/"
-eas.eur<- "/nobackup/sbcs/lyul1/IBD/metal_v2/clumping/output_EAS.EURmeta/EURref/"
-eas<- "/nobackup/sbcs/lyul1/IBD/metal_v2/clumping/output_EAS.EURmeta/EASref/"
+eur<- "/path/to/IBD/metal_v2/clumping/output_EUR.meta/"
+eas.eur<- "/path/to/IBD/metal_v2/clumping/output_EAS.EURmeta/EURref/"
+eas<- "/path/to/IBD/metal_v2/clumping/output_EAS.EURmeta/EASref/"
 
 read_data<- function(dir, trait) {
   data<- fread(paste0(dir, trait),fill = T)

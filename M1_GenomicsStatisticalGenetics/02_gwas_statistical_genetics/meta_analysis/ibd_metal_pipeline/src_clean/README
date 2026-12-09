@@ -28,7 +28,7 @@ metal_EAS.sh - shell script for running metal (EASEUR meta)
 metal_EAS_cd.txt, metal_EAS_uc.txt, metal_EAS_ibd.txt are input files for metal_EAS.sh 
 
 
-######### LD clumping for current GWAS meta significant SNPs /nobackup/sbcs/lyul1/IBD/scr_clean/LD_clump_meta/* ###########
+######### LD clumping for current GWAS meta significant SNPs /path/to/IBD/scr_clean/LD_clump_meta/* ###########
 
 clumping_EURref_EURmeta.sh - LD clumping for EUR GWAS meta using 1KG EUR Ref 
 
@@ -38,7 +38,7 @@ clumping_EASref.sh - LD clumping for EUREAS GWAS meta using 1KG EAS Ref
 
 
 
-######### LD clumping for previously reference SNPs /nobackup/sbcs/lyul1/IBD/scr_clean/LD_clump_known_snp/* ###########
+######### LD clumping for previously reference SNPs /path/to/IBD/scr_clean/LD_clump_known_snp/* ###########
 
 clumping_EURgwas.sh - LD clumping for EUR gwas reference list using 1KG EUR Ref 
 

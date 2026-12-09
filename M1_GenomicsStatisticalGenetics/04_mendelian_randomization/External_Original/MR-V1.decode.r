@@ -7,7 +7,7 @@ suppressMessages(library(susieR))
 suppressMessages(library(TwoSampleMR))
 args = commandArgs(trailingOnly=TRUE)
 
-setwd("/ProteinsDrugs/MR/")
+setwd("/path/to/ProteinsDrugs/MR/")
 source("code/MR-support-V1.r")
 
 #############
@@ -17,7 +17,7 @@ source("code/MR-support-V1.r")
 # setwd("MR/")
 #dataset <- "UKB-PPP-European-processed"
 dataset <- "deCODE-SMP"
-reference <- "/1000-Genome/1000G.EUR.ALLSNP.QC.nodups.CHR"
+reference <- "/path/to/1000-Genome/1000G.EUR.ALLSNP.QC.nodups.CHR"
 cancer_list=c("breast","colorectal","lung","ovarian","pancreatic","prostate")
 
 cancer <- cancer_list[as.numeric(args[1])]
@@ -48,7 +48,7 @@ MRCisTrans <- function(ss.phenotype, dataset, reference) {
       	print(i)
       	print(protein)
 
-        ss.protein.0 <- paste0("/data/202403/", dataset, "/", protein) %>% fread(., data.table = FALSE)
+        ss.protein.0 <- paste0("/path/to/data/202403/", dataset, "/", protein) %>% fread(., data.table = FALSE)
         ss.protein.0 <- ss.protein.0[!duplicated(ss.protein.0$SNP), ]
         rownames(ss.protein.0) <- ss.protein.0$SNP
 
