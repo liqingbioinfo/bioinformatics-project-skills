@@ -40,8 +40,8 @@ The four parts run in order. Each part's output is the next part's input.
 
 | I want to… | Go to | Start with | Status |
 | --- | --- | --- | --- |
-| Call germline SNVs, indels and SVs | [`01_variant_calling/`](01_variant_calling/) | `config/sarek_germline.params.yaml` | Template |
-| Call somatic variants (tumor–normal) | [`01_variant_calling/`](01_variant_calling/) | `config/sarek_somatic_pair.params.yaml` | Template |
+| Call germline SNVs, indels and SVs | [`01_variant_calling/`](01_variant_calling/) | §2 "Run nf-core/sarek" | Guide · sarek params templates not yet in the folder |
+| Call somatic variants (tumor–normal) | [`01_variant_calling/`](01_variant_calling/) | §2 "Run nf-core/sarek" | Guide · sarek params templates not yet in the folder |
 | Call rare-disease, long-read, PacBio HiFi or HLA variants; benchmark callers | [`01_variant_calling/`](01_variant_calling/) | §1 "Choose a pipeline" (raredisease, longraredisease, pacvar, hlatyping, variantbenchmarking) | Guide only |
 | QC imputed genotypes and compute PCs | [`02_…/genotype_qc_imputation/`](02_gwas_statistical_genetics/genotype_qc_imputation/) | `run_genotype_qc.sh` | Config-driven · stub-tested |
 | Run a case-control GWAS in a large WGS cohort | [`02_…/association/regenie/`](02_gwas_statistical_genetics/association/regenie/) | `run_regenie_gwas.sh` | Config-driven · dry run |
@@ -57,14 +57,16 @@ The four parts run in order. Each part's output is the next part's input.
 | Test GWAS lead variants against cis/trans QTLs with coloc + SMR/HEIDI | [`03_…/qtl_integration/GWAS_leadvar_coloc_SMR/`](03_annotation_prioritization/qtl_integration/GWAS_leadvar_coloc_SMR/) | `01`…`01d` scripts, one YAML | Config-driven · Expr path tested on synthetic data |
 | Run SMR + HEIDI | [`03_…/qtl_integration/GWAS_leadvar_coloc_SMR/`](03_annotation_prioritization/qtl_integration/GWAS_leadvar_coloc_SMR/) (earlier pQTL scripts: [M6](../M6_TherapeuticTargetsDrugs_EHR/IPTW_EHR_local/lead_variants_proteins/)) | `GWAS_leadvar_run_SMR_HEIDI.sh` | Config-driven · tested with an SMR stand-in |
 | Add gene-level context (DepMap, reported genes) | [`03_…/gene_evidence_databases/`](03_annotation_prioritization/gene_evidence_databases/) | `FunctionalBasic.R` | Utilities |
-| Estimate a causal effect (two-sample MR) | [`04_mendelian_randomization/`](04_mendelian_randomization/) | `run_mr.R` | Config-driven · tested on simulated data (Steiger and FDR additions not yet run) |
-| Run one path start to finish on public data | [`worked_example/chr22_1000G_EUR/`](worked_example/chr22_1000G_EUR/) | `run_example.sh` | Public 1000G EUR chr22 + simulated trait · not yet run |
+| Estimate a causal effect (two-sample MR) | [`04_mendelian_randomization/`](04_mendelian_randomization/) | `run_mr.R` | Config-driven · earlier version tested on simulated data (test script not in the folder); Steiger and FDR additions not yet run |
+| Run a workflow start to finish on public data | [`examples/`](examples/) | — | In development · planned for January 2027 |
 
 **What the status labels mean**
 - **Config-driven:** reads one YAML config. Copy the `*.example.yaml`, replace the `/path/to/...` placeholders, then run.
 - **Tested on synthetic/simulated data**, **stub-tested** or **dry run:** the code path was exercised. No real result was reproduced.
-- **Template:** parameters for an established pipeline (nf-core/sarek 3.12.0), checked against its parameter schema but not run here.
+- **Template:** parameters for an established pipeline (nf-core/sarek 3.12.0), checked against its parameter schema but not run here. In M1 this is `03_…/variant_annotation/config/sarek_annotate.params.yaml`.
+- **Guide:** documented steps and commands for an established pipeline; the parameter files are not in this folder yet.
 - **Guide only:** a documented pipeline choice (version and tools checked on nf-co.re), with no config in this repository.
+- **Not yet run:** written and reviewed, but never executed.
 - **Study-specific:** the original analysis script. Its HPC paths are replaced by `/path/to/...` placeholders (project-relative part kept), so it doesn't run as is. Read it as a record of the method.
 
 No workflow in M1 is claimed to be production-ready.
@@ -75,22 +77,23 @@ No workflow in M1 is claimed to be production-ready.
 M1_GenomicsStatisticalGenetics/
 ├── README.md                        ← you are here
 ├── config/                          YAML convention + yaml_get.py helper for bash workflows
-├── 01_variant_calling/              nf-core pipeline guide; sarek germline & somatic templates
+├── 01_variant_calling/              nf-core pipeline guide (README only; sarek params templates to be added)
 ├── 02_gwas_statistical_genetics/
-│   ├── genotype_qc_imputation/      TOPMed procedure, genotype QC, rsID mapping, liftover
+│   ├── genotype_qc_imputation/      TOPMed procedure, config-driven genotype QC, rsID mapping, liftover, PLINK notes
 │   ├── association/                 regenie/ (WGS case-control GWAS), skat.R
-│   ├── meta_analysis/               IBD METAL meta-analysis and novel-locus selection
+│   ├── meta_analysis/               IBD METAL meta-analysis (Q/I² output), novel-locus selection, run logs
 │   ├── ld_clumping/                 lead-variant selection with reference-panel QC
 │   ├── fine_mapping/                SuSiE-RSS credible sets for lead ± 500 kb loci
-│   └── heritability/ · heterogeneity/ · plots/ · notes/
+│   ├── heterogeneity/               two-study Q/I² for pQTLs (+ tests/)
+│   └── heritability/ · plots/ · notes/   command notes, Manhattan plots, GWAS reference notes
 ├── 03_annotation_prioritization/
 │   ├── variant_annotation/          VEP + gnomAD (sarek annotate) template
 │   ├── proximity_gene_links/        window-based gene links (positional evidence only)
-│   ├── qtl_integration/             GWAS_leadvar_coloc_SMR/ (coloc + SMR/HEIDI)
+│   ├── qtl_integration/             GWAS_leadvar_coloc_SMR/ (coloc + SMR/HEIDI); config/; renv.lock
 │   └── gene_evidence_databases/     DepMap and reported-gene utilities
 ├── 04_mendelian_randomization/      run_mr.R (cis / trans / cis+trans instruments, Steiger, FDR); External_Original/
-├── worked_example/                  chr22_1000G_EUR/: public genotypes → GWAS → clumping → fine-mapping
-└── reference_material/              slides and tutorials
+├── examples/                        end-to-end examples on public data (in development, January 2027)
+└── reference_material/              slides (GWAS tools; MR, coloc and SMR)
 ```
 
 Each part, and each config-driven workflow, has a README covering:
@@ -112,15 +115,14 @@ Rscript GWAS_leadvar_coloc_SMR/01_LeadVariants_Profile_lm_complete.R --config co
 
 # try a tested workflow on simulated data first, e.g.
 bash GWAS_leadvar_coloc_SMR/tests/run_synthetic_test.sh /path/to/plink1.9 /tmp/leadvar_test
-
-# or run the public-data example (GWAS → clumping → fine-mapping, known causal SNPs)
-bash ../../worked_example/chr22_1000G_EUR/run_example.sh
 ```
+
+End-to-end examples on public data are in development (see [`examples/`](examples/)).
 
 **Dependencies by language**
 - **R:** `yaml`, `data.table`, plus `coloc` (colocalization), `susieR` (fine-mapping) or `TwoSampleMR` (MR) where used.
-- **Python 3:** PyYAML.
-- **Command-line tools:** PLINK 1.9/2.0, bcftools, REGENIE, Nextflow.
+- **Python 3:** PyYAML; tensorQTL for QTL mapping in `qtl_integration`.
+- **Command-line tools:** PLINK 1.9/2.0, bcftools, REGENIE, SMR, METAL, Nextflow.
 
 Each README lists exactly what its workflow needs.
 
@@ -153,7 +155,7 @@ Commit `renv.lock`, `.python-version` and the requirements files. Don't commit `
 - **Build, ID and allele checks before combining data.** Each config states one genome build (`BUILD`). Effect alleles are explicit. The coloc and MR harmonization steps remove strand-ambiguous and allele-mismatched SNPs.
 - **QC counts are reported, not hidden.** Examples: SNPs dropped in harmonization, traits skipped for low overlap, lead-variant candidates missing from the LD reference, case and control counts.
 - **Evidence is labelled.** Proximity, colocalization, SMR and MR are reported as separate evidence types, each with its limits. A nearby gene is never presented as the causal gene.
-- **Established tools, pinned versions.** nf-core pipelines are run with `-r <version>`. The MR workflow writes `sessionInfo.txt`. The tool versions used or checked against (PLINK 1.9, SMR 1.3.1, REGENIE v4.1, tensorQTL 1.0.10) are stated in the workflow READMEs.
+- **Established tools, pinned versions.** nf-core pipelines are run with `-r <version>`. The MR and fine-mapping workflows write `sessionInfo.txt`. The tool versions used or checked against (PLINK 1.9, SMR 1.3.1, REGENIE v4.1, tensorQTL 1.0.10) are stated in the workflow READMEs.
 
 ## Contributors
 - **Qing Li:** written by Qing (Leah) Li.
