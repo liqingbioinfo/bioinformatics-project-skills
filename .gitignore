@@ -1,9 +1,54 @@
-*.csv
-*.tsv
+# Modules
+/M3_EpigenomicsRegulatory Genomics/*
+/M4_Single-cellRNAAnalysis/*
+/M5_SpatialTranscriptomicsProteomics/*
+/M6_TherapeuticTargetsDrugs_EHR/*
+/M7_MachineLearningDeepLearnining/*
+!/data/README.md
+
+# Sensitive information
+.env
+.env.*
+/config/local.yaml
+/config/credentials.yaml
+
+# Large bioinformatics files
+*.bam
+*.bai
+*.cram
+*.crai
+*.fastq.gz
+*.fq.gz
+*.vcf
+*.vcf.gz
+*.pgen
+*.pvar
+*.psam
 *.bed
 *.bim
 *.fam
-*.vcf
-*.bigwig
-*.bw
-*.gz
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Workflow intermediate files
+.nextflow/
+.nextflow*
+.snakemake/
+work/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Explicit exception for reviewed, small, entirely synthetic test fixtures.
+# Never put real participant records or credentials here.
+!/tests/fixtures/synthetic/**
