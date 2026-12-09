@@ -1,9 +1,5 @@
 # Modules
-/M3_EpigenomicsRegulatory Genomics/*
-/M4_Single-cellRNAAnalysis/*
-/M5_SpatialTranscriptomicsProteomics/*
-/M6_TherapeuticTargetsDrugs_EHR/*
-/M7_MachineLearningDeepLearnining/*
+/FolderName/*
 !/data/README.md
 
 # Sensitive information
