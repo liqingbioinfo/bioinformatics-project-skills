@@ -1,0 +1,33 @@
+# One shared environment for M1 and M2 (replaces sc_env.yml and spatialanalysis.yml).
+# Create on a login node:  conda env create -f environment.yml   (or: mamba env create -f environment.yml)
+# Versions are the ones pinned in the notebooks' install cells. Not yet tested on the cluster.
+name: spatial-hpc
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - scanpy==1.11.2
+      - squidpy==1.6.5
+      - spatialdata==0.4.0
+      - spatialdata-io==0.3.0
+      - spatialdata-plot
+      - celltypist==1.7.1
+      - geopandas
+      - shapely
+      - igraph==0.11.8
+      - leidenalg==0.10.2
+      - datashader==0.18.2
+      - distributed
+      - harmonypy==0.0.10
+      - scanorama==1.7.4
+      - tangram-sc==1.0.4
+      - plotly==5.24.1
+      - kaleido==0.2.1
+      - pillow
+      - seaborn==0.13.2
+      - gseapy
+      - geosketch
+      - stlearn

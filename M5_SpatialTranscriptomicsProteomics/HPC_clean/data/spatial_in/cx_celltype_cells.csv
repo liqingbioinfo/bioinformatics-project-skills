@@ -1,0 +1,248 @@
+patient_ID,tumorStage,cellType,n_cells
+T1_NANO_021,T1.sm1,B cell,1004
+T1_NANO_021,T1.sm1,CRC,38933
+T1_NANO_021,T1.sm1,MKI67+ lymphocytes,245
+T1_NANO_021,T1.sm1,MMP CAF,281
+T1_NANO_021,T1.sm1,SMC,176
+T1_NANO_021,T1.sm1,T.CD4,20881
+T1_NANO_021,T1.sm1,T.CD8,792
+T1_NANO_021,T1.sm1,T.reg,652
+T1_NANO_021,T1.sm1,endothelial.stalk,1241
+T1_NANO_021,T1.sm1,endothelial.tip,4
+T1_NANO_021,T1.sm1,enteric glial,581
+T1_NANO_021,T1.sm1,macrophage,2505
+T1_NANO_021,T1.sm1,mast cells,147
+T1_NANO_021,T1.sm1,myofibroblast.1,4288
+T1_NANO_021,T1.sm1,myofibroblast.2,28621
+T1_NANO_021,T1.sm1,normal/undefined epithelium,56762
+T1_NANO_021,T1.sm1,oncofetal,1372
+T1_NANO_021,T1.sm1,pericytes,458
+T1_NANO_021,T1.sm1,plasma,4430
+T1_NANO_021,T1.sm1,stromal.1,1450
+T1_NANO_021,T1.sm1,telocyte,1947
+T1_NANO_021,T1.sm1,trophocyte,558
+T1_NANO_021,T1.sm1,trophocyte-like CAF,756
+T1_NANO_022,T1.sm1,B cell,478
+T1_NANO_022,T1.sm1,CRC,15851
+T1_NANO_022,T1.sm1,MKI67+ lymphocytes,159
+T1_NANO_022,T1.sm1,MMP CAF,132
+T1_NANO_022,T1.sm1,SMC,213
+T1_NANO_022,T1.sm1,T.CD4,18724
+T1_NANO_022,T1.sm1,T.CD8,1020
+T1_NANO_022,T1.sm1,T.reg,574
+T1_NANO_022,T1.sm1,endothelial.stalk,1014
+T1_NANO_022,T1.sm1,endothelial.tip,1
+T1_NANO_022,T1.sm1,enteric glial,810
+T1_NANO_022,T1.sm1,macrophage,2019
+T1_NANO_022,T1.sm1,mast cells,153
+T1_NANO_022,T1.sm1,myofibroblast.1,2866
+T1_NANO_022,T1.sm1,myofibroblast.2,23377
+T1_NANO_022,T1.sm1,normal/undefined epithelium,17699
+T1_NANO_022,T1.sm1,pericytes,137
+T1_NANO_022,T1.sm1,plasma,4844
+T1_NANO_022,T1.sm1,stromal.1,1631
+T1_NANO_022,T1.sm1,telocyte,770
+T1_NANO_022,T1.sm1,trophocyte,68
+T1_NANO_022,T1.sm1,trophocyte-like CAF,188
+T1_NANO_023,T1.sm3,B cell,403
+T1_NANO_023,T1.sm3,CRC,33314
+T1_NANO_023,T1.sm3,MKI67+ lymphocytes,284
+T1_NANO_023,T1.sm3,MMP CAF,702
+T1_NANO_023,T1.sm3,SMC,56
+T1_NANO_023,T1.sm3,T.CD4,37829
+T1_NANO_023,T1.sm3,T.CD8,3321
+T1_NANO_023,T1.sm3,T.reg,1466
+T1_NANO_023,T1.sm3,endothelial.stalk,2407
+T1_NANO_023,T1.sm3,enteric glial,1740
+T1_NANO_023,T1.sm3,macrophage,2790
+T1_NANO_023,T1.sm3,mast cells,295
+T1_NANO_023,T1.sm3,myofibroblast.1,6249
+T1_NANO_023,T1.sm3,myofibroblast.2,27995
+T1_NANO_023,T1.sm3,normal/undefined epithelium,1863
+T1_NANO_023,T1.sm3,oncofetal,2024
+T1_NANO_023,T1.sm3,pericytes,2646
+T1_NANO_023,T1.sm3,plasma,13093
+T1_NANO_023,T1.sm3,stromal.1,1463
+T1_NANO_023,T1.sm3,telocyte,688
+T1_NANO_023,T1.sm3,trophocyte,107
+T1_NANO_023,T1.sm3,trophocyte-like CAF,2859
+T1_NANO_024,T1.sm1,B cell,341
+T1_NANO_024,T1.sm1,CRC,32088
+T1_NANO_024,T1.sm1,MKI67+ lymphocytes,167
+T1_NANO_024,T1.sm1,MMP CAF,489
+T1_NANO_024,T1.sm1,SMC,121
+T1_NANO_024,T1.sm1,T.CD4,9591
+T1_NANO_024,T1.sm1,T.CD8,533
+T1_NANO_024,T1.sm1,T.reg,667
+T1_NANO_024,T1.sm1,endothelial.stalk,1738
+T1_NANO_024,T1.sm1,endothelial.tip,67
+T1_NANO_024,T1.sm1,enteric glial,502
+T1_NANO_024,T1.sm1,macrophage,1423
+T1_NANO_024,T1.sm1,mast cells,119
+T1_NANO_024,T1.sm1,myofibroblast.1,7174
+T1_NANO_024,T1.sm1,myofibroblast.2,15221
+T1_NANO_024,T1.sm1,oncofetal,467
+T1_NANO_024,T1.sm1,pericytes,822
+T1_NANO_024,T1.sm1,plasma,2019
+T1_NANO_024,T1.sm1,stromal.1,728
+T1_NANO_024,T1.sm1,telocyte,1186
+T1_NANO_024,T1.sm1,telocyte-like CAF,19
+T1_NANO_024,T1.sm1,trophocyte,229
+T1_NANO_024,T1.sm1,trophocyte-like CAF,561
+T1_NANO_025,T1.sm1,B cell,342
+T1_NANO_025,T1.sm1,CRC,40058
+T1_NANO_025,T1.sm1,MKI67+ lymphocytes,257
+T1_NANO_025,T1.sm1,MMP CAF,212
+T1_NANO_025,T1.sm1,SMC,247
+T1_NANO_025,T1.sm1,T.CD4,5190
+T1_NANO_025,T1.sm1,T.CD8,635
+T1_NANO_025,T1.sm1,T.reg,290
+T1_NANO_025,T1.sm1,endothelial.stalk,1696
+T1_NANO_025,T1.sm1,endothelial.tip,28
+T1_NANO_025,T1.sm1,enteric glial,365
+T1_NANO_025,T1.sm1,macrophage,2077
+T1_NANO_025,T1.sm1,mast cells,128
+T1_NANO_025,T1.sm1,myofibroblast.1,6093
+T1_NANO_025,T1.sm1,myofibroblast.2,5350
+T1_NANO_025,T1.sm1,normal/undefined epithelium,6816
+T1_NANO_025,T1.sm1,oncofetal,2893
+T1_NANO_025,T1.sm1,pericytes,1049
+T1_NANO_025,T1.sm1,plasma,1899
+T1_NANO_025,T1.sm1,stromal.1,687
+T1_NANO_025,T1.sm1,telocyte,1042
+T1_NANO_025,T1.sm1,trophocyte,133
+T1_NANO_025,T1.sm1,trophocyte-like CAF,1350
+T1_NANO_026,im,B cell,4749
+T1_NANO_026,im,CRC,47379
+T1_NANO_026,im,MKI67+ lymphocytes,775
+T1_NANO_026,im,MMP CAF,16
+T1_NANO_026,im,SMC,151
+T1_NANO_026,im,T.CD4,16115
+T1_NANO_026,im,T.CD8,1377
+T1_NANO_026,im,T.reg,1036
+T1_NANO_026,im,endothelial.stalk,1046
+T1_NANO_026,im,endothelial.tip,26
+T1_NANO_026,im,enteric glial,309
+T1_NANO_026,im,macrophage,3359
+T1_NANO_026,im,mast cells,104
+T1_NANO_026,im,myofibroblast.1,1979
+T1_NANO_026,im,myofibroblast.2,7503
+T1_NANO_026,im,oncofetal,1381
+T1_NANO_026,im,pericytes,296
+T1_NANO_026,im,plasma,8497
+T1_NANO_026,im,stromal.1,535
+T1_NANO_026,im,telocyte,627
+T1_NANO_026,im,trophocyte,127
+T1_NANO_026,im,trophocyte-like CAF,105
+T1_NANO_027,T1.sm3,B cell,1126
+T1_NANO_027,T1.sm3,CRC,70474
+T1_NANO_027,T1.sm3,MKI67+ lymphocytes,522
+T1_NANO_027,T1.sm3,MMP CAF,147
+T1_NANO_027,T1.sm3,SMC,805
+T1_NANO_027,T1.sm3,T.CD4,14787
+T1_NANO_027,T1.sm3,T.CD8,1821
+T1_NANO_027,T1.sm3,T.reg,977
+T1_NANO_027,T1.sm3,endothelial.stalk,2340
+T1_NANO_027,T1.sm3,endothelial.tip,47
+T1_NANO_027,T1.sm3,enteric glial,144
+T1_NANO_027,T1.sm3,macrophage,7968
+T1_NANO_027,T1.sm3,mast cells,181
+T1_NANO_027,T1.sm3,myofibroblast.1,22680
+T1_NANO_027,T1.sm3,myofibroblast.2,3944
+T1_NANO_027,T1.sm3,normal/undefined epithelium,1477
+T1_NANO_027,T1.sm3,oncofetal,1619
+T1_NANO_027,T1.sm3,pericytes,4092
+T1_NANO_027,T1.sm3,plasma,2178
+T1_NANO_027,T1.sm3,stromal.1,791
+T1_NANO_027,T1.sm3,telocyte,2858
+T1_NANO_027,T1.sm3,telocyte-like CAF,2
+T1_NANO_027,T1.sm3,trophocyte,404
+T1_NANO_027,T1.sm3,trophocyte-like CAF,7911
+T1_NANO_028,T1.sm3,B cell,315
+T1_NANO_028,T1.sm3,CRC,33674
+T1_NANO_028,T1.sm3,MKI67+ lymphocytes,493
+T1_NANO_028,T1.sm3,MMP CAF,2795
+T1_NANO_028,T1.sm3,SMC,151
+T1_NANO_028,T1.sm3,T.CD4,14253
+T1_NANO_028,T1.sm3,T.CD8,748
+T1_NANO_028,T1.sm3,T.reg,610
+T1_NANO_028,T1.sm3,endothelial.stalk,1599
+T1_NANO_028,T1.sm3,endothelial.tip,52
+T1_NANO_028,T1.sm3,enteric glial,63
+T1_NANO_028,T1.sm3,macrophage,5817
+T1_NANO_028,T1.sm3,mast cells,147
+T1_NANO_028,T1.sm3,myofibroblast.1,17038
+T1_NANO_028,T1.sm3,myofibroblast.2,2414
+T1_NANO_028,T1.sm3,oncofetal,5337
+T1_NANO_028,T1.sm3,pericytes,4866
+T1_NANO_028,T1.sm3,plasma,586
+T1_NANO_028,T1.sm3,stromal.1,208
+T1_NANO_028,T1.sm3,telocyte,313
+T1_NANO_028,T1.sm3,telocyte-like CAF,25
+T1_NANO_028,T1.sm3,trophocyte,372
+T1_NANO_028,T1.sm3,trophocyte-like CAF,4817
+T1_NANO_029,T1.sm1,B cell,258
+T1_NANO_029,T1.sm1,CRC,35732
+T1_NANO_029,T1.sm1,MKI67+ lymphocytes,614
+T1_NANO_029,T1.sm1,MMP CAF,61
+T1_NANO_029,T1.sm1,SMC,1042
+T1_NANO_029,T1.sm1,T.CD4,23485
+T1_NANO_029,T1.sm1,T.CD8,409
+T1_NANO_029,T1.sm1,T.reg,241
+T1_NANO_029,T1.sm1,endothelial.stalk,1080
+T1_NANO_029,T1.sm1,endothelial.tip,4
+T1_NANO_029,T1.sm1,enteric glial,76
+T1_NANO_029,T1.sm1,macrophage,1258
+T1_NANO_029,T1.sm1,mast cells,151
+T1_NANO_029,T1.sm1,myofibroblast.1,28998
+T1_NANO_029,T1.sm1,myofibroblast.2,5996
+T1_NANO_029,T1.sm1,oncofetal,834
+T1_NANO_029,T1.sm1,pericytes,5015
+T1_NANO_029,T1.sm1,plasma,338
+T1_NANO_029,T1.sm1,stromal.1,279
+T1_NANO_029,T1.sm1,telocyte,1793
+T1_NANO_029,T1.sm1,telocyte-like CAF,35
+T1_NANO_029,T1.sm1,trophocyte,292
+T1_NANO_029,T1.sm1,trophocyte-like CAF,1609
+T1_NANO_030,im,B cell,2076
+T1_NANO_030,im,CRC,30190
+T1_NANO_030,im,MKI67+ lymphocytes,224
+T1_NANO_030,im,MMP CAF,2
+T1_NANO_030,im,SMC,166
+T1_NANO_030,im,T.CD4,36388
+T1_NANO_030,im,T.CD8,830
+T1_NANO_030,im,T.reg,287
+T1_NANO_030,im,endothelial.stalk,469
+T1_NANO_030,im,enteric glial,23
+T1_NANO_030,im,macrophage,720
+T1_NANO_030,im,mast cells,115
+T1_NANO_030,im,myofibroblast.1,30293
+T1_NANO_030,im,myofibroblast.2,6218
+T1_NANO_030,im,normal/undefined epithelium,6954
+T1_NANO_030,im,pericytes,227
+T1_NANO_030,im,plasma,1570
+T1_NANO_030,im,stromal.1,494
+T1_NANO_030,im,telocyte,1062
+T1_NANO_030,im,telocyte-like CAF,2
+T1_NANO_030,im,trophocyte,298
+T1_NANO_030,im,trophocyte-like CAF,38
+T1_NANO_031,im,B cell,3129
+T1_NANO_031,im,CRC,23618
+T1_NANO_031,im,MKI67+ lymphocytes,170
+T1_NANO_031,im,SMC,17
+T1_NANO_031,im,T.CD4,48766
+T1_NANO_031,im,T.CD8,1448
+T1_NANO_031,im,T.reg,778
+T1_NANO_031,im,endothelial.stalk,377
+T1_NANO_031,im,enteric glial,36
+T1_NANO_031,im,macrophage,665
+T1_NANO_031,im,mast cells,122
+T1_NANO_031,im,myofibroblast.1,22473
+T1_NANO_031,im,myofibroblast.2,8653
+T1_NANO_031,im,normal/undefined epithelium,14537
+T1_NANO_031,im,pericytes,46
+T1_NANO_031,im,plasma,1164
+T1_NANO_031,im,stromal.1,224
+T1_NANO_031,im,telocyte,18
+T1_NANO_031,im,trophocyte,138
+T1_NANO_031,im,trophocyte-like CAF,7

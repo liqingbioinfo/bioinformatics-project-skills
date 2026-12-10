@@ -1,0 +1,27 @@
+patient_ID	tumorStage	cellTypeEpithelium	n
+T1_NANO_021	T1.sm1	CRC	38933
+T1_NANO_021	T1.sm1	normal/undefined epithelium	56762
+T1_NANO_021	T1.sm1	oncofetal	1372
+T1_NANO_022	T1.sm1	CRC	15851
+T1_NANO_022	T1.sm1	normal/undefined epithelium	17699
+T1_NANO_023	T1.sm3	CRC	33314
+T1_NANO_023	T1.sm3	normal/undefined epithelium	1863
+T1_NANO_023	T1.sm3	oncofetal	2024
+T1_NANO_024	T1.sm1	CRC	32088
+T1_NANO_024	T1.sm1	oncofetal	467
+T1_NANO_025	T1.sm1	CRC	40058
+T1_NANO_025	T1.sm1	normal/undefined epithelium	6816
+T1_NANO_025	T1.sm1	oncofetal	2893
+T1_NANO_026	im	CRC	47379
+T1_NANO_026	im	oncofetal	1381
+T1_NANO_027	T1.sm3	CRC	70474
+T1_NANO_027	T1.sm3	normal/undefined epithelium	1477
+T1_NANO_027	T1.sm3	oncofetal	1619
+T1_NANO_028	T1.sm3	CRC	33674
+T1_NANO_028	T1.sm3	oncofetal	5337
+T1_NANO_029	T1.sm1	CRC	35732
+T1_NANO_029	T1.sm1	oncofetal	834
+T1_NANO_030	im	CRC	30190
+T1_NANO_030	im	normal/undefined epithelium	6954
+T1_NANO_031	im	CRC	23618
+T1_NANO_031	im	normal/undefined epithelium	14537
