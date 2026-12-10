@@ -1,4 +1,0 @@
-phenotype	color
-Absorptive cells	#cc8de2
-Stem	#99b2d6
-Goblet	#3869af

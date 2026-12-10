@@ -1,9 +1,0 @@
-wget -q http://hgdownload.cse.ucsc.edu/goldenPath/hg38/database/cytoBand.txt.gz
-gunzip cytoBand.txt.gz
-mv cytoBand.txt.gz cytoBand_hg38.txt
-
-wget -q http://hgdownload.cse.ucsc.edu/goldenPath/hg19/database/cytoBand.txt.gz
-gunzip cytoBand.txt.gz
-mv cytoBand.txt.gz cytoBand_hg19.txt
-
-https://ritchielab.org/software/phenogram-downloads

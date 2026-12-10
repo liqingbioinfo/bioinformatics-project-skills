@@ -1,3 +1,0 @@
-phenotype	color
-Novel	blue
-Reported	#F2CA19
