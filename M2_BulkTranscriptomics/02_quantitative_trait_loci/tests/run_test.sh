@@ -1,13 +1,16 @@
 #!/usr/bin/env bash
 # End-to-end test of stages 1-6 on synthetic data (PCA hidden factors; no peertool needed).
-#   bash tests/run_test.sh [work_dir]          needs: python3 with pandas, numpy, scipy, pyyaml,
+#   bash tests/run_test.sh [work_dir]          needs: .venv from setup_env.sh (else python3) with pandas, numpy, scipy, pyyaml,
 #                                              tensorqtl (+ torch, Pgenlib); plink2 on PATH
 # Checks: both position routes (GTF TSS, positions file) run end to end; the cis permutation pass finds
 # the simulated cis-QTLs and their top variant is the simulated causal variant for most of them.
 set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 WORK="${1:-$(mktemp -d)}"
-PY="${PYTHON:-python3}"
+if [ -n "${PYTHON:-}" ]; then PY="$PYTHON"
+elif [ -x "$HERE/.venv/bin/python" ]; then PY="$HERE/.venv/bin/python"   # environment from setup_env.sh
+else PY=python3; fi
+command -v plink2 >/dev/null || { echo "plink2 not on PATH (module load plink2, or add it to PATH)"; exit 1; }
 "$PY" "$HERE/tests/make_synthetic_data.py" "$WORK"
 for c in 21 22; do
   plink2 --vcf "$WORK/genotypes/chr$c.vcf" --make-pgen --out "$WORK/genotypes/chr$c" > /dev/null
