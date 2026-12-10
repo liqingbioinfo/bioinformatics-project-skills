@@ -37,22 +37,31 @@ from qtl_common import banner, die, ensure_dir, get, input_path, load_config, pa
 
 
 def read_gtf_genes(path):
+    """Gene TSS table. Uses 'gene' lines; if the GTF has none (some collapsed gene models), the gene span
+    is taken from its transcript/exon lines."""
     opener = gzip.open if path.endswith(".gz") else open
-    rows = []
     rid, rname = re.compile(r'gene_id "([^"]+)"'), re.compile(r'gene_name "([^"]+)"')
+    rows, span = [], {}
     with opener(path, "rt") as fh:
         for line in fh:
             if line.startswith("#"):
                 continue
             f = line.rstrip("\n").split("\t")
-            if len(f) < 9 or f[2] != "gene":
+            if len(f) < 9 or f[2] not in ("gene", "transcript", "exon"):
                 continue
             gid, gname = rid.search(f[8]), rname.search(f[8])
             if not gid:
                 continue
             start, end = int(f[3]), int(f[4])
-            rows.append((gid.group(1), gname.group(1) if gname else None, f[0],
-                         start if f[6] == "+" else end))
+            if f[2] == "gene":
+                rows.append((gid.group(1), gname.group(1) if gname else None, f[0],
+                             start if f[6] == "+" else end))
+            else:
+                a = span.setdefault(gid.group(1), [gname.group(1) if gname else None, f[0], f[6], start, end])
+                a[3], a[4] = min(a[3], start), max(a[4], end)
+    if not rows and span:
+        print("  GTF    : no 'gene' lines; using the span of each gene's transcript/exon lines")
+        rows = [(g, a[0], a[1], a[3] if a[2] == "+" else a[4]) for g, a in span.items()]
     g = pd.DataFrame(rows, columns=["gene_id", "gene_name", "chr", "tss"])
     print(f"  GTF    : {len(g)} genes")
     return g

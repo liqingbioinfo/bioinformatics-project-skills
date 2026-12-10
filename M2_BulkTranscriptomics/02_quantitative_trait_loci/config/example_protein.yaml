@@ -52,7 +52,7 @@ FILTER_IMPUTE:
 # ---- stage 5 -------------------------------------------------------------------------------------
 FEATURE_POSITIONS:
   source: gtf_tss                    # gtf_tss (gene-level features) | file (features with coordinates)
-  gtf: /path/to/gencode.v39.annotation.gtf.gz   # gtf_tss
+  gtf: /data/l2_bioinfo1/liq17/LQ_references/gencode/gencode.v47.genes.collapsed.stranded.gtf   # gtf_tss
   feature_map_file: null             # gtf_tss, optional: translate feature IDs (e.g. UniProt -> gene)
   feature_map_from: null
   feature_map_to: null
