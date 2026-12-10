@@ -27,15 +27,16 @@ Everything reads one YAML: [`config/pwas.example.yaml`](config/pwas.example.yaml
 
 ```bash
 # 1. Make the 02 outputs: in ../02_quantitative_trait_loci run  bash hpc_run.sh example
-#    (stages 1-6; this workflow only needs the stage-3 residuals under results/Example_protein_N107/3_residuals/)
-# 2. Here: create the R environment once (see "Environment"), copy the config, set gene_annot_file
-#    (and, for stage 4, spredixcan + gwas)
-module load r && Rscript setup_renv.R
-cp config/pwas.example.yaml config/pwas.yaml
-bash run_pwas.sh config/pwas.yaml --dry-run      # checks the 02 residuals, GTF and every stage-2 input (the .traw from stage 1 is reported missing until it exists)
-bash run_pwas.sh config/pwas.yaml --to 3         # 1 genotype export, 2 models per chromosome, 3 model DB
-bash run_pwas.sh config/pwas.yaml --from 4       # 4 S-PrediXcan, once the GWAS files and MetaXcan are set
+#    (this workflow needs its stage-3 residuals: results/Example_protein_N107/3_residuals/)
+# 2. Here, on the HPC login node (plink2 on PATH):
+bash hpc_run.sh                  # first time: copies config/pwas.yaml and stops; set gene_annot_file in it, rerun
+bash hpc_run.sh                  # creates the renv library (once), then stages 1-3: .traw export, models, model DB
+bash hpc_run.sh --from 4         # stage 4, S-PrediXcan, once the GWAS files and MetaXcan are set in the config
+bash hpc_run.sh --dry-run        # input check only (the .traw is reported missing until stage 1 has run)
 ```
+
+`hpc_run.sh` is the one-step wrapper (modules, renv, plink2 check, then `run_pwas.sh`). The same steps by hand:
+`module load r; Rscript setup_renv.R; cp config/pwas.example.yaml config/pwas.yaml; bash run_pwas.sh config/pwas.yaml --to 3`.
 
 `run_pwas.sh` runs the stages in order, stops if the 02 residuals are missing, and accepts `--from`, `--to` and
 `--chrom` (one chromosome, for a SLURM array). The stage scripts can still be run one by one:
