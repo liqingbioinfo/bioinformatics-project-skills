@@ -1,14 +1,14 @@
 # Bioinformatics Project Skills
 
-A public archive of bioinformatics expertise developed through day-to-day molecular data analysis and research projects. It brings together workflows, scripts, standard operating procedures, and methods notes so that useful practices from one project can be carried into the next.
+A collection of bioinformatics workflows, scripts, standard operating procedures (SOPs), and methods notes drawn from my research projects. I use this repository to document approaches I can reuse across projects and share with collaborators.
 
-I use molecular profiles, real-world data such as electronic health records (EHRs), and computational modeling to study disease mechanisms. The archive documents how I structure those analyses, check their results, and make the work easier to reproduce and build on.
+My research combines molecular profiling, computational modeling, and real-world data, including electronic health records (EHRs), to study disease mechanisms. The resources here show how I organize analyses, check results, and document the steps needed to reproduce them.
 
 ## From analysis to publication
 
-A strong paper needs a novel contribution, a clear account of how its findings connect, and evidence that holds up under scrutiny. Two practices help bioinformatics support that standard: **well-structured analytical workflows** and **reproducibility**. A workflow should make it possible to trace a result back to its inputs, understand the choices behind it, and rerun the analysis under documented conditions.
+I document inputs, software versions, parameters, and outputs as the work progresses. This makes it easier to trace a figure or table back to the analysis that produced it, rerun key steps, and prepare code and data availability statements for publication.
 
-The aim is to make future projects faster to start and easier to review. Documenting inputs, parameters, software, and outputs as the work progresses also makes it easier to prepare code and data availability statements for publication and explain how readers can access the underlying materials.
+I’m actively reorganizing the repository and testing selected scripts.
 
 ## Initial public release · December 9, 2026
 
