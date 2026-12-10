@@ -4,7 +4,7 @@
 
 COHORT: Example_protein_N107          # used in every output file name
 BUILD: hg38                          # genotype, GTF and positions must share it
-CHROMS: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+CHROMS: [22]                         # the bundled example genotypes contain chromosome 22 only
 # PATH_REMAP: {/cluster/prefix/: /local/prefix/}   # optional: run the same config on another machine
 
 # ---- stage 1 -------------------------------------------------------------------------------------
@@ -62,7 +62,7 @@ FEATURE_POSITIONS:
 
 # ---- stage 6 -------------------------------------------------------------------------------------
 QTL:
-  genotype_perchr: /path/to/genotypes/chr{chrom}   # PLINK 2 pgen/pvar/psam prefix per chromosome
+  genotype_perchr: examples/Example.chr{chrom}.rs.hg38   # PLINK 2 pgen/pvar/psam prefix per chromosome
   cis:
     window: 1000000                  # +/- around the TSS (or the feature interval)
     maf_threshold: 0.01

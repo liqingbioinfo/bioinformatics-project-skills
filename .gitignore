@@ -17,12 +17,11 @@
 *.fq.gz
 *.vcf
 *.vcf.gz
-*.pgen
-*.pvar
-*.psam
 *.bed
 *.bim
 *.fam
+*.gtf
+*.gff
 
 # Python
 __pycache__/

@@ -2,7 +2,7 @@
 # Run the QTL tutorial on an HPC login or compute node (Compute Canada-style stack; plink2 on PATH).
 #   bash hpc_run.sh toy                      # synthetic end-to-end test, ends with PASS
 #   bash hpc_run.sh example [--dry-run]     # QTLs on examples/Example_protein_N107*.csv (config/example_protein.yaml;
-#                                            # set its gtf and genotype_perchr first)
+#                                            # set its gtf first; genotypes: examples/Example.chr22.*)
 #   bash hpc_run.sh run config/my_cohort.yaml [--dry-run]
 #                                            # stages 1-5, then cis mapping per chromosome + cis_fdr, on your own data
 # "run" needs: genotypes as PLINK 2 files per chromosome, a phenotype matrix, covariates and a GTF or
@@ -21,8 +21,8 @@ PY="$PWD/.venv/bin/python"
 
 if [ "$MODE" = example ]; then            # same as: run config/example_protein.yaml
   CFG=config/example_protein.yaml
-  if grep -Eq '^\s*(gtf|genotype_perchr):\s*/path/to' "$CFG"; then
-    echo "Edit $CFG first: set FEATURE_POSITIONS.gtf and QTL.genotype_perchr (the donors' PLINK 2 files, IDs as in the CSV)."; exit 1
+  if grep -Eq '^\s*gtf:\s*/path/to' "$CFG"; then
+    echo "Edit $CFG first: set FEATURE_POSITIONS.gtf (hg38 GENCODE GTF)."; exit 1
   fi
   set -- run "$CFG" "${2:-}"; MODE=run
 fi
