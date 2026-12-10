@@ -1,0 +1,41 @@
+# nf-core/rnasplice 2.0.1 parameters: differential splicing between conditions, starting from the
+# nf-core/rnaseq genome BAMs (no re-alignment).
+# Run:
+#   nextflow run nf-core/rnasplice -r 2.0.1 -profile singularity -params-file config/rnasplice.params.yaml \
+#       -c /path/to/institution.config -resume
+# Parameter names checked against https://nf-co.re/rnasplice/2.0.1/parameters/ and docs/usage (2026-12).
+# Not run from this file. Paths are placeholders.
+
+input: /path/to/rnasplice_samplesheet.csv   # see ../README.md for the columns of each source
+contrasts: /path/to/contrastsheet.csv       # contrast,treatment,control
+outdir: /path/to/results/rnasplice
+
+# Same reference as the nf-core/rnaseq run.
+fasta: /path/to/ref/Homo_sapiens.GRCh38.dna.primary_assembly.fa.gz
+gtf: /path/to/ref/Homo_sapiens.GRCh38.114.gtf.gz
+gencode: false
+
+# Input source. What each source can run (docs/usage):
+#   genome_bam        -> rmats, dexseq_exon, edger_exon (+ leafcutter)
+#   transcriptome_bam -> dexseq_dtu, suppa  (needs genome_bam and transcriptome_bam columns)
+#   salmon_results    -> dexseq_dtu, suppa  (rnaseq star_salmon/<sample>/ folders)
+source: genome_bam
+aligner: star_salmon
+
+# Event- and exon-level analyses from the genome BAMs
+rmats: true
+rmats_read_len: 150          # MUST equal the read length (default 40); check with samtools stats or FastQC
+rmats_novel_splice_site: false
+dexseq_exon: true
+edger_exon: true
+leafcutter: false            # intron-cluster usage; also the usual phenotype for splicing QTLs
+
+# Transcript-level analyses are not available from genome_bam: switch off here, run a second time
+# with source: transcriptome_bam or salmon_results to get them.
+dexseq_dtu: false
+suppa: false
+isoformswitchanalyzer: false
+
+# Sashimi plots (MISO): read length must match the data
+sashimi_plot: false
+miso_read_len: 150

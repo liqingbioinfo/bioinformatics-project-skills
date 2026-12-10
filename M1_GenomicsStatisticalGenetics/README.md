@@ -70,27 +70,6 @@ Each part, and each config-driven workflow, has a README covering:
 
 Smaller folders (`heritability/`, `heterogeneity/`, `plots/`, `notes/`) are described in their part's README.
 
-## Quick start
-
-```bash
-cd M1_GenomicsStatisticalGenetics/03_annotation_prioritization/qtl_integration
-cp config/leadvar_coloc_smr.example.yaml config/my_project.yaml       # edit paths, sample sizes, thresholds
-Rscript GWAS_leadvar_coloc_SMR/01_LeadVariants_Profile_lm_complete.R --config config/my_project.yaml --analysis Expr --cohort ALL
-# ... steps 01b to 01d: see GWAS_leadvar_coloc_SMR/README.md
-
-# try a tested workflow on simulated data first, e.g.
-bash GWAS_leadvar_coloc_SMR/tests/run_synthetic_test.sh /path/to/plink1.9 /tmp/leadvar_test
-```
-
-End-to-end examples on public data are in development (see [`examples/`](examples/)).
-
-**Dependencies by language**
-- **R:** `yaml`, `data.table`, plus `coloc` (colocalization), `susieR` (fine-mapping) or `TwoSampleMR` (MR) where used.
-- **Python 3:** PyYAML; tensorQTL for QTL mapping in `qtl_integration`.
-- **Command-line tools:** PLINK 1.9/2.0, bcftools, REGENIE, SMR, METAL, Nextflow.
-
-Each README lists exactly what its workflow needs.
-
 ## Analysis environments: one per project
 
 The parts of M1 use different tools (Nextflow pipelines, PLINK and REGENIE, R packages for coloc or MR, tensorQTL in Python). A single environment for 01–04 would pin conflicting versions, so **each analysis project gets its own environment**, created from that project's lock file:
@@ -121,7 +100,3 @@ Commit `renv.lock`, `.python-version` and the requirements files. Don't commit `
 - **QC counts are reported, not hidden.** Examples: SNPs dropped in harmonization, traits skipped for low overlap, lead-variant candidates missing from the LD reference, case and control counts.
 - **Evidence is labelled.** Proximity, colocalization, SMR and MR are reported as separate evidence types, each with its limits. A nearby gene is never presented as the causal gene.
 - **Established tools, pinned versions.** nf-core pipelines are run with `-r <version>`. The MR and fine-mapping workflows write `sessionInfo.txt`. The tool versions used or checked against (PLINK 1.9, SMR 1.3.1, REGENIE v4.1, tensorQTL 1.0.10) are stated in the workflow READMEs.
-
-## Contributors
-- **Qing Li:** written by Qing (Leah) Li.
-- **Co-developed:** developed with members of [Dr. Xingyi Guo's lab](https://www.guoxlab.org/).

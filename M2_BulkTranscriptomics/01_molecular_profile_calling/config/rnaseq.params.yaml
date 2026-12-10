@@ -1,0 +1,22 @@
+# nf-core/rnaseq 3.28.0 parameters: FASTQ -> STAR alignment -> Salmon quantification, genome BAMs kept
+# for splicing (nf-core/rnasplice) and APA (../APA/).
+# Run:
+#   nextflow run nf-core/rnaseq -r 3.28.0 -profile singularity -params-file config/rnaseq.params.yaml \
+#       -c /path/to/institution.config -resume
+# Parameter names checked against https://nf-co.re/rnaseq/3.28.0/parameters/ (2026-12). Not run from
+# this file. Resources and cluster settings go in -c, not here. Paths are placeholders.
+
+input: /path/to/samplesheet.csv        # sample,fastq_1,fastq_2,strandedness (auto | forward | reverse | unstranded)
+outdir: /path/to/results/rnaseq
+
+# Reference: one build and one GTF for rnaseq, rnasplice and APA (DaPars2 builds its 3'UTR annotation
+# from the same GTF).
+fasta: /path/to/ref/Homo_sapiens.GRCh38.dna.primary_assembly.fa.gz
+gtf: /path/to/ref/Homo_sapiens.GRCh38.114.gtf.gz
+gencode: false                         # true for GENCODE GTFs (gene_type attributes, versioned IDs)
+save_reference: true                   # keep the STAR / Salmon indices and reuse them (star_index, salmon_index)
+
+aligner: star_salmon                   # genome BAM + Salmon counts; needed by rnasplice and APA
+save_align_intermeds: true             # also writes <sample>.Aligned.toTranscriptome.out.bam and
+                                       # samplesheets/samplesheet_with_bams.csv (rnasplice transcriptome_bam source)
+skip_markduplicates: false             # duplicates are marked, not removed; markdup.sorted.bam is the APA input

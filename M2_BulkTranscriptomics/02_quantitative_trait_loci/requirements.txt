@@ -1,0 +1,15 @@
+# Python packages for the QTL tutorial (stages 1-6). Tested 2026-12 with Python 3.13.18 on Linux x86_64 (CPU).
+# Top-level packages, for reading. setup_env.sh installs the exact tested set from requirements.lock.
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.14.1
+PyYAML==6.0.4
+statsmodels==0.15.0
+scikit-learn==1.10.0          # only for FILTER_IMPUTE.method: knn
+tensorqtl==1.0.10
+pgenlib==0.95.2
+pandas-plink==2.3.2           # declares numpy<2, but imports and runs with numpy 2.2 (tested); pip prints a warning
+pyarrow==26.0.1
+# torch: install the build for your node. CPU-only (works everywhere, as tested):
+#   pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+# GPU node: pick the CUDA build matching the cluster driver (https://pytorch.org/get-started/locally/).
