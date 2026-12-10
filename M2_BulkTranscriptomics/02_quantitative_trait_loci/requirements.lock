@@ -1,4 +1,4 @@
-# Full tested environment (Python 3.13.18, Linux x86_64, CPU), frozen 2026-12.
+# Full tested environment (Linux x86_64, CPU), frozen 2026-12 on Python 3.13.18; also tested on 3.12.4.
 # Installed by setup_env.sh with --no-deps: pandas-plink declares numpy<2 but works with numpy 2.2 (tested).
 # torch is installed separately (CPU or CUDA build); see setup_env.sh.
 annotated-types==0.8.0

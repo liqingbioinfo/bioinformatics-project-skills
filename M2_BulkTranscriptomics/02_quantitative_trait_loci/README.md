@@ -28,7 +28,8 @@ genotypes (pgen) ─► 6 tensorQTL: cis nominal · cis permutation (FDR) · tra
 
 ```bash
 git clone <your repository URL> && cd <repo>/M2_BulkTranscriptomics/02_quantitative_trait_loci
-bash setup_env.sh                       # pyenv + .venv with the tested packages (see "Environment")
+module load python/3.12.4 arrow         # Compute Canada stack; elsewhere any Python >= 3.10
+bash setup_env.sh                       # creates .venv with the tested packages (see "Environment")
 source .venv/bin/activate
 module load plink2                      # or any plink2 on PATH (module name varies by cluster)
 bash tests/run_test.sh "$PWD/work"      # toy example, ~2 minutes on CPU; ends with PASS
@@ -105,19 +106,38 @@ One environment per project (M1 convention): `pyenv` pins the Python version, a 
 
 | File | Role |
 | --- | --- |
-| [`setup_env.sh`](setup_env.sh) | Installs Python 3.13.18 with pyenv (or uses `PYTHON_BIN`), creates `.venv/`, installs torch (CPU build by default; `TORCH_CUDA=1` for the CUDA build on GPU nodes) and then the exact tested packages |
-| [`requirements.lock`](requirements.lock) | The full tested package set, installed with `--no-deps` |
-| [`requirements.txt`](requirements.txt) | The top-level packages, for reading |
-| `.python-version` | Written by pyenv; commit it |
+| [`setup_env.sh`](setup_env.sh) | Chooses Python (`PYTHON_BIN` if set, else pyenv if installed, else `python3` on PATH, e.g. a cluster module; ≥ 3.10), creates `.venv/`, installs the packages in one of two modes (below) and checks the imports |
+| [`requirements.lock`](requirements.lock) | **lock** mode: the exact tested versions (installed with `--no-deps`) plus torch 2.15.0 (CPU build; `TORCH_CUDA=1` for CUDA) |
+| [`requirements.txt`](requirements.txt) | **flex** mode: top-level packages with minimum versions, so a cluster's own wheelhouse can supply its builds. The versions actually installed are written to `requirements.cluster.lock` |
+| `.python-version` | Written only when pyenv is used; commit it |
+
+**Which mode:** chosen automatically.
+- **lock** on machines that install from PyPI.
+- **flex** when pip is configured for the Compute Canada / Alliance wheelhouse (`/cvmfs/soft.computecanada.ca`), whose builds don't match the exact pins (e.g. torch stops at 2.14.1 there).
+
+Override with `ENV_MODE=lock` or `ENV_MODE=flex`.
+
+**Tested (2026-12, toy example passes):**
+- lock: Python 3.13.18 and 3.12.4
+- flex from PyPI: Python 3.12.4 (NumPy 2.5.5, SciPy 1.18.1, pandas 2.3.3, `pandas-plink-ng` 2.3.3)
+
+Flex mode on a Compute Canada wheelhouse itself has not been tested here.
 
 **On an HPC cluster:**
-- **pyenv** installs into your home directory without admin rights (`curl -fsSL https://pyenv.run | bash`). Building Python needs a compiler, so load the cluster's GCC module first.
-- **Or skip pyenv:** if the cluster has a Python 3.13 module, run `PYTHON_BIN=$(which python3.13) bash setup_env.sh`.
-- **Downloads:** compute nodes often have no internet, so run `setup_env.sh` on a login node.
-- **plink2** (to convert VCF to pgen) is not a Python package: use the cluster module or a static binary.
+- **Compute Canada / Alliance software stack** (paths under `/cvmfs/soft.computecanada.ca`):
+  ```bash
+  module load python/3.12.4 arrow       # arrow provides pyarrow (stage 6 writes parquet)
+  bash setup_env.sh                     # flex mode is chosen automatically
+  module load plink2                    # or any plink2 on PATH, for the toy example
+  bash tests/run_test.sh "$PWD/work"
+  ```
+- **Other clusters:** `module load python/...` (≥ 3.10), then `bash setup_env.sh`. It uses lock mode.
+- **In every new shell:** load the same modules before `source .venv/bin/activate`; the venv points to the module's Python, and pyarrow comes from the `arrow` module.
+- **pyenv instead of a module:** installs into your home without admin rights (`curl -fsSL https://pyenv.run | bash`); building Python needs the cluster's GCC module.
+- **Downloads:** run `setup_env.sh` on a login node; compute nodes often have no internet.
 - **q-values:** optional. They need R with `qvalue` plus `rpy2`; otherwise stage 6 uses Benjamini–Hochberg and says so.
 
-**Package note:** `pandas-plink` (a tensorQTL dependency) declares `numpy<2`, but the current `pyarrow` needs NumPy 2. The lock file pins the combination that was tested (NumPy 2.2.6, pandas-plink 2.3.2, tensorQTL 1.0.10) and is installed with `--no-deps`, so pip doesn't try to resolve that conflict.
+**Package note:** tensorQTL imports `pandas_plink`. The original `pandas-plink` declares `numpy<2`, so lock mode pins the tested combination (NumPy 2.2.6, pandas-plink 2.3.2) and installs it with `--no-deps`. Flex mode uses `pandas-plink-ng` instead, a maintained fork that provides the same module and supports NumPy 2.
 
 ## Validation
 
