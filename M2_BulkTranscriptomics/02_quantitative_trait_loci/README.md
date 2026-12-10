@@ -31,7 +31,7 @@ git clone <your repository URL> && cd <repo>/M2_BulkTranscriptomics/02_quantitat
 module load python/3.12.4 arrow         # Compute Canada stack; elsewhere any Python >= 3.10
 bash setup_env.sh                       # creates .venv with the tested packages (see "Environment")
 source .venv/bin/activate
-module load plink2                      # or any plink2 on PATH (module name varies by cluster)
+# plink2 must be on PATH (`which plink2`); if your cluster has a module: module load plink2
 bash tests/run_test.sh "$PWD/work"      # toy example, ~2 minutes on CPU; ends with PASS
 # your data: copy the template, fill in the inputs, run the stages in order
 cp config/qtl.example.yaml config/my_cohort.yaml
@@ -120,15 +120,16 @@ Override with `ENV_MODE=lock` or `ENV_MODE=flex`.
 **Tested (2026-12, toy example passes):**
 - lock: Python 3.13.18 and 3.12.4
 - flex from PyPI: Python 3.12.4 (NumPy 2.5.5, SciPy 1.18.1, pandas 2.3.3, `pandas-plink-ng` 2.3.3)
+- flex on the ACCRE (Vanderbilt) cluster with the Compute Canada wheelhouse: `module load python/3.12.4 arrow`, `plink2` on PATH; `tests/run_test.sh` ends with PASS (30/30 simulated QTLs recovered)
 
-Flex mode on a Compute Canada wheelhouse itself has not been tested here.
+To repeat the cluster test in one step, run [`hpc_run.sh`](hpc_run.sh).
 
 **On an HPC cluster:**
 - **Compute Canada / Alliance software stack** (paths under `/cvmfs/soft.computecanada.ca`):
   ```bash
   module load python/3.12.4 arrow       # arrow provides pyarrow (stage 6 writes parquet)
   bash setup_env.sh                     # flex mode is chosen automatically
-  module load plink2                    # or any plink2 on PATH, for the toy example
+  which plink2 || module load plink2    # plink2 must be on PATH, for the toy example
   bash tests/run_test.sh "$PWD/work"
   ```
 - **Other clusters:** `module load python/...` (≥ 3.10), then `bash setup_env.sh`. It uses lock mode.
