@@ -64,7 +64,7 @@ Rscript setup_renv.R           # run from this folder
   reinstalls and rewrites the lock.
 - Because `.Rprofile` sits in this folder, `Rscript 2_pwas_models.R ...` and `bash run_pwas.sh ...` run from here use the
   renv library automatically. To use another renv project, `export PWAS_RENV_ACTIVATE=/path/to/renv/activate.R`.
-- Python (PyYAML, for the config readers in stages 1 and 4) and `plink2` come from your cluster; stage 4 needs
+- Python with PyYAML (config readers in `run_pwas.sh` and stages 1 and 4) and `plink2` come from your cluster. `run_pwas.sh` picks the first Python that imports `yaml`: `PYTHON_BIN` if set, else 02's `.venv`, `python3`, `python`; stage 4 needs
   [MetaXcan](https://github.com/hakyimlab/MetaXcan) in its own Python environment (`PWAS.association.python_bin`).
 
 ## Choices and checks

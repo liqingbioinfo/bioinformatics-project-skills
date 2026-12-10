@@ -25,13 +25,21 @@ while [[ $# -gt 0 ]]; do
   esac
 done
 [[ -f "$CFG" ]] || { echo "config not found: $CFG (copy config/pwas.example.yaml)"; exit 1; }
-PYTHON_BIN="${PYTHON_BIN:-python3}"
+# The config readers (here and in stages 1 and 4) need a Python with PyYAML. Use PYTHON_BIN if set, else the
+# first of: 02's .venv, python3, python that can import yaml.
+if [[ -z "${PYTHON_BIN:-}" ]]; then
+  for cand in ../02_quantitative_trait_loci/.venv/bin/python python3 python; do
+    if command -v "$cand" >/dev/null 2>&1 && "$cand" -c "import yaml" 2>/dev/null; then PYTHON_BIN="$cand"; break; fi
+  done
+fi
+[[ -n "${PYTHON_BIN:-}" ]] || { echo "ERROR: no Python with PyYAML found. Set PYTHON_BIN=/path/to/python (02's .venv has it: ../02_quantitative_trait_loci/.venv/bin/python)"; exit 1; }
+export PYTHON_BIN
 order=(1 2 3 4)
 idx() { for i in "${!order[@]}"; do [[ "${order[$i]}" == "$1" ]] && { echo "$i"; return; }; done; echo "bad stage: $1" >&2; exit 1; }
 run_stage() { local s="$1"; [[ $(idx "$s") -ge $(idx "$FROM") && $(idx "$s") -le $(idx "$TO") ]]; }
 
 # values from the YAML: chromosomes, the residual matrix 02 wrote, and the placeholder check
-eval "$("$PYTHON_BIN" - "$CFG" <<'PY'
+CFG_SH="$("$PYTHON_BIN" - "$CFG" <<'PY'
 import sys, yaml, shlex
 c = yaml.safe_load(open(sys.argv[1])); P = c["PWAS"]
 ch = P.get("chromosomes") or c.get("CHROMS") or list(range(1, 23))
@@ -40,10 +48,11 @@ print("RESID=%s" % shlex.quote(str(P["residuals_file"])))
 print("GTF=%s" % shlex.quote(str(P.get("gene_annot_file") or c.get("gene_annot_file") or "")))
 print("SPREDIXCAN=%s" % shlex.quote(str((P.get("association") or {}).get("spredixcan", ""))))
 PY
-)"
+)" || { echo "ERROR: could not read $CFG with $PYTHON_BIN"; exit 1; }
+eval "$CFG_SH"
 [[ -n "$ONE" ]] && CHROMS=("$ONE")
 
-echo "config    : $CFG"; echo "chromosomes: ${CHROMS[*]}"; echo "stages    : $FROM .. $TO ${DRY:+(dry run)}"
+echo "python    : $PYTHON_BIN"; echo "config    : $CFG"; echo "chromosomes: ${CHROMS[*]}"; echo "stages    : $FROM .. $TO ${DRY:+(dry run)}"
 [[ -s "$RESID" ]] || { echo "ERROR: 02 residuals not found: $RESID"; echo "Run 02 stages 1-3 first (cd ../02_quantitative_trait_loci && bash hpc_run.sh example)."; exit 1; }
 [[ "$GTF" != /path/to/* && -s "$GTF" ]] || { echo "ERROR: set gene_annot_file in $CFG to an existing GTF (now: ${GTF:-<unset>})"; exit 1; }
 if { run_stage 2 || run_stage 3; } && [[ ! -f renv/activate.R && -z "${PWAS_RENV_ACTIVATE:-}" ]]; then
