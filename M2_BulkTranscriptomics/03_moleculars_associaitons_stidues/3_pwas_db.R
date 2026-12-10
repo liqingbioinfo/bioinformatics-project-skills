@@ -1,6 +1,6 @@
 #!/usr/bin/env Rscript
 # =============================================================================
-# 5_pwas_db.R -- collect the per-chromosome stage-4 output into one SPrediXcan
+# 3_pwas_db.R -- collect the per-chromosome stage-2 output into one SPrediXcan
 #                prediction-model DB.
 #
 # Writes, in PWAS$output_dir:
@@ -9,16 +9,16 @@
 #   <prefix>.db                    SQLite with tables "extra" and "weights"
 #
 # Usage
-#   Rscript 5_pwas_db.R --config ../01_VUMC_colon_protein/config/config_crc_protein_vumc.yaml
+#   Rscript 3_pwas_db.R --config config/pwas.example.yaml
 # MODEL SELECTION. A protein model enters the DB -- and therefore the
 # SPrediXcan association -- only when its CROSS-VALIDATED COEFFICIENT OF
 # DETERMINATION exceeds the threshold: R2_global > 0.01 by default. Config key
 # and flag are named after the column they act on:
-#   PWAS$model_filter$min_R2_global   config threshold (0.01 in both cohorts)
+#   PWAS$model_filter$min_R2_global   config threshold (0.01 by default)
 #   --min-r2-global <x>               overrides it; "off" keeps every model
-#   Rscript 5_pwas_db.R --config $CFG                       # R2_global > 0.01
-#   Rscript 5_pwas_db.R --config $CFG --min-r2-global 0.05
-#   Rscript 5_pwas_db.R --config $CFG --min-r2-global off
+#   Rscript 3_pwas_db.R --config $CFG                       # R2_global > 0.01
+#   Rscript 3_pwas_db.R --config $CFG --min-r2-global 0.05
+#   Rscript 3_pwas_db.R --config $CFG --min-r2-global off
 # Two further filters are opt-in and inclusive (>= / <=), on the
 # correlation-based statistics MetaXcan/PredictDB report:
 #   --min-pred-perf-r2 0.01     pred_perf_R2 (= cor(y, yhat)^2) >= 0.01
@@ -28,7 +28,7 @@
 # (extra: gene, genename, pred.perf.r2, pred.perf.pval, pred.perf.qval,
 # n.snps.in.model, R2_global, r_squared_global, r.global; weights: rsid, gene,
 # weight, ref_allele, eff_allele), so SPrediXcan reads it as-is. What is new:
-# the cell-type argument is gone, n_samples is carried through when stage 4
+# the cell-type argument is gone, n_samples is carried through when stage 2
 # wrote it, and the model filters below can drop weak models at DB build time.
 # =============================================================================
 
@@ -79,13 +79,9 @@ parse_args <- function(argv) {
 
 opt <- parse_args(commandArgs(trailingOnly = TRUE))
 SRC <- script_dir()
-source(file.path(SRC, "4a_pwas_funcs.R"))
+source(file.path(SRC, "pwas_funcs.R"))
 
-if (is.null(opt$config)) {
-  hits <- Sys.glob(file.path(dirname(SRC), "*", "config", "config_crc_protein_*.yaml"))
-  if (length(hits) != 1L) die("pass the cohort config with --config PATH")
-  opt$config <- hits[1]
-}
+if (is.null(opt$config)) die("pass the config with --config PATH (template: config/pwas.example.yaml)")
 if (!file.exists(opt$config)) die("config not found: ", opt$config)
 
 cfg <- yaml::read_yaml(opt$config)
@@ -113,7 +109,7 @@ cat("Model prefix :", prefix, "\n")
 cat("Input/output :", output_dir, "\n")
 cat("Chromosomes  :", paste(chroms, collapse = ","), "\n")
 
-#' Tab/space-tolerant reader for the append-mode stage-4 text output: keeps only
+#' Tab/space-tolerant reader for the append-mode stage-2 text output: keeps only
 #' rows with exactly the expected field count.
 read_strict <- function(path, n_fields) {
   if (!file.exists(path)) {
@@ -196,7 +192,8 @@ if (is.finite(opt$max_pred_perf_pval)) {
 }
 if (!nrow(summaries)) die("no models remain after filtering.")
 
-summaries <- summaries %>% arrange(r_squared_global) %>% distinct(gene, .keep_all = TRUE)
+# one row per gene: keep the best-predicting model (highest cross-validated correlation)
+summaries <- summaries %>% arrange(desc(r_squared_global)) %>% distinct(gene, .keep_all = TRUE)
 
 extra <- summaries %>%
   transmute(

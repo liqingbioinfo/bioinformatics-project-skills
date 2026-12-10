@@ -1,23 +1,24 @@
 #!/usr/bin/env Rscript
 # =============================================================================
-# 4_pwas_models.R -- cis elastic-net PROTEIN prediction models, one chromosome
+# 2_pwas_models.R -- cis elastic-net PROTEIN prediction models, one chromosome
 #                    per invocation.
 #
-# Stage 4 of the CRC proteins pipeline. Input is the stage-3 PEER residual
+# Stage 2 of the PWAS workflow. Input is the 02 stage-3 residual
 # matrix (PEER$residuals_file) plus the cohort genotype in PLINK .traw form;
 # output is the per-chromosome model summary / weights / covariance triplet
-# that stage 5 turns into an SPrediXcan model DB.
+# that stage 3 turns into an SPrediXcan model DB.
 #
 # Usage
-#   Rscript 4_pwas_models.R --config ../01_VUMC_colon_protein/config/config_crc_protein_vumc.yaml --chrom 1
-#   Rscript 4_pwas_models.R --config ../02_GTEx_colon_protein/config/config_crc_protein_gtex.yaml  --chrom 1
-#   Rscript 4_pwas_models.R --config $CFG --chrom 1 --dry-run     # resolve inputs only
+#   Rscript 2_pwas_models.R --config config/pwas.example.yaml --chrom 22
+#   Rscript 2_pwas_models.R --config $CFG --chrom 1 --dry-run     # resolve inputs only
 #
 # Every path comes from the cohort YAML (PWAS block); nothing is hard-coded.
 # Adapted from src/twas_example/TWAS_modelbuilding_scTWAS.R -- see the header of
-# 4a_pwas_funcs.R for what changed and why.
+# pwas_funcs.R for what changed and why.
 # =============================================================================
-source("/data/l2_bioinfo1/liq17/CRC_proteins_2026/src/renv/activate.R")
+# Packages come from this folder's renv library (Rscript setup_renv.R; .Rprofile activates it when run from here).
+# To use a renv project elsewhere instead: export PWAS_RENV_ACTIVATE=/path/to/renv/activate.R
+if (nzchar(Sys.getenv("PWAS_RENV_ACTIVATE"))) source(Sys.getenv("PWAS_RENV_ACTIVATE"))
 
 # --------------------------------------------------------------------- args --
 script_dir <- function() {
@@ -42,16 +43,9 @@ parse_args <- function(argv) {
 
 opt <- parse_args(commandArgs(trailingOnly = TRUE))
 SRC <- script_dir()
-source(file.path(SRC, "4a_pwas_funcs.R"))
+source(file.path(SRC, "pwas_funcs.R"))
 
-if (is.null(opt$config)) {
-  hits <- Sys.glob(file.path(dirname(SRC), "*", "config", "config_crc_protein_*.yaml"))
-  if (length(hits) != 1L) {
-    die("pass the cohort config with --config PATH",
-        if (length(hits)) paste0("\ncandidates:\n  ", paste(hits, collapse = "\n  ")) else "")
-  }
-  opt$config <- hits[1]
-}
+if (is.null(opt$config)) die("pass the config with --config PATH (template: config/pwas.example.yaml)")
 if (!file.exists(opt$config)) die("config not found: ", opt$config)
 if (is.null(opt$chrom)) die("pass the chromosome with --chrom N")
 
@@ -95,7 +89,7 @@ if (!is.null(P$snp_annotation)) {
   die("PWAS$snp_annotation is no longer supported; delete it from ", opt$config, ".\n",
       "  Variant alleles and positions are read from the .traw directly.\n",
       "  To restrict the model SNP space to an rsID list, use:\n",
-      "    PWAS$snp_filter_rsid_file   : the list (e.g. CRC_51TFs_EUR1218K.occupancy.tsv)\n",
+      "    PWAS$snp_filter_rsid_file   : the list (e.g. allowed_variants.tsv)\n",
       "    PWAS$snp_filter_rsid_column : the column holding the rsID (e.g. \"SNP\")")
 }
 
@@ -112,14 +106,14 @@ n_times <- as.integer(M$n_times %||% 3L)
 n_k_folds <- as.integer(M$n_k_folds %||% 10L)
 cis_window <- M$cis_window %||% 1e6
 alpha <- M$alpha %||% 0.5
-seed <- 20250209
+seed <- as.integer(M$seed %||% 20250209L)   # was hard-coded; the config key was ignored
 min_common_samples <- as.integer(M$min_common_samples %||% 100L)
 min_cis_snps <- as.integer(M$min_cis_snps %||% 2L)
 
 dir.create(output_dir, recursive = TRUE, showWarnings = FALSE)
 
 cat("==============================================================\n")
-cat("PWAS model building (stage 4)\n")
+cat("PWAS model building (stage 2)\n")
 cat("==============================================================\n")
 cat("Config            :", normalizePath(opt$config, mustWork = FALSE), "\n")
 cat("Cohort            :", cfg$COHORT %||% NA, "\n")

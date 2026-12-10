@@ -1,9 +1,9 @@
 #!/usr/bin/env Rscript
 # =============================================================================
-# 7_pwas_cross_cohort_meta.R -- Cauchy (ACAT) meta-analysis of the stage-6 PWAS
+# 5_pwas_cross_cohort_meta.R -- Cauchy (ACAT) meta-analysis of the stage-4 PWAS
 #                               results across cohorts.
 #
-# One protein, several independent cohorts (VUMC N323 and GTEx N107), one GWAS
+# One protein, several independent cohorts (e.g. two protein cohorts), one GWAS
 # ancestry at a time. For each GWAS cohort listed in every config it reads
 #   <PWAS$association$output_dir>/<PWAS$model_prefix>.<GWAS>.PWAS.csv
 # or an explicit PWAS$association$result_files$<GWAS> path when configured.
@@ -14,11 +14,9 @@
 # with ACAT.
 #
 # Usage
-# Rscript 7_pwas_cross_cohort_meta.R 
-# --config ./config/config_crc_protein_vumc.yaml 
-# --config ./config_crc_protein_gtex.yaml 
-# --output-dir /data/l2_bioinfo1/liq17/PWAS_SpatialPro_CRC/data/pwas_cross_cohort_meta 
-# --gwas-cohort EUR --min-r2-global 0.01
+# Rscript 5_pwas_cross_cohort_meta.R \
+#   --config config/pwas_cohortA.yaml --config config/pwas_cohortB.yaml \
+#   --output-dir results/pwas_cross_cohort_meta --gwas-cohort EUR --min-r2-global 0.01
 #
 # IMPORTANT -- never meta-analyse across the EUR and Multi GWAS. Multi contains
 # the EUR samples, so combining them inflates significance. Each GWAS cohort is
@@ -51,7 +49,7 @@ cfg_get <- function(cfg, keys, default = NULL) {
 
 # Same prefix rewrite as resolve_path() in the python stages, so one YAML serves
 # both the cluster and a local checkout. (Defined here rather than sourced from
-# 4a_pwas_funcs.R to keep this stage free of the glmnet dependency.)
+# pwas_funcs.R to keep this stage free of the glmnet dependency.)
 resolve_path <- function(path, remap) {
   if (is.null(path) || !length(remap)) return(path)
   keys <- names(remap)
@@ -197,7 +195,7 @@ output_dir <- opt$output_dir
 dir.create(output_dir, recursive = TRUE, showWarnings = FALSE)
 
 cat("==============================================================\n")
-cat("PWAS cross-cohort Cauchy meta (stage 7)\n")
+cat("PWAS cross-cohort Cauchy meta (stage 5)\n")
 cat("==============================================================\n")
 cat("Cohorts        :", paste(labels, collapse = " + "), "\n")
 cat("GWAS cohorts   :", paste(shared_gwas, collapse = ", "),
@@ -213,7 +211,7 @@ optional_cols <- c("gene_name", "genename", "effect_size", "n_snps_used", "pred_
 read_pwas <- function(co, gwas) {
   f <- co$result_files[[gwas]] %||%
     file.path(co$asso_dir, paste0(co$prefix, ".", gwas, ".PWAS.csv"))
-  if (!file.exists(f)) die("stage-6 result not found: ", f)
+  if (!file.exists(f)) die("stage-4 result not found: ", f)
   d <- as.data.frame(fread(f, check.names = FALSE), stringsAsFactors = FALSE)
 
   miss <- setdiff(required_cols, names(d))

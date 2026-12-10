@@ -7,24 +7,24 @@
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=2
 #SBATCH --time=1-00:00:00
-#SBATCH --account=l2_bioinfo1
+##SBATCH --account=<your_account>   # uncomment and set if your cluster requires it
 
 set -euo pipefail
 
 # ==============================================================================
-# 4b_genotype_to_traw.sh -- child module of stage 4: export per-chromosome
-# PLINK .traw dosage matrices for 4_pwas_models.R.
+# 1_genotype_to_traw.sh -- stage 1 of the PWAS workflow: export per-chromosome
+# PLINK .traw dosage matrices for 2_pwas_models.R.
 #
-# GENOTYPE.plink_prefix in the cohort YAML points at a pgen/bed set (GTEx) or at
-# .traw files that already exist (VUMC). This script fills the gap: for each
+# GENOTYPE.plink_prefix in the cohort YAML points at a pgen/bed set or at
+# .traw files that already exist. This script fills the gap: for each
 # chromosome it writes PWAS.genotype.traw_template, skipping any that is already
 # present. Nothing is recomputed and no filtering is applied here -- MAF and
-# missingness are handled in stage 4 so the thresholds live in one place.
+# missingness are handled in stage 2 (2_pwas_models.R) so the thresholds live in one place.
 #
 # Usage
-#   bash   4b_genotype_to_traw.sh --config ../02_GTEx_colon_protein/config/config_crc_protein_gtex.yaml
-#   sbatch 4b_genotype_to_traw.sh --config $CFG --chrom 7
-#   bash   4b_genotype_to_traw.sh --config $CFG --force
+#   bash 1_genotype_to_traw.sh --config config/pwas.example.yaml
+#   sbatch 1_genotype_to_traw.sh --config $CFG --chrom 7
+#   bash   1_genotype_to_traw.sh --config $CFG --force
 # ==============================================================================
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -45,12 +45,8 @@ while [[ "$#" -gt 0 ]]; do
 done
 
 if [[ -z "${CONFIG_FILE}" ]]; then
-    mapfile -t hits < <(ls "${SCRIPT_DIR}"/../*/config/config_crc_protein_*.yaml 2>/dev/null || true)
-    if [[ "${#hits[@]}" -ne 1 ]]; then
-        echo "ERROR: pass the cohort config with --config PATH" >&2
-        exit 1
-    fi
-    CONFIG_FILE="${hits[0]}"
+    echo "ERROR: pass the config with --config PATH (template: config/pwas.example.yaml)" >&2
+    exit 1
 fi
 [[ -f "${CONFIG_FILE}" ]] || { echo "ERROR: config not found: ${CONFIG_FILE}" >&2; exit 1; }
 
@@ -96,7 +92,7 @@ if [[ -n "${ONE_CHROM}" ]]; then
 fi
 
 echo "=============================================================================="
-echo "PLINK -> .traw export (stage 4b)"
+echo "PLINK -> .traw export (stage 1)"
 echo "=============================================================================="
 echo "Config        : ${CONFIG_FILE}"
 echo "Source prefix : ${PLINK_PREFIX_TEMPLATE}"
@@ -121,7 +117,7 @@ for chrom in "${CHROMS[@]}"; do
         n_skip=$((n_skip + 1)); continue
     fi
 
-    # The source prefix may already BE the .traw (VUMC) or carry one.
+    # The source prefix may already BE the .traw or carry one.
     if [[ "${src_prefix}" == *.traw && -s "${src_prefix}" ]]; then
         echo "chr${chrom}: source is already .traw -> ${src_prefix}"
         n_skip=$((n_skip + 1)); continue

@@ -1,6 +1,6 @@
 # =============================================================================
-# 4a_pwas_funcs.R
-# Child module of 4_pwas_models.R and 5_pwas_db.R. Not run directly.
+# pwas_funcs.R
+# Child module of 2_pwas_models.R and 3_pwas_db.R. Not run directly.
 #
 # Adapted from src/twas_example/TWAS_modelbuilding_scTWAS.R. Differences that
 # matter, all of them forced by the phenotype being bulk colon PROTEIN rather
@@ -8,8 +8,8 @@
 #
 #   * no cell types and no tissue groups -- one model set per cohort;
 #   * the feature is a protein, so it must be mapped to a gene before a cis
-#     window exists (VUMC protein IDs are UniProt entry names, GTEx features
-#     are gene symbols) -- see map_features_to_genes();
+#     window exists (protein IDs may be UniProt entry names or gene symbols)
+#     -- see map_features_to_genes();
 #   * the SNP annotation is derived from the PLINK .traw itself -- effect =
 #     COUNTED and ref = ALT are already in the file, so the example's
 #     external-annotation + allele-realignment path was dropped entirely;
@@ -111,7 +111,17 @@ load_gene_annotation <- function(gtf_file, chrom, cache_dir = NULL,
     quote = "", showProgress = FALSE, data.table = FALSE
   )
 
-  gtf <- gtf[gtf$feature == "gene", , drop = FALSE]
+  if (any(gtf$feature == "gene")) {
+    gtf <- gtf[gtf$feature == "gene", , drop = FALSE]
+  } else {
+    # Collapsed gene models may carry only transcript/exon lines: take each gene's span from them.
+    cat("GTF has no 'gene' lines; using each gene's transcript/exon span\n")
+    sp <- gtf[gtf$feature %in% c("transcript", "exon"), , drop = FALSE]
+    sp$gid <- sub('.*gene_id "([^"]+)".*', "\\1", sp$attr)
+    st <- tapply(sp$start, sp$gid, min); en <- tapply(sp$end, sp$gid, max)
+    gtf <- sp[!duplicated(sp$gid), , drop = FALSE]
+    gtf$start <- as.numeric(st[gtf$gid]); gtf$end <- as.numeric(en[gtf$gid])
+  }
 
   want <- unique(c(paste0("chr", chrom), as.character(chrom)))
   gtf <- gtf[gtf$chr %in% want, , drop = FALSE]
@@ -199,10 +209,10 @@ read_protein_matrix <- function(path) {
 # ------------------------------------------------- protein -> gene mapping --
 #' Two modes, set by PWAS$feature_mapping$mode:
 #'   gencode       - feature IDs are themselves GENCODE gene IDs or gene symbols
-#'                   (GTEx: gene_name). Matched exact ID -> ID without version
+#'                   (e.g. gene_name). Matched exact ID -> ID without version
 #'                   -> gene symbol, as in the TWAS example.
 #'   mapping_file  - feature IDs are protein identifiers that only a lookup
-#'                   table resolves (VUMC: UniProt entry names such as KV37,
+#'                   table resolves (e.g. UniProt entry names such as KV37,
 #'                   whose table key is KV37_HUMAN). The mapped gene ID/symbol
 #'                   is then matched to GENCODE the same way.
 map_features_to_genes <- function(feature_ids, gene_annot, map_cfg) {
@@ -285,7 +295,7 @@ map_features_to_genes <- function(feature_ids, gene_annot, map_cfg) {
 
 # ------------------------------------------------------- sample mapping -----
 #' protein sample ID -> genotype ID. For a cohort where the two are identical
-#' (GTEx SUBJID), point both columns at the same field.
+#' (a shared subject ID), point both columns at the same field.
 read_sample_map <- function(map_cfg) {
   f <- map_cfg$file
   if (is.null(f) || !file.exists(f)) {
@@ -466,8 +476,7 @@ read_traw_genotype <- function(genotype_file, target_samples, geno_cfg) {
                 check.names = FALSE, data.table = FALSE, showProgress = FALSE)
 
   snp <- trimws(as.character(traw$SNP))
-  # The .traw variant ID may be a composite, e.g. the GTEx v9 export writes
-  # "rs1266430702;chr10_11404_G_C". SPrediXcan keys on the bare rsID, so split
+  # The .traw variant ID may be a composite, e.g. "rs1266430702;chr10_11404_G_C". SPrediXcan keys on the bare rsID, so split
   # the field and keep the rsID; the remaining part can serve as varID.
   varid_from_id <- NULL
   sep <- geno_cfg$snp_id_separator

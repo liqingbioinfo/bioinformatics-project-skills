@@ -7,18 +7,18 @@
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=1
 #SBATCH --time=2-00:00:00
-#SBATCH --account=l2_bioinfo1
+##SBATCH --account=<your_account>   # uncomment and set if your cluster requires it
 
 set -euo pipefail
 
 # ==============================================================================
-# 6_spredixcan_pwas.sh -- PWAS association: stage-5 protein model DB x CRC GWAS.
+# 4_spredixcan_pwas.sh -- PWAS association: stage-3 model DB x GWAS summary statistics.
 #
 # Usage
-#   bash   6_spredixcan_pwas.sh --config ../01_VUMC_colon_protein/config/config_crc_protein_vumc.yaml
-#   sbatch 6_spredixcan_pwas.sh --config ../02_GTEx_colon_protein/config/config_crc_protein_gtex.yaml
-#   bash   6_spredixcan_pwas.sh --config $CFG --cohort EUR     # one GWAS cohort only
-#   bash   6_spredixcan_pwas.sh --config $CFG --throw          # real traceback on failure
+#   bash 4_spredixcan_pwas.sh --config config/pwas.example.yaml
+#   sbatch 4_spredixcan_pwas.sh --config config/pwas.example.yaml
+#   bash   4_spredixcan_pwas.sh --config $CFG --cohort EUR     # one GWAS cohort only
+#   bash   4_spredixcan_pwas.sh --config $CFG --throw          # real traceback on failure
 #
 # All settings come from the cohort YAML (PWAS$association); this script holds
 # no paths of its own. Adapted from
@@ -48,12 +48,8 @@ while [[ "$#" -gt 0 ]]; do
 done
 
 if [[ -z "${CONFIG_FILE}" ]]; then
-    mapfile -t hits < <(ls "${SCRIPT_DIR}"/../*/config/config_crc_protein_*.yaml 2>/dev/null || true)
-    if [[ "${#hits[@]}" -ne 1 ]]; then
-        echo "ERROR: pass the cohort config with --config PATH" >&2
-        exit 1
-    fi
-    CONFIG_FILE="${hits[0]}"
+    echo "ERROR: pass the config with --config PATH (template: config/pwas.example.yaml)" >&2
+    exit 1
 fi
 if [[ ! -f "${CONFIG_FILE}" ]]; then
     echo "ERROR: config not found: ${CONFIG_FILE}" >&2
@@ -140,7 +136,7 @@ LOG_DIR="${ASSO_OUTPUT_DIR}/logs"
 mkdir -p "${ASSO_OUTPUT_DIR}" "${LOG_DIR}"
 
 echo "=============================================================================="
-echo "PWAS association (stage 6)"
+echo "PWAS association (stage 4)"
 echo "=============================================================================="
 echo "Config        : ${CONFIG_FILE}"
 echo "SPrediXcan    : ${SPREDIXCAN}"
@@ -153,8 +149,8 @@ echo "Throw on error: ${THROW}"
 echo "=============================================================================="
 
 [[ -f "${SPREDIXCAN}" ]] || { echo "ERROR: SPrediXcan.py not found: ${SPREDIXCAN}" >&2; exit 1; }
-[[ -s "${MODEL_DB}" ]]   || { echo "ERROR: model DB missing, run 5_pwas_db.R first: ${MODEL_DB}" >&2; exit 1; }
-[[ -s "${COVARIANCE}" ]] || { echo "ERROR: covariance missing, run 5_pwas_db.R first: ${COVARIANCE}" >&2; exit 1; }
+[[ -s "${MODEL_DB}" ]]   || { echo "ERROR: model DB missing, run 3_pwas_db.R first: ${MODEL_DB}" >&2; exit 1; }
+[[ -s "${COVARIANCE}" ]] || { echo "ERROR: covariance missing, run 3_pwas_db.R first: ${COVARIANCE}" >&2; exit 1; }
 
 # ------------------------------------------------------------------------------
 # SPrediXcan's CSV does not expose arbitrary "extra" columns, so merge the two
