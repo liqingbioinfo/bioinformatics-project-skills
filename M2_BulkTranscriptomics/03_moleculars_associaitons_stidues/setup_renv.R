@@ -8,7 +8,7 @@
 # Run it from this folder (the renv project root). It creates renv/ and .Rprofile, so every later
 # `Rscript 2_pwas_models.R ...` run from here activates the same library automatically.
 # Needs internet access to CRAN (a login node, or a compute node with a proxy). On ACCRE/Compute Canada,
-# `module load r` first (the committed lock was made with R 4.5.0; a different R only gives a warning).
+# `module load r/4.5.0` first: the lock was made with R 4.5.0, and a renv library belongs to one R version.
 #
 # Packages: glmnet, data.table, dplyr, yaml, DBI, RSQLite (stages 2-3); ACAT is optional (stage 5 falls back
 # to an internal equal-weight implementation when it is absent).
@@ -23,6 +23,18 @@ if (!file.exists("renv.lock") && !file.exists("2_pwas_models.R")) {
 }
 if (!requireNamespace("renv", quietly = TRUE)) install.packages("renv", repos = repos)
 
+# renv::init() cannot switch the running session to the project library, so setup is two passes: the first
+# creates renv/ and .Rprofile and starts a fresh R process; that process (project library active) installs.
+project_active <- function() {
+  p <- tryCatch(renv::project(), error = function(e) NULL)
+  !is.null(p) && identical(normalizePath(p, mustWork = FALSE), normalizePath(".", mustWork = FALSE))
+}
+if (!project_active()) {
+  renv::init(bare = TRUE, restart = FALSE)          # creates renv/ and .Rprofile; keeps an existing renv.lock
+  status <- system2(file.path(R.home("bin"), "Rscript"), c("setup_renv.R", args))
+  quit(save = "no", status = status)
+}
+
 # package names recorded in renv.lock (plain-text scan, so no extra package is needed)
 lock_pkgs <- character(0)
 if (file.exists("renv.lock")) {
@@ -33,20 +45,17 @@ if (file.exists("renv.lock")) {
 locked <- all(required %in% lock_pkgs)
 
 if (locked && !update) {
-  message("renv.lock lists the PWAS packages: restoring")
-  renv::init(bare = TRUE, restart = FALSE)          # creates renv/ and .Rprofile, keeps renv.lock
+  message("renv.lock lists the PWAS packages: restoring into the project library")
   renv::restore(prompt = FALSE)
 } else {
   message("installing the PWAS packages and writing a full renv.lock")
-  renv::init(bare = TRUE, restart = FALSE)
   renv::install(required, prompt = FALSE)
   tryCatch(renv::install("yaowuliu/ACAT", prompt = FALSE),
            error = function(e) message("ACAT not installed (optional): ", conditionMessage(e)))
-  # the project library holds only renv, these packages and their dependencies, so snapshot everything in it
-  renv::snapshot(type = "all", prompt = FALSE)
+  renv::snapshot(type = "all", prompt = FALSE)      # the project library holds only renv, these and their dependencies
   message("wrote renv.lock: commit renv.lock, renv/activate.R, renv/settings.json and .Rprofile")
 }
 
 ok <- vapply(required, requireNamespace, logical(1), quietly = TRUE)
 if (!all(ok)) stop("missing after setup: ", paste(required[!ok], collapse = ", "), call. = FALSE)
-message("PWAS R environment ready (", R.version.string, ")")
+message("PWAS R environment ready (", R.version.string, "); library: ", .libPaths()[1])

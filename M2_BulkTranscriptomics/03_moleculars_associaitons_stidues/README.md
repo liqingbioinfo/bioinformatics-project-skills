@@ -36,7 +36,7 @@ bash hpc_run.sh --dry-run        # input check only (the .traw is reported missi
 ```
 
 `hpc_run.sh` is the one-step wrapper (modules, renv, plink2 check, then `run_pwas.sh`). The same steps by hand:
-`module load r; Rscript setup_renv.R; cp config/pwas.example.yaml config/pwas.yaml; bash run_pwas.sh config/pwas.yaml --to 3`.
+`module load r/4.5.0; Rscript setup_renv.R; cp config/pwas.example.yaml config/pwas.yaml; bash run_pwas.sh config/pwas.yaml --to 3`.
 
 `run_pwas.sh` runs the stages in order, stops if the 02 residuals are missing, and accepts `--from`, `--to` and
 `--chrom` (one chromosome, for a SLURM array). The stage scripts can still be run one by one:
@@ -52,7 +52,7 @@ R packages are managed with [renv](https://rstudio.github.io/renv/), one project
 `03_annotation_prioritization` folder has its own, so the analyses do not share a library).
 
 ```bash
-module load r                  # name varies by cluster; renv.lock was made with R 4.5.0 (another R only warns)
+module load r/4.5.0            # renv.lock was made with R 4.5.0; a renv library belongs to one R version (R_MODULE=... overrides in hpc_run.sh)
 Rscript setup_renv.R           # run from this folder
 ```
 

@@ -10,8 +10,11 @@ set -euo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")"
 CFG="${CONFIG:-config/pwas.yaml}"
 
-if command -v module >/dev/null 2>&1; then module load r 2>/dev/null || echo "NOTE: 'module load r' failed; using the R on PATH"; fi
+# renv libraries are per R version: use the R that made renv.lock (4.5.0), not the cluster's default `r` module
+R_MODULE="${R_MODULE:-r/4.5.0}"
+if command -v module >/dev/null 2>&1; then module load "$R_MODULE" 2>/dev/null || echo "NOTE: 'module load $R_MODULE' failed; using the R on PATH"; fi
 command -v Rscript >/dev/null || { echo "Rscript not found (module load r)"; exit 1; }
+echo "R         : $(Rscript --version 2>&1)"
 command -v plink2  >/dev/null || { echo "plink2 not on PATH"; exit 1; }
 
 if [[ ! -f "$CFG" ]]; then
