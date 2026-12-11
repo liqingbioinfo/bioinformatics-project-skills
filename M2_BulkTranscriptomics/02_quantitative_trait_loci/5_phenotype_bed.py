@@ -126,7 +126,10 @@ def main():
     source = get(cfg, "FEATURE_POSITIONS.source", required=True)
     audit = []
     if source == "file":
-        pos = pd.read_csv(input_path(cfg, "FEATURE_POSITIONS.positions_file"), sep="\t", dtype={"chr": str})
+        pos = pd.read_csv(input_path(cfg, "FEATURE_POSITIONS.positions_file"), sep="\t", dtype=str)
+        # a tensorQTL-style BED (#chr/start/end/phenotype_id, optionally followed by sample columns) is accepted as is
+        pos = pos.rename(columns={"#chr": "chr", "#chrom": "chr", "chrom": "chr", "phenotype_id": "feature_id", "gene_id": "feature_id"})
+        pos = pos[[c for c in ("feature_id", "chr", "start", "end") if c in pos.columns]]
         need = {"feature_id", "chr", "start", "end"}
         if not need <= set(pos.columns):
             die("positions_file needs columns feature_id, chr, start, end")
@@ -194,6 +197,12 @@ def main():
     bed.to_csv(P["bed"], sep="\t", index=False, float_format="%.8g", compression="gzip")
     aud.to_csv(P["bed_map"], sep="\t", index=False)
     print(f"  wrote  : {P['bed']}  ({len(bed)} phenotypes x {bed.shape[1] - 4} samples)")
+    extra = get(cfg, "OUTPUT.bed_file")   # optional: also write the BED to a fixed path (e.g. an existing pipeline's name)
+    if extra:
+        extra = resolve_path(extra, cfg)
+        ensure_dir(extra)
+        bed.to_csv(extra, sep="\t", index=False, float_format="%.8g", compression="gzip")
+        print(f"  also   : {extra}")
     print(f"           {P['bed_map']}")
 
 

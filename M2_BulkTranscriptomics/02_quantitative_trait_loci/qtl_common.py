@@ -101,9 +101,15 @@ def ensure_dir(path):
         os.makedirs(d, exist_ok=True)
 
 
+def sep_for(path, override=None):
+    """Field separator: PHENOTYPE.delimiter (tab | comma) if given, else tab for .tsv/.txt/.bed (optionally .gz), else comma."""
+    if override:
+        return {"tab": "\t", "comma": ","}.get(str(override).lower()) or die("delimiter must be tab or comma")
+    return "\t" if path.endswith((".tsv", ".txt", ".bed", ".tsv.gz", ".txt.gz", ".bed.gz")) else ","
+
+
 def read_table(path, index_col=0):
-    sep = "\t" if path.endswith((".txt", ".tsv", ".txt.gz", ".tsv.gz")) else ","
-    return pd.read_csv(path, sep=sep, index_col=index_col)
+    return pd.read_csv(path, sep=sep_for(path), index_col=index_col)
 
 
 def int_rows_nan_safe(df):

@@ -30,7 +30,7 @@ import numpy as np
 import pandas as pd
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from qtl_common import (banner, die, ensure_dir, get, input_path, int_rows_nan_safe, load_config,
+from qtl_common import (banner, die, ensure_dir, get, input_path, int_rows_nan_safe, load_config, sep_for,
                         paths, resolve_path)
 
 
@@ -85,10 +85,11 @@ def main():
         return
 
     # 1. read
-    sep = "\t" if in_file.endswith((".tsv", ".txt", ".tsv.gz", ".txt.gz")) else ","
+    sep = sep_for(in_file, get(cfg, "PHENOTYPE.delimiter"))
     df = pd.read_csv(in_file, sep=sep, low_memory=False)
     if id_col not in df.columns:
-        die(f"input has no '{id_col}' column (PHENOTYPE.feature_id_column)")
+        die(f"input has no '{id_col}' column (PHENOTYPE.feature_id_column); first columns: {list(df.columns[:6])}"
+            + ("; one column only: set PHENOTYPE.delimiter (tab | comma)" if df.shape[1] == 1 else ""))
     sample_cols = [c for c in df.columns if c != id_col and c not in drop_cols]
     mat = df[sample_cols].apply(pd.to_numeric, errors="coerce")
     mat.index = df[id_col].astype(str)
