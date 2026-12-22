@@ -1,6 +1,57 @@
-# Modules
-/FolderName/*
+# Research data
+/data/raw/
 !/data/README.md
+
+# Final TWAS and PWAS associations
+!/data/**/*.TWAS.csv
+!/data/**/*.PWAS.csv
+!/data/**/*covariances.txt
+!/data/**/*weights.txt
+!/data/**/*model_summaries.txt
+
+# Cross-cohort Cauchy meta-analysis results for all WAS analyses
+!/data/**/*WAS/meta/*WAS_CauchyMeta.*.csv
+
+# Bonferroni-significant lead-variant associations
+!/data/**/*_BFsig.csv
+!/data/**/*_BF_summary.csv
+
+# Colocalization and SMR/HEIDI
+!/data/**/*.coloc.csv
+!/data/**/*.SMR_HEIDI.results.tsv
+
+# Merged association tables
+!/data/**/*_BFsig.coloc_smrheidi.csv
+!/data/**/*_BFsig.coloc_smrheidi.summary.csv
+
+# Documentation
+!/data/**/README.md
+!/data/**/README.md
+
+# Execution logs under source directories
+/src/**/logs/
+
+# Allow Git to descend into cohort folders while ignoring other result files.
+/results/**
+!/results/**/
+!/results/README.md
+
+# Final TWAS associations and Bonferroni-significant lead-variant regressions
+!/results/**/TWAS.csv
+!/results/**/*.TWAS.csv
+!/results/**/*_BFsig.csv
+!/results/**/*_BF_summary.csv
+
+# Colocalization, SMR/HEIDI and merged association tables
+!/results/**/*.coloc.csv
+!/results/**/*.SMR_HEIDI.results.tsv
+!/results/**/*_BFsig.coloc_smrheidi.csv
+!/results/**/*_BFsig.coloc_smrheidi.summary.csv
+
+# Execution logs (preserve the empty folder)
+/logs/*
+!/logs/.gitkeep
+*.log
 
 # Sensitive information
 .env
@@ -17,11 +68,14 @@
 *.fq.gz
 *.vcf
 *.vcf.gz
+*.pgen
+*.pvar
+*.psam
 *.bed
 *.bim
 *.fam
 *.gtf
-*.gff
+*.parquet
 
 # Python
 __pycache__/
