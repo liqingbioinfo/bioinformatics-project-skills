@@ -1,0 +1,9 @@
+.chembl-cache/
+__pycache__/
+outputs/
+data/
+DrugBank/
+TTD/
+TTD.zip
+*.out
+*.err
